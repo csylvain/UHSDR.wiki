@@ -1,0 +1,1 @@
+For making firmware-updates via USB-key follow the instructions in mchf-eclipse/bootloader/readme.txt
