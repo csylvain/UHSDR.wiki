@@ -25,14 +25,14 @@ Indicator is the color of the frequency digits:
       * yellow: mostly working, maybe there are some small gaps
       * red: not working
 
- * Spectral Display Modes:
-   * Spectrum Scope: This is a spectrum analyzer with the vertical divisions representing userdefinable amplitude variations of 5, 7.5, 10, 15, 20, 1 S-Unit (6dB), 2 S-Units (12dB) or 3 S-Units). The baseline (“reference level”) of the analyzer is automatically adjusted so that the signals within the displayed passband best-fit the dynamic range selected by the userselected dB/division. A graticule along the bottom of the display indicates the approximate frequency of the signal being displayed over a width of +/- 24 kHz. (48 kHz total.)
-   * Waterfall Display: As with the spectrum scope, the frequency is displayed along the “x” axis but the signal strength is implied by the displayed color. The newest signals are
+  * Spectral Display Modes:
+    * Spectrum Scope: This is a spectrum analyzer with the vertical divisions representing userdefinable amplitude variations of 5, 7.5, 10, 15, 20, 1 S-Unit (6dB), 2 S-Units (12dB) or 3 S-Units). The baseline (“reference level”) of the analyzer is automatically adjusted so that the signals within the displayed passband best-fit the dynamic range selected by the userselected dB/division. A graticule along the bottom of the display indicates the approximate frequency of the signal being displayed over a width of +/- 24 kHz. (48 kHz total.)
+    * Waterfall Display: As with the spectrum scope, the frequency is displayed along the “x” axis but the signal strength is implied by the displayed color. The newest signals are
 displayed along the bottom of the screen, but as new readings arrive, the representations of
 the older signals are shifted upwards giving an ephemeral time record of recent activity on
 nearby frequencies. There are several options for color “palettes” that range from simple
 grayscale to “cold-hot” to “rainbow” to represent weak to strong signals.
-   * There is also a “Magnify” mode for both the Spectrum Scope and Waterfall Display mode that provides 2x magnification, reducing the visible spectral width to just +/- 12 kHz (24 kHz total.)
+    * There is also a “Magnify” mode for both the Spectrum Scope and Waterfall Display mode that provides 2x magnification, reducing the visible spectral width to just +/- 12 kHz (24 kHz total.)
 Both the Spectrum Scope and Waterfall Display are very highly configurable. It is possible to disable one or both spectral display modes if desired.
 
   * Large-signal handling capability: Continuous “Clip Warning” occurs above approximately -28 dBm and actual A/D clipping and distortion occurs at and above approximately -18 dBm for signals +/- the local oscillator frequency and higher for signals outside this range.
@@ -88,11 +88,11 @@ settings.
     * As low as 6.5 volts, receive-only: Only very low transmit power may be possible –
 distortion on peak audio (SSB, AM) may occur.
 
- * Current consumption:
+  * Current consumption:
     * Receive:
       * Unmodified, approx. 410mA on 40 meters and below at 13.0 volts, approx. 440 mA on 10 meters, minimum volume, maximum display brightness.
-    * The selection of minimum display brightness can reduce this by 40-60mA.
-    * The modification to the PA drivers to switch off bias when not in TX mode can reduce this by a further 30-60 mA.
+      * The selection of minimum display brightness can reduce this by 40-60mA.
+      * The modification to the PA drivers to switch off bias when not in TX mode can reduce this by a further 30-60 mA.
     * Power off: 
       * <5 mA if the PA driver bias modification is performed. (If this modification is not performed it is recommended that power be disconnected from the transceiver as the PA driver transistors will be biased on even when the power is turned off, causing 30-60 mA of standing current.)  
       * With modification RF-04-:-010 from [German mcHF Project Group](http://www.amateurfunk-sulingen.de/mchf-projekt/modifikationen#start) consumton in power off is <0.5uA.
