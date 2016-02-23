@@ -12,7 +12,7 @@ bandwidth, better than -120 dBm (0.22uV) in a 300 Hz bandwidth
 The above specifications are for a receiver on which the published sensitivity
 modifications are performed.
 
-• Frequency coverage: 60, 80, 60, 40, 30, 20, 17, 15, 12 and 10 meter amateur bands, transmit.
+• Frequency coverage: 160, 80, 60, 40, 30, 20, 17, 15, 12 and 10 meter amateur bands, transmit.
 Receive: 3.5-30 MHz nominal including general coverage, 1.8-32 MHz at reduced specifications.
 ◦ Note that the ability of the Si570 to tune the radio below 2.5 MHz is not guaranteed in its
 specifications, but most units have enough range to tune just below 1.8 Mhz. Maybe there are some small gaps where LO does not work - if it works, it works fine. Indicator is the color of the frequency digits:
