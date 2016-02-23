@@ -1,4 +1,4 @@
-# Approximate specifications of the mcHF transceiver for firmware version 0.0.219.27
+# Approximate Specifications of the mcHF Transceiver for Firmware Version 0.0.219.27
 
 based on a document from Clint Turner, KA7OEI 
 
