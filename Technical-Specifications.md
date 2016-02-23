@@ -27,7 +27,7 @@ Indicator is the color of the frequency digits:
  * yellow: mostly working, maybe there are some small gaps
  * red: not working
 
-  * Spectral Display Modes:
+ * Spectral Display Modes:
     * Spectrum Scope: This is a spectrum analyzer with the vertical divisions representing userdefinable amplitude variations of 5, 7.5, 10, 15, 20, 1 S-Unit (6dB), 2 S-Units (12dB) or 3 S-Units). The baseline (“reference level”) of the analyzer is automatically adjusted so that the signals within the displayed passband best-fit the dynamic range selected by the userselected dB/division. A graticule along the bottom of the display indicates the approximate frequency of the signal being displayed over a width of +/- 24 kHz. (48 kHz total.)
     * Waterfall Display: As with the spectrum scope, the frequency is displayed along the “x” axis but the signal strength is implied by the displayed color. The newest signals are
 displayed along the bottom of the screen, but as new readings arrive, the representations of
