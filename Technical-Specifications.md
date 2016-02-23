@@ -26,13 +26,13 @@ Indicator is the color of the frequency digits:
       * red: not working
 
  * Spectral Display Modes:
-    * Spectrum Scope: This is a spectrum analyzer with the vertical divisions representing userdefinable amplitude variations of 5, 7.5, 10, 15, 20, 1 S-Unit (6dB), 2 S-Units (12dB) or 3 S-Units). The baseline (“reference level”) of the analyzer is automatically adjusted so that the signals within the displayed passband best-fit the dynamic range selected by the userselected dB/division. A graticule along the bottom of the display indicates the approximate frequency of the signal being displayed over a width of +/- 24 kHz. (48 kHz total.)
-    * Waterfall Display: As with the spectrum scope, the frequency is displayed along the “x” axis but the signal strength is implied by the displayed color. The newest signals are
+   * Spectrum Scope: This is a spectrum analyzer with the vertical divisions representing userdefinable amplitude variations of 5, 7.5, 10, 15, 20, 1 S-Unit (6dB), 2 S-Units (12dB) or 3 S-Units). The baseline (“reference level”) of the analyzer is automatically adjusted so that the signals within the displayed passband best-fit the dynamic range selected by the userselected dB/division. A graticule along the bottom of the display indicates the approximate frequency of the signal being displayed over a width of +/- 24 kHz. (48 kHz total.)
+   * Waterfall Display: As with the spectrum scope, the frequency is displayed along the “x” axis but the signal strength is implied by the displayed color. The newest signals are
 displayed along the bottom of the screen, but as new readings arrive, the representations of
 the older signals are shifted upwards giving an ephemeral time record of recent activity on
 nearby frequencies. There are several options for color “palettes” that range from simple
 grayscale to “cold-hot” to “rainbow” to represent weak to strong signals.
-    * There is also a “Magnify” mode for both the Spectrum Scope and Waterfall Display mode that provides 2x magnification, reducing the visible spectral width to just +/- 12 kHz (24 kHz total.)
+   * There is also a “Magnify” mode for both the Spectrum Scope and Waterfall Display mode that provides 2x magnification, reducing the visible spectral width to just +/- 12 kHz (24 kHz total.)
 Both the Spectrum Scope and Waterfall Display are very highly configurable. It is possible to disable one or both spectral display modes if desired.
 
   * Large-signal handling capability: Continuous “Clip Warning” occurs above approximately -28 dBm and actual A/D clipping and distortion occurs at and above approximately -18 dBm for signals +/- the local oscillator frequency and higher for signals outside this range.
@@ -44,7 +44,7 @@ this: Follow the discussions in the Yahoo group.
 transceiver in the case or better with the TCXO active. (It can be much better than this.)
 
   * Available TX/RX modes in this firmware version: 
-     * CW, USB, LSB, AM (full-carrier, double-sideband) and FM. AM transmit and FM transmit/receive capabilities are 
+    * CW, USB, LSB, AM (full-carrier, double-sideband) and FM. AM transmit and FM transmit/receive capabilities are 
 available ONLY if the “frequency translate” is activated (highly recommended!)
 
   * FM options: Carrier (ultrasonic) squelch, subaudible tone encoding and decoding, tone burst (“whistle up”) generation, “narrow” (+/-2.5 kHz) and “wide” (+/-5 kHz) deviation and the selection of 7.2, 10, 12 or 15 kHz pre-detection receive bandwidths.
