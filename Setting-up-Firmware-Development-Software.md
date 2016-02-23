@@ -1,1 +1,109 @@
-2do
+# Building the Software
+
+Building and installing the firmware is quite easy. 
+However, please read and follow the instructions outlined below before asking. 
+If you feel that the instructions can be improved, extended, shortened: 
+Feel free to do so and share your knowledge with all of us. 
+Log into your GitHub account and start improving this document. Thank you!
+
+## Requirements and Setup
+### Basic Software for Compilation
+The project uses gcc for compilation. Other compilers have not been tested and are not supported by the build environment. Feel free to add support for other compilers.
+
+Currently gcc versions 4.9 and 5.2 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
+
+#### Linux
+Use of standard compiler and tools packages included works for Ubuntu 15.04 and newer. Use `apt-get install gcc-arm-linux-gnueabihf` to get the newest available compiler release including all tools required to build the firmware.
+
+##### Debian-based Systems.
+See [Cross Tool Chains Wiki](https://wiki.debian.org/CrossToolchains) 
+
+#### Windows
+##### GCC Compiler for ARM
+The [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded) provides installers for Windows and more.
+Download the most recent installer and run it, leaving all settings to the defaults.
+
+#### Do I need git to be installed and to have a GitHub account?
+No, not for compiling and debugging. But for contributing, getting up-to-date source code easily, collaborating, .... That's way we recommend strongly to have both.
+
+### Hard- and Software for Flashing and Debugging
+### IDEs
+#### GNU ARM Eclipse
+Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarmeclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
+
+Do not forget to install the packs for the STM32F4 processor. Detailled instructions for this step may appear here in future.
+
+#### CoIDE 
+CoIDE is a all-in-one IDE for ARM processors on Windows. It is simpler to use than Eclipse but also less extensible. 
+
+The GitHub project contains a working [CoIDE](http://www1.coocox.org/index.html) 1.7.x project. Download [CoIDE 1.7.8](http://www.coocox.org/download/Tools/CoIDE-1.7.8.exe). In addition you will need only a GCC ARM Tool Chain. Follow the instructions given [above](#gcc-compiler-for-arm) to install one.
+ 
+
+## Running a build
+### On the  Command Line 
+#### On Linux Systems
+```
+cd mchf-eclipse
+make
+```
+will produce, if successful, the file firmware `mchf.bin` in this directory. `make clean` will remove all generated files.
+
+```
+make bootloader
+``` 
+will compile the bootloader code.
+
+If it fails, make sure that all the required tools are in the execution path. 
+
+#### On Windows Systems
+
+May or may not work, not documented. 
+
+### With an IDE
+#### CoIDE
+  * Start IDE, open project using file `firmware.coproj`. 
+  * Run "Project->Build Project".
+  * Resulting firmware file is placed by default in firmware_target/Debug
+  
+#### Eclipse
+  * Import project using "File->Import->General->Existing Project".
+  * Run "Project->Build". Build uses make just like a  command line build.
+  * Resulting firmware file is in project root directory.
+
+## Installing the binary
+There are different ways how to get the newly built binary on the mcHF. While the first two alternatives work, the third choice which uses a USB dongle, 
+is the quickest way to do it and the only one which gives you also full debugging support in real-time.
+ 
+### Flashing using an USB Pendrive DF8OE Bootloader
+  * Make sure you have the DF8OE bootloader (the one which is built from the sources in this project) installed on your machine.
+  * Put the file `mchf.bin` on a supported USB stick, connect stick using OTG cable to mini-USB socket of mcHF
+  * Boot with the button BAND- pressed.
+
+### Flashing using mcHF Manager M0NKA Bootloader on Windows
+  * Make sure you have the M0NKA bootloader (the one which can be downloaded from [M0NKA mcHF pages]() installed on your machine.
+  * Boot with the button BAND- pressed. Red and green led should flash alternatively
+  * Now connect mcHF mini USB port with PC. Install mcHF Manager driver manually for the now appearing device.
+
+#### Flashing using the ST-Link V2 USB interface
+
+  * Get yourself a ST-LINK V2 compatible USB stick. These sell for 8-15USD/EUR/GBP on Amazon.
+  * Update to newest stick to newest ST LINK V2 firmware. This solves some issues. 
+  * Solder a 4 pin strip 90 degrees to connector P4
+  * Solder another pin from a  pin strip to a place where you can get a ground connection (or clip a wire to the casing of one of the USB sockets)
+  * Connect SWDIO,SWCLK,NRST to the respective pins on P4. Connect ground pin from stick to mcHF. At this point latest the mcHF will go into reset.
+  * Connect stick to PC, use either direct connection or good cables/hubs. Bad USB extension cables caused problems during flashing.
+  * Now put your finger on the Power button and do not release it. If your machine shuts down completely at this point, you have to supply permanently power (3.3V to the MCU). 
+  * CoIDE:   
+	* Just press the "Flash" button. This will start first the flashing and then start the mcHF. 
+  * Eclipse: 
+    * Make sure you have the right run configuration selected. 
+	* Just press the "Run" button. This will start first the flashing then start the mcHF.
+  * Command Line: 
+    * Start openocd with `openocd -f support/MCHF.cfg` . This should produce some output and mention the successful connection to the target MCU.
+	* Start gdb with `gdb mchf.elf` . Yes, `mchf.elf` not `mchf.bin`
+	* TBD
+	
+## Debugging
+TBD
+### Debugging Tips
+ 
