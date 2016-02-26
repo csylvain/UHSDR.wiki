@@ -1,11 +1,14 @@
 All modifications are named according to a scheme. Generally, it is useful to first modify as little as possible, because then you have an easier troubleshooting when something goes wrong.
-(WW-XX-Y-ZZZ)
-WW: RF = RF PCB, UI = UI PCB
-XX: PCB Revision
-Y "N" = modification with normal priority, "H" = Strongly recommended modification
-ZZZ: sequential numbering of all modifications
 
-• (RF-04-N-001) The final stage tended to "dynamic overshoot". Means: depending on drive level the pa section could in addition to the desired signal emit own oscillations around 1MHz. Remedy brings a 10uF tantalum (!!) capacitor in parallel with C106.
+(WW-XX-Y-ZZZ)
+  * WW: RF = RF PCB, UI = UI PCB
+  * XX: PCB Revision
+  * Y:  "N" = modification with normal priority, "H" = Strongly recommended modification
+  * ZZZ: sequential numbering of all modifications
+
+##### RF-04-N-001 PA Overshoot
+
+The final stage tended to "dynamic overshoot". Means: depending on drive level the pa section could in addition to the desired signal emit own oscillations around 1MHz. Remedy brings a 10uF tantalum (!!) capacitor in parallel with C106.
 
 • (RF-04-N-002) The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting is C96 changed from 2.2uF to 100uF tantalum (!!).
 
