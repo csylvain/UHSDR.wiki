@@ -10,9 +10,11 @@ All modifications are named according to a scheme. Generally, it is useful to fi
 
 The final stage tended to "dynamic overshoot". Means: depending on drive level the pa section could in addition to the desired signal emit own oscillations around 1MHz. Remedy brings a 10uF tantalum (!!) capacitor in parallel with C106.
 
-• (RF-04-N-002) The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting is C96 changed from 2.2uF to 100uF tantalum (!!).
+##### RF-04-N-002 PA RX Quiescent Current Reduction
+The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting is C96 changed from 2.2uF to 100uF tantalum (!!).
 
-• (UI-04-N-003) The screen is not soldered directly but put two female connectors. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
+##### UI-04-N-003 Easily Removable/Replacable Display
+The screen is not soldered directly but put two female connectors. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
 To have the height of the display above the ui board not much bigger as it was before (when soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves about 3 ... 4mm cut off with scissors.
 
 • (UI-04-N-004) R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder otherwise the future use of the touch function of the display panel. If you have the old HY28A, one may only populate when operating the display in SPI mode, otherwise you disabled even there the touch function.
