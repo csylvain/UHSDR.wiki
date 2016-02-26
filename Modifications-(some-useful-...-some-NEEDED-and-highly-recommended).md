@@ -1,0 +1,56 @@
+All modifications are named according to a scheme. Generally, it is useful to first modify as little as possible, because then you have an easier troubleshooting when something goes wrong.
+(WW-XX-Y-ZZZ)
+WW: RF = RF PCB, UI = UI PCB
+XX: PCB Revision
+Y ":" = modification with normal priority, "!" = Strongly recommended modification
+ZZZ: sequential numbering of all modifications
+
+• (RF-04 - - 001) The final stage tended to "dynamic overshoot". Means: depending on drive level the pa section could in addition to the desired signal emit own oscillations around 1MHz. Remedy brings a 10uF tantalum (!!) capacitor in parallel with C106.
+
+• (RF-04 - - 002) The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting is C96 changed from 2.2uF to 100uF tantalum (!!).
+
+• (UI-04 - - 003) The screen is not soldered directly but put two female connectors. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
+To have the height of the display above the ui board not much bigger as it was before (when soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves about 3 ... 4mm cut off with scissors.
+
+• (UI-04 - - 004) R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder otherwise the future use of the touch function of the display panel. If you have the old HY28A, one may only populate when operating the display in SPI mode, otherwise you disabled even there the touch function.
+
+• (RF-04 - - 005) The phasing of the I / Q-audio signals is changed by a series circuit of capacitors. To minimize, the phase differences in both channels C71 and C73 are replaced by 0R resistors.
+
+• (UI-04 - - 006) The harmonics of the display PWM dimming schemes can cause interference. To minimize this, the electrolytic capacitor C74a is replaced with a tantalum capacitor of equal value. (better use no dimming at all cause it also adds noise to receiving signal sometimes)
+
+• (RF-04 - - 007) The PIN diodes for switching the antenna switch is not a low enough through, thereby the sensitivity of the receiver is reduced. As a remedy, is replaced by 220R and R54 22K by 3.9K R53 1K. (another mod is in development where the switching diodes will be replaced with a relay contact)
+
+• (UI-04 - - 008) Chokes RFC1-RFC3 on the ui board be changed from 4,7uH to 47uH.
+
+• (RF-04 - - 018) The transistor Q2 and the resistor R40 omitted. The entire receiver scheme is now "disappeared" in the firmware and the sound chip. An assembly of these two components would only weaken the sensitivity of the receiver.
+
+• (UI-04 - - 020) The two pins of P6 be extended wire with a few centimeters and mounted in the housing that later easily reprogram the bootloader is possible without having to disassemble half machine.
+
+• (! UI 04 - - 021) is "moved" after (UI-04 -: - 025). Those who had already performed this mod, removed the wires please again.
+
+• (RF-04 - - 023) In the SWR measuring bridge is a design error. The end of the many windings of T3, which now goes to the RF side of the final stage, has to be pulled from his pad again. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and solder the drawn end of the wire there again. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
+
+• (AG-xx - - 024) To make it possible to change boards with other users , we should set us on a consistent use of the male and female bar. From "grown reasons" we propose the use of the female connector on the UI board and using the plug connector for the RF board. (that way you have no power pins but power in sockets ... and not easy to make a short then)
+
+• (UI-04 - - 027)To prevent damaging the STM32F4 with static (dis)charges on the keyer lines and on the PTT line two zener diodes of 3.3v should be connected at those lines towards ground. These signal lines can be found on pin 12 and 13 on the ui board (and the diodes can be directly soldered to the board at those pins)
+
+• (RF-04 -: - 009) The two gate resistors R81 and R82 were of 220R reduced to 100R (only if the amplifier has self oscillatiion at high output levels).
+
+• (RF-04 -: - 010) At high speaker volume, the ripple of the 8V supply voltage coupled to the receiver mixer. Why is the NF-amplifier connected to the stabilized voltage? It can be connected directly to the 12V input voltage with a FET. Current change caused by higher volume levels now no longer influence the regulated voltage for the internal receiver stages. 
+
+Additionally, I have connected this switched 12V input to the 8V voltage regulator and the two voltage divider elements directly to the 12V. As a result, the quiescent current consumption in "off" mode is now fallen to less than 1uA. (THIS IS THE POWER OFF MOD!)
+The following changes are necessary:
+- On the ui board is the line "PC13" from the processor to the power switch and the header below the LCD . The line has to be cut and a diode has to be added in this line (anode to the processor out)
+(now you know why not solder the screen direct to the board!! that mod is behind the display)
+
+- On the rf board Pin4 from U3 is pulled out of the board as well as the sides of R9 and R13, which will go to 12V.
+(solder the resistors vertical on the board so the second side stays free in the air) ... These three connectors are now merged with wire and attached to SW_12V of the new circuit.
+
+- The rest will be seen from the unique labels of the new circuit is wired. On the right, the place can be seen where the additional diode is installed. The site is located on the ui board below the LCD. The cathode of the diode is then in the picture above and below the anode (for STM32F4 out).
+
+here the needed pictures
+
+http://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png
+
+http://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png
+
