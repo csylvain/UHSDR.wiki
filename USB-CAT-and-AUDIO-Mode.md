@@ -1,0 +1,45 @@
+(Described functionality is available in firmware releases 0.219.27.4 or newer, will become part of testing/master in near future)
+
+The provided USB CAT functions (Computer Aided Tuning) in combination with the integrated USB Audio Interface enable you to:
+  * Use standard HAM software to control many aspects of the receiver (tuning, modes, PTT). This is enabled by an emulated serial COM port using the well-documented protocol of Yaseu FT-817 receivers.
+  * Streaming of the mcHF audio to your PC by use of a virtual microphone interface via USB. You can use this with any audio recording software or HAM software accepting soundcard input.
+  * Transmitting audio from the PC via USB to the mcHF. Use with any soundcard compatible HAM software or audio tools.
+  * Use the mcHF as SDR RF frontend for SDR software such as HDSDR, SDR# and others accepting sound card in- and output. That means you not only can receive IQ data but also transmit (e.g. with HDSDR). Bandwitdh is limited by the A/D conversion and sample rate in the mcHF (which is 48khz/16bits per sample).
+
+All of this requires just a single USB cable.
+
+## Enabling/Disabling USB CAT/AUDIO.
+  * In the Configuration menu is entry 220 CAT-MODE. You have to set this to ON. This setting is stored permanently in the configuration. You only have to enabled it once, store the configurations e.g. by normal power-off. 
+  * Connect your PC to the mini-USB port.
+  * Linux machines will now automatically detect both the virtual com port as /dev/ttyACM? and also the audio is automatically detected. Depending on the Linux sound package you are using, you may not see the capture device (sound in) in all programs. Pulse Audio does work, ALSA seems to have trouble seeing the capture interface. This may improve in future.
+  * Windows machines should load the audio in and out driver without problems. However, the virtual COM port needs special care on all Windows Version upto and including Windows 8.1. Windows 10 loads the right drivers automatically.
+All Windows version from XP on can operate the serial after installation of a "special" driver information file. See below for instructions.
+
+## Programs know to work
+### Programs for controlling the rig
+All HAMLIB based programs should be able to control the main aspects if the FT-817 is available as choice. Baud Rate / Communication speed is not relevant. To transmit use the CAT PTT option if possible. RTS/DTR based PTT control is not supported. Please note that the FT-817 emulation is not complete. Especially programs reading and writing to EEPROM locations in  order to activate certain specific FT-817 function will not be able to do so for obvious reasons. Very important EEPROM locations can be implemented if the respective functionality is present in the mcHF. Do it by yourself and contribute or ask for assistance if CAT control does not work as expected. 
+
+ * Omni-rig using FT-817 protocol
+ * HamRadioDeluxe 5.x using FT-817 protcol 
+
+### Programs used to receive/transmit digital modes
+You will need to set the transmit source to "DIGITAL" in menu 060 TX AUDIO Source if you plan to transmit audio  from PC via USB.
+
+  * FLDigi (Linux/Windows): works as expected using HAMLIB FT-817 control
+  * WSJT-X: works as expected using HAMLIB FT-817 control
+
+### SDR Programs for use with IQ Data
+You can configure the mcHF to stream IQ data  to the PC instead of processed audio (default) using the DIG IQ setting in menu 060 TX AUDIO Source. This will also automatically switch the stream from PC to mcHF to use I/Q Data. Technical parameters of the delivered/accepted IQ stream is 48khz sample rate, left channel I, right channel Q. Data is 16 bits. 
+You may want to play with configuration menu 400 which allows you to define the communicated mcHF frequency. This  is either center frequency (default setting), i.e. LO frequency.  Or it is the TUNE frequency, the frequency you see in the mcHF display, this typically 6 or 12 khz off center.
+
+  * SDR#: soundcard receive
+  * HDSDR: soundcard receive and transmit, rig control via Omnirig. 
+
+## Installation on  Windows XP - 8.1
+TBW  
+  
+ 
+
+
+
+
