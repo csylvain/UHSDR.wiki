@@ -10,4 +10,4 @@ You can verify pinout on LCD if you pull off from ui board.
 In this state ui board mod is ready for work with HY28B. If you jumper LCD to parallel it will work in parallel mode, if you jumper to SPI (upper from the both possibilities) display will work in SPI mode if you use firmware > 0.219.4.0
 
 **Attention:**
-Only add this modification if you run HY28B LCD in SPI mode. **If you run LCD in parallel mode and do this mod you will get a wgite screen.**
+Only add this modification if you run HY28B LCD in SPI mode. **If you run LCD in parallel mode and do this mod you will get a white screen.**
