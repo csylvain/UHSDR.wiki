@@ -2,7 +2,7 @@
 This wiki will serve as an community edited clearing house of information on the mcHF radio. Internal wiki pages are listed in the side box to the right.  There are currently several good sources of information on the mcHF.  The first is of course Chris's [webpage](http://www.m0nka.co.uk).  There is also a [yahoo group](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/info) where most of the development discussion occurs.  The [files](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/files) section of the yahoo group contains a wealth of community supplied documentation and modifications.
 
 # Building the mcHF #
-## Suggested tools, equipment and techniques ##
+## Suggested tools, equipment and techniques ## 
 
 Builders of the mcHF should have access to a quality soldering iron.  Good temperature control of the soldering station is essential to working with the small SMT based components which comprise the mcHF radio.  A good pair of ESD safe tweezers should also be available along with a jewelers loupe or desk mounted magnifier.
 
@@ -38,4 +38,6 @@ Currently there are two methods of getting the firmware onto the radio
 
 # Contributing #
 
-The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code.  We also have a page describing how to setup a development enviroment for the radio on several platforms [here](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software)
+The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code.  
+
+## [Setting up a build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software) ##
