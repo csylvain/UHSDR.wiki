@@ -1,7 +1,7 @@
-1) Remove R30, R31, R32. These three bridges connect MOSI, MISO and SCK to the positions of the "old" HY28A and shuld only be applied if you use old HY28A *AND* want to run SPI mode.
+1) Remove R30, R31, R32. These three bridges connect MOSI, MISO and SCK to the positions of the "old" HY28A and should only be applied if you use old HY28A *AND* want to run SPI mode.
 
 **Attention:**
-**If you run LCD in parallel mode and do not remove R30...R32 you will get a white screen.**
+**If you run LCD in parallel mode and do not remove R30...R32 you will get a white screen when you use firmware newer than 219.24**
 
 2) Add three wires to the new locations of the signals for HY28B:
 - R33 --> Pin16 LCD (LCD_SDO)
