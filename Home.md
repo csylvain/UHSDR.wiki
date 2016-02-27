@@ -2,7 +2,8 @@
 This wiki will serve as an community edited clearing house of information on the mcHF radio. Internal wiki pages are listed in the side box to the right.  There are currently several good sources of information on the mcHF.  The first is of course Chris's [webpage](http://www.m0nka.co.uk).  There is also a [yahoo group](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/info) where most of the development discussion occurs.  The [files](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/files) section of the yahoo group contains a wealth of community supplied documentation and modifications.
 
 # Building the mcHF #
-## Suggested tools, equipment and techniques ## 
+
+## Suggested tools, equipment and techniques ##
 
 Builders of the mcHF should have access to a quality soldering iron.  Good temperature control of the soldering station is essential to working with the small SMT based components which comprise the mcHF radio.  A good pair of ESD safe tweezers should also be available along with a jewelers loupe or desk mounted magnifier.
 
