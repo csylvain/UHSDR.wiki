@@ -73,8 +73,8 @@ http://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png
 http://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png
 
 ##### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
-If you have old UI board (rev. 03 and older), and want that new features according newer FWs works fluently, you have to add additional EEPROM on it. EEPROM should be located just above C73  (see attached link). You have available two EEPROMs for use, both 1Mb, 24LC1025 or newer 24LC1026. Because there are minor differences between their pinouts please follow instructions below:
-Be aware, this modification is for UI Board Rev. 03 or older only!
+If you have old UI board (rev. 03 and older), and want that new features according newer FWs works fluently, you have to add additional EEPROM on it. EEPROM should be located just above C73  (see attached link). You can use two EEPROMs, both 1Mb, 24LC1025 or newer 24LC1026. Because they are minor different inside, please follow instructions below:
+Be aware that this modification is suitable for UI Board Rev. 03 or older only!
 
 Using EEPROM 24LC1025:
 1. Cut off pins 1 and 2.>>>
