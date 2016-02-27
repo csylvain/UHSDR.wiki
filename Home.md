@@ -16,7 +16,7 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly ##
 ## Testing and alignment ##
-## Performance enhancements and suggested modifications ##
+## [Recommended Modifcations](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications) ##
 
 # Operating with the mcHF #
 ## Updating the firmware ##
