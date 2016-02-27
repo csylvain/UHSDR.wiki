@@ -96,7 +96,7 @@ distortion on peak audio (SSB, AM) may occur.
     * Power off: 
       * <5 mA if the PA driver bias modification is performed. (If this modification is not performed it is recommended that power be disconnected from the transceiver as the PA driver transistors will be biased on even when the power is turned off, causing 30-60 mA of standing current.)  
       * With modification RF-04-:-010 from [German mcHF Project Group](http://www.amateurfunk-sulingen.de/mchf-projekt/modifikationen#start) consumption in power off is <0.5uA.
-    * Transmit (At 13.0 volts power supply)(TODO):  
+    * Transmit (At 13.0 volts power supply)(**TODO**):  
       * at full power around 3A  
       * at 5W around 2.5A  
 
