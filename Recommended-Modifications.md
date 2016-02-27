@@ -77,19 +77,19 @@ If you have old UI board (rev. 03 and below), and want that new features accordi
 Be aware, this modification is for UI Board Rev. 03 or older only!
 
 Using EEPROM 24LC1025:
-1. Cut off pins 1 and 2.
-2. Bend pins 3, 5, 6 and 8 straight out.
-3. Solder pins 4 and 7 on surface (GND).
-4. Solder SMD capacitor 100nF between pin 3 and GND.
-5. Connect pin 5 to R22 and pin 6 to R21.
+1. Cut off pins 1 and 2.>>>
+2. Bend pins 3, 5, 6 and 8 straight out. >>>
+3. Solder pins 4 and 7 on surface (GND). >>>
+4. Solder SMD capacitor 100nF between pin 3 and GND. >>>
+5. Connect pin 5 to R22 and pin 6 to R21. >>>
 6. Connect + pole of C17 to pins 3 and 8.
 
 Using EEPROM 24LC1026:
-1. Cut off pins 1, 2 and 3.
-2. Bend pins 5, 6 and 8 straight out.
-3. Solder pins 4 and 7 on surface (GND).
-4. Solder SMD capacitor 100nF between pin 8 and GND.
-5. Connect pin 5 to R22 and pin 6 to R21.
+1. Cut off pins 1, 2 and 3. >>>
+2. Bend pins 5, 6 and 8 straight out. >>>
+3. Solder pins 4 and 7 on surface (GND). >>>
+4. Solder SMD capacitor 100nF between pin 8 and GND. >>>
+5. Connect pin 5 to R22 and pin 6 to R21. >>>
 6. Connect + pole of C17 and pin 8.
 
 [EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
