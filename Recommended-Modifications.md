@@ -80,7 +80,7 @@ Using EEPROM 24LC1025:
 1. Cut off pins 1 and 2.>>>
 2. Bend pins 3, 5, 6 and 8 straight out. >>>
 3. Solder pins 4 and 7 on surface (GND). >>>
-4. Solder SMD capacitor 100nF between pin 3 and GND. >>>
+4. Solder SMD capacitor 100nF between pin 3 and GND (surface). >>>
 5. Connect pin 5 to R22 and pin 6 to R21. >>>
 6. Connect + pole of C17 to pins 3 and 8.
 
