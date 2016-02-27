@@ -35,4 +35,7 @@ Currently there are two methods of getting the firmware onto the radio
 
 ## [USB CAT and Audio support](https://github.com/df8oe/mchf-github/wiki/USB-CAT-and-AUDIO-Mode) ##
 
-A good explanation of github workflow: [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+
+# Contributing #
+
+The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code.  We also have a page describing how to setup a development enviroment for the radio on several platforms [here](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software)
