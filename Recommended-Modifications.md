@@ -72,3 +72,5 @@ http://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png
 
 http://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png
 
+##### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
+
