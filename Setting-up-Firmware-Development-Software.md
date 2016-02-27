@@ -70,7 +70,29 @@ If it fails, make sure that all the required tools are in the execution path.
 
 #### On Windows Systems
 
-May or may not work, not documented. 
+- install MinGW  
+- install gcc-arm  
+- install git, git-sh  
+
+- edit mcHF Makefile like this:  
+`#PREFIX = /usr`  
+`PREFIX = „path to gccarm“ (like c:/programs/gccarm)`  
+and  
+`clean:`  
+`#    $(RM) $(call FixPath,$(OBJS))`  
+`#    $(RM) $(call FixPath,$(LPRJ).elf)`  
+`#    $(RM) $(call FixPath,$(PRJ).bin)`  
+`#    $(RM) $(call FixPath,$(LPRJ).map)`  
+`#    $(RM) $(call FixPath,*~)`  
+`$(RM) $(OBJS)`  
+`$(RM) $(LPRJ).elf`  
+`$(RM) $(PRJ).bin`  
+`$(RM) $(LPRJ).map`  
+`$(RM) *~`  
+
+After that it performs the same way as on Linux.  
+`make clean`  
+`make`  
 
 ### With an IDE
 #### CoIDE
