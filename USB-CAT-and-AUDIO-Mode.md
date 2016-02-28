@@ -36,9 +36,22 @@ You may want to play with configuration menu 400 which allows you to define the 
   * HDSDR: soundcard receive and transmit, rig control via Omnirig. 
 
 ## Installation on  Windows XP - 8.1
-TBW  
-  
- 
+In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. 
+### Windows Vista and newer
+  * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need. Look for the file stmcdc.inf. 
+  * Modify this file by replacing the respective part of the file with the following lines
+```
+[DeviceList.NT]
+%DESCRIPTION%=DriverInstall,USB\VID_0483&PID_5732&MI_00
+
+[DeviceList.NTamd64]
+%DESCRIPTION%=DriverInstall,USB\VID_0483&PID_5732&MI_00
+```
+
+Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are done.
+
+### Windows XP
+You need Win XP SP3 or have to find usbser.sys. Then follow the instructions above (worked for some) or point the device directly to the usbser.sys file (worked for others). 
 
 
 
