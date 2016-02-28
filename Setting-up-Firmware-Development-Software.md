@@ -125,7 +125,7 @@ is the quickest way to do it and the only one which gives you also full debuggin
   * Boot with the button BAND- pressed. Red and green led should flash alternatively
   * Now connect mcHF mini USB port with PC. Install mcHF Manager driver manually for the now appearing device.
 
-#### Flashing using the ST-Link V2 USB interface
+### Flashing using the ST-Link V2 USB interface
   * Connect stick to PC, use either direct connection or good cables/hubs. Bad USB extension cables caused problems during flashing.
   * Now put your finger on the Power button and do not release it. If your machine shuts down completely at this point, you have to supply permanently power (3.3V to the MCU). 
   * CoIDE:   
