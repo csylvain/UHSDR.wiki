@@ -109,7 +109,7 @@ make
 #### Eclipse
   * Import project using "File->Import->General->Existing Project".
   * Run "Project->Build". Build uses make just like a  command line build.
-  * Resulting firmware file is in project root directory.
+  * Resulting firmware file (mchf.bin) is in directory "Debug" (default) or "Release" depending on the used build configuration.
 
 ## Installing the binary
 There are different ways how to get the newly built binary on the mcHF. While the first two alternatives work, the third choice which uses a USB dongle, 
