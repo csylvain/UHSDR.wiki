@@ -54,5 +54,13 @@ Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are don
 You need Win XP SP3 or have to find usbser.sys. Then follow the instructions above (worked for some) or point the device directly to the usbser.sys file (worked for others). 
 
 
+## FAQ
+### I can see the Speaker/Microphone device but no sound is coming from/going to the mcHF. I have used an experimental firmware with USB Audio before.
+This might be caused by the sample rate change. You have to tell Windows to  switch to the right sample rate (16bit stereo, 48000 Hz). 
+  1. Right click on the loudspeaker  symbol in the Windows taskbar. Select *Recording Devices*.
+  2. Select STM Microphone entry and click on *Properties*.
+  3. Click on *Advanced* tab, and set the right Default Format: 2 channel, 48000 Hz, DVD Quality
+
+
 
 
