@@ -72,7 +72,7 @@ If it fails, make sure that all the required tools are in the execution path.
 
 - install MinGW  
 - install gcc-arm  
-- install git, git-sh  
+- (install git, git-shell)  
 
 - edit mcHF Makefile like this:  
 ```
