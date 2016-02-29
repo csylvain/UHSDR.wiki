@@ -60,6 +60,8 @@ This might be caused by the sample rate change. You have to tell Windows to  swi
   1. Right click on the loudspeaker  symbol in the Windows taskbar. Select *Recording Devices*.
   2. Select STM Microphone entry and click on *Properties*.
   3. Click on *Advanced* tab, and set the right Default Format: 2 channel, 48000 Hz, DVD Quality
+  4. Repeat 1. - 3. for Playback Device, STM Speaker
+
 
 
 
