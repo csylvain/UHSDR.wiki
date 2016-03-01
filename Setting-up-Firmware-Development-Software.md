@@ -40,11 +40,12 @@ The GitHub project contains a working [CoIDE](http://www1.coocox.org/index.html)
 
 ### Hardware for Flashing and Debugging
 #### ST-LINK V2
-  * Get yourself a ST-LINK V2 compatible USB stick. These sell for 8-15USD/EUR/GBP on Amazon.
+  * Get yourself a ST-LINK V2 compatible USB stick. These sell for 8-15USD/EUR/GBP on Amazon
   * Update to newest stick to newest ST LINK V2 firmware. This solves some issues. 
   * Solder a 4 pin strip 90 degrees to connector P4
   * Solder another pin from a  pin strip to a place where you can get a ground connection (or clip a wire to the casing of one of the USB sockets)
   * Connect SWDIO,SWCLK,NRST to the respective pins on P4. Connect ground pin from stick to mcHF. At this point latest the mcHF will go into reset.
+  * Use a *SHORT* cable to connect ST-LINK and mcHF. Less than 10cm is recommended. All sort of sporadic errors happen with longer cables. You have been warned. 
 
 #### Other HW Debuggers for ARM
 There are many other hardware interfaces on the market for debugging ARM processors. If you buy one of these and get to work, just document it here. In other words: Not yet supported.
