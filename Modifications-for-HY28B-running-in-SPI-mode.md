@@ -17,7 +17,8 @@ Only add this modification if you run HY28B LCD in SPI mode. **If you run LCD in
 
 --------------------------------------------------------------------------------------------------------------
 
-Message from the Group may make this clearer:-
+Message '5208' from the Group may make this clearer:-
+
 5208Re:: Query on LCD for MCHF
 Expand Messages
 •	df8oe
@@ -38,5 +39,5 @@ Preview by Yahoo
  
 When using actual firmware >= 219.27.0 there will be no significant difference in speed between parallel and SPI mode.
 vy 73 de
-Andreas, DF8OE
+Andreas, DF8OE         <added by vk3pe>
 
