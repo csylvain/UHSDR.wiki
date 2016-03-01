@@ -14,3 +14,29 @@ In this state ui board mod is ready for work with HY28B. If you jumper LCD to pa
 
 **Attention:**
 Only add this modification if you run HY28B LCD in SPI mode. **If you run LCD in parallel mode and do this mod you will get a white screen.**
+
+--------------------------------------------------------------------------------------------------------------
+
+Message from the Group may make this clearer:-
+5208Re:: Query on LCD for MCHF
+Expand Messages
+•	df8oe
+16 Feb
+The Firmware supports
+- HY28A and HY28B in 16bit parallel
+- HY28A and HY28B in SPI default (IM0 and IM1 set)
+If you want to use SPI mode, please pay attention:
+When using HY28A you have to solder R30...R32 and set jumpers IM0 and IM1 on LCD
+When using HY28B you must REMOVE (!!) R30...R32 and add some wires because of pinout for SPI changes in this version. Here you can find a schematics: 
+http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png
+
+	 		http://www.amateurfunk-sulingen.de/data/uploads/modifika... 
+
+			View on www.amateurfunk-sul... 
+Preview by Yahoo 	
+
+ 
+When using actual firmware >= 219.27.0 there will be no significant difference in speed between parallel and SPI mode.
+vy 73 de
+Andreas, DF8OE
+
