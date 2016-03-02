@@ -26,14 +26,18 @@ All HAMLIB based programs should be able to control the main aspects if the FT-8
 You will need to set the transmit source to "DIGITAL" in menu 060 TX AUDIO Source if you plan to transmit audio  from PC via USB.
 
   * FLDigi (Linux/Windows): works as expected using HAMLIB FT-817 control
-  * WSJT-X: works as expected using HAMLIB FT-817 control
+  * WSJT-X (Linux/Windows): works as expected using HAMLIB FT-817 control
+  * MMSSTV (Windows)
+  * QSSTV (Linux)
+  * Multipsk (Windows)
 
 ### SDR Programs for use with IQ Data
 You can configure the mcHF to stream IQ data  to the PC instead of processed audio (default) using the DIG IQ setting in menu 060 TX AUDIO Source. This will also automatically switch the stream from PC to mcHF to use I/Q Data. Technical parameters of the delivered/accepted IQ stream is 48khz sample rate, left channel I, right channel Q. Data is 16 bits. 
 You may want to play with configuration menu 400 which allows you to define the communicated mcHF frequency. This  is either center frequency (default setting), i.e. LO frequency.  Or it is the TUNE frequency, the frequency you see in the mcHF display, this typically 6 or 12 khz off center. Some software needs the lo to be sent via cat but most software use the tune (example all logging software, cluster spotting)
 
-  * SDR#: soundcard receive
-  * HDSDR: soundcard receive and transmit, rig control via Omnirig. 
+  * SDR# (Linux/Windows): soundcard receive (Linux needs build with MONO)
+  * HDSDR (Windows): soundcard receive and transmit, rig control via Omnirig. 
+  * GQRX (Linux)
 
 ## Installation on  Windows XP - 8.1
 In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. 
