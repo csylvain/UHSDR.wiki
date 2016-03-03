@@ -67,6 +67,9 @@ This might be caused by the sample rate change. You have to tell Windows to  swi
   4. Repeat 1. - 3. for Playback Device, STM Speaker
 
 
+### When I start transmitting using CAT, TX LED goes on for a very short time and then goes off.
 
+You are in CW-U or CW-L mode. Switch to USB or LSB. TX in CW modes is not supported yet (and not necessary with most
+HAM software). 
 
 
