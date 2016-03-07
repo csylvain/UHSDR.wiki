@@ -114,13 +114,16 @@ Due to unsymmetrical ADC converter and the leak of firmware correction the SWR c
 The clock signal on the UI board can interfere the RF board.
 To minimize is, an isolated  copper foil should be installed between the boards. The foil can be wrapped around the board.
 
-##### FW-xx-N-014
+##### FW-xx-N-014 SI570 autodetect
 There are different SI570 versions available.
 The actual firmware will automatically check the startup frequency and the I2C address.
 Check the firmware on the [github](http://df8oe.github.io/mchf-github/)
 
-##### RF-04-N-015
+##### RF-04-N-015 Replace T5
 To increase the TX power replace T5 with an self build transformer based on a BN43-2402 core.
-The primary side needs 3 wdg CuL 0.3mm, the secondary side 4 wdg. CuL with 0.3mm with an middle connection.
+The primary side needs 3 turns CuL 0.3mm, the secondary side 4 turns CuL with 0.3mm with an middle connection.
 There are some other designs using a ration 5:4 that show also good results.
 Please check the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download)
+
+##### RF-04-N-016 Replace RFC5 and RFC6
+Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm ti increase the TX power
