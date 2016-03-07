@@ -104,11 +104,13 @@ To switch the standby current with the PTT, following modification around Q3 and
 - solder a 100nF capacitor upright from the ground-base of R79
 - connect the three upright parts (R74,R74,100nF) with U2, pin1 (PTT_5V)
  
-##### RF-04-N-012 Correct unsymmetrical ADC in the SWR measurement
+##### RF-04-N-012, RF-04-N-022 Correct unsymmetrical ADC in the SWR measurement
 Due to unsymmetrical ADC converter and the leak of firmware correction the SWR circuit needs some changes to work properly:
-- Replace R59 and R60 with 0R (formner value 1K)
+- Replace R59 and R60 with 0R (former value 1K)
 - Change R58 and R62 from 100K to 2.2K
 - Change C82 and C83 from 100nF to 2.2uF
+
+Please also have a look at RF-04-!-023
 
 ##### AG-xx-N-013 Shield between the boards
 The clock signal on the UI board can interfere the RF board.
@@ -136,3 +138,34 @@ Firmware updates can be done via USB. The USB connector  must be deliver 5V:
 
 Please note that the DF8OE bootloader must be installed to use the USB firmware update (hgithub](http://df8oe.github.io/mchf-github/).
 There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
+
+
+##### UI-04-N-019 Replace U7 EEProm
+The U7 24LC01 eeprom is too small to store the configuration.
+There are different types you can install instead:
+- 24LC1025: You need to install a connection between pin3 and pin8
+- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): ll these
+can be be fitted to board without any additional changings
+
+Please note, that the EEPROM must be new or filled with 0xFF completely.
+
+It is better to install no eeprom, insteal of the 24LC01, since this is not used at all.
+If no appropriate eeprom is found, the flash is used instead.
+
+##### UI-04-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
+To switch the LCD from pio mode to SPI-mode three wires must be placed. This is possible for newer LCDs, sold after 01-2015.
+- connect R30/33 to LCD pin 16 (SDO)
+- connect R31/R34 to LCD pin 17 (SDI)
+- connect R32/R35 to LCD pin 13 (SCK)
+ [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+
+This will be used in future to get some more GPIO pins for further enhancements.
+There are big advancements in the speed of SPI mode in the last months.
+This change ist (not yet) necessary.
+
+
+
+
+
+
+
