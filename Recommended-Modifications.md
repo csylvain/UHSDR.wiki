@@ -157,11 +157,25 @@ To switch the LCD from pio mode to SPI-mode three wires must be placed. This is 
 - connect R30/33 to LCD pin 16 (SDO)
 - connect R31/R34 to LCD pin 17 (SDI)
 - connect R32/R35 to LCD pin 13 (SCK)
+
  [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
 
 This will be used in future to get some more GPIO pins for further enhancements.
 There are big advancements in the speed of SPI mode in the last months.
 This change ist (not yet) necessary.
+
+##### UI-04-N-026 Activate touchscreen (recommended to use actual FW features)
+To use touchscreen five wires must be connected.
+It is very important to remove the resistors R30..R32
+- connect PA4 MCU to LCD TP_IRQ
+- connect R30/R33  to LCD TP_SDO
+- connect R31/R34 to LCD TP_SDI
+- connect R32/R35 to LCD TP_SCK
+- connect PA9 MCU to LCD TP_CS
+
+[Schematic](http://www.amateurfunk-sulingen.de/data/uploads/ui-04-026.png)
+
+Please note, that the RED wires are only necessary to use SPI with LCD (see UI-04-N-025)
 
 
 
