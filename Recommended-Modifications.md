@@ -109,3 +109,8 @@ Due to unsymmetrical ADC converter and the leak of firmware correction the SWR c
 - Replace R59 and R60 with 0R (formner value 1K)
 - Change R58 and R62 from 100K to 2.2K
 - Change C82 and C83 from 100nF to 2.2uF
+
+##### AG-xx-N-013
+The clock signal on the UI board can interfere the RF board.
+To minimize is, an isolated  copper foil should be installed between the boards. The foil can be wrapped around the board.
+
