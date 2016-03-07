@@ -100,9 +100,9 @@ The standby current is not switched by PTT and flows also when the mcHF is switc
 To switch the standby current with the PTT, following modification around Q3 and Q4 must be done:
 - Change R74 and R76 from 2.2K to 470R
 - remove R73 and R75
-- solder R73 and R74 upright on the pad that is connected to the base
+- solder R73 and R75 upright on the pad that is connected to the base
 - solder a 100nF capacitor upright from the ground-base of R79
-- connect the three upright parts (R74,R74,100nF) with U2, pin1 (PTT_5V)
+- connect the three upright parts (R73,R75,100nF) with U2, pin1 (PTT_5V)
  
 ##### RF-04-N-012, RF-04-N-022 Correct unsymmetrical ADC in the SWR measurement
 Due to unsymmetrical ADC converter and the leak of firmware correction the SWR circuit needs some changes to work properly:
