@@ -95,4 +95,12 @@ Using EEPROM 24LC1026:
 [EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
 [EEPROM pinouts](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1940952521#zax/1940952521)
  
-
+##### RF-04-N-011 Reduce standby current
+The standby current is not switched by PTT and flows also when the mcHF is switched off.
+To switch the standby current with the PTT, following modification around Q3 and Q4 must be done:
+- Change R74 and R76 from 2.2K to 470R
+- remove R73 and R75
+- solder R73 and R74 upright on the pad that is connected to the base
+- solder a 100nF capacitor upright from the ground-base of R79
+- connect the three upright parts (R74,R74,100nF) with U2, pin1 (PTT_5V)
+ 
