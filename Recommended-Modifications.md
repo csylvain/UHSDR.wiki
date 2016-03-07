@@ -133,5 +133,6 @@ Firmware updates can be done via USB. The USB connector  must be deliver 5V:
 - Connect the 5V side of R45 through a Schottky-Diode with the 5V PIN of the USB-OTG connector
 - For safety reasons is is recommended to install a  fuse (or polyfuse) within this connection
 - Connect a 100uF/6V tantalum capacitor from the 5V pin of the USB connector to the ground
+
 Please note that the DF8OE bootloader must be installed to use the USB firmware update (hgithub](http://df8oe.github.io/mchf-github/).
 There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
