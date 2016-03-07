@@ -110,7 +110,7 @@ Due to unsymmetrical ADC converter and the leak of firmware correction the SWR c
 - Change R58 and R62 from 100K to 2.2K
 - Change C82 and C83 from 100nF to 2.2uF
 
-##### AG-xx-N-013
+##### AG-xx-N-013 Shield between the boards
 The clock signal on the UI board can interfere the RF board.
 To minimize is, an isolated  copper foil should be installed between the boards. The foil can be wrapped around the board.
 
@@ -127,3 +127,11 @@ Please check the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR 
 
 ##### RF-04-N-016 Replace RFC5 and RFC6
 Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm ti increase the TX power
+
+##### UI-04-N-017 5V on USB to use USB for firmware updates
+Firmware updates can be done via USB. The USB connector  must be deliver 5V:
+- Connect the 5V side of R45 through a Schottky-Diode with the 5V PIN of the USB-OTG connector
+- For safety reasons is is recommended to install a  fuse (or polyfuse) within this connection
+- Connect a 100uF/6V tantalum capacitor from the 5V pin of the USB connector to the ground
+Please note that the DF8OE bootloader must be installed to use the USB firmware update (hgithub](http://df8oe.github.io/mchf-github/).
+There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
