@@ -114,3 +114,8 @@ Due to unsymmetrical ADC converter and the leak of firmware correction the SWR c
 The clock signal on the UI board can interfere the RF board.
 To minimize is, an isolated  copper foil should be installed between the boards. The foil can be wrapped around the board.
 
+##### FW-xx-N-014
+There are different SI570 versions available.
+The actual firmware will automatically check the startup frequency and the I2C address.
+Check the firmware on the [github](http://df8oe.github.io/mchf-github/)
+
