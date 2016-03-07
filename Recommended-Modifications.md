@@ -104,3 +104,8 @@ To switch the standby current with the PTT, following modification around Q3 and
 - solder a 100nF capacitor upright from the ground-base of R79
 - connect the three upright parts (R74,R74,100nF) with U2, pin1 (PTT_5V)
  
+##### RF-04-N-012 Correct unsymmetrical ADC in the SWR measurement
+Due to unsymmetrical ADC converter and the leak of firmware correction the SWR circuit needs some changes to work properly:
+- Replace R59 and R60 with 0R (formner value 1K)
+- Change R58 and R62 from 100K to 2.2K
+- Change C82 and C83 from 100nF to 2.2uF
