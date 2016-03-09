@@ -45,7 +45,7 @@ is replaced by UI-04-N-025. Those who had already performed this mod, remove the
 In the SWR measuring bridge is a design error. The end of the many windings of T3, which now goes to the RF side of the final stage, has to be pulled from his pad again. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and solder the drawn end of the wire there again. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
 
 ##### AG-xx-N-024 Recommendation for connector placement on RF/UI Board
-To make it possible to change boards with other users , we should set us on a consistent use of the male and female bar. From "grown reasons" we propose the use of the female connector on the UI board and using the plug connector for the RF board. (that way you have no power pins but power in sockets ... and not easy to make a short then)
+To make it possible to change boards with other users , we should set us on a consistent use of the male and female bar. From "grown reasons" we propose the use of the female connector on the RF board and using the plug connector for the UI board. (that way you have no power pins but power in sockets ... and not easy to make a short then)
 
 ##### UI-04-N-027 Keyer Input Line ESD Protection Improvement
 To prevent damaging the STM32F4 with static (dis)charges on the keyer lines and on the PTT line two zener diodes of 3.3v should be connected at those lines towards ground. These signal lines can be found on pin 12 and 13 on the ui board (and the diodes can be directly soldered to the board at those pins)
