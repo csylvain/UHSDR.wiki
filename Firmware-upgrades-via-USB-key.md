@@ -4,7 +4,7 @@ You can now easily do firmware upgrade procedure using a simple USB memory key (
 
 As a first step you have to apply +5V to the small USB plug for this one is the one the USB-stick must be connected to. Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode and a polyfuse (or fuse) 0.5A to the +5V pin of the small USB connector. These two parts prevent externally applied 5V (via PC...) going into mcHF and prevents mcHF if +5V on USB connector is fed to GND. At last you place a capacitor (tantalum 47...220uF/6V) from uSB connector 5V to GND. Thats all you need to modify.
 
-As a second step you must program USB-stick capable bootloader to mcHF. You can find .dfu file in every branch on this GitHub. Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. After programming bootloader mcHF is ready for getting firmware updates via USB-stick.
+As a second step you must program USB-stick capable bootloader to mcHF. You can find .dfu file in every branch on this GitHub. Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [] After programming bootloader mcHF is ready for getting firmware updates via USB-stick.
 
 Procedure description:
 
