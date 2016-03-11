@@ -6,7 +6,7 @@
 2) Add three wires to the new locations of the signals for HY28B:
 - R33 --> Pin16 LCD (LCD_SDO)
 - R34 --> Pin17 LCD (LCD_SDI)
-- R35 --> Pin11 LCD (LCD_SCK)
+- R35 --> Pin13 LCD (LCD_SCK)
 
 You can verify pinout on LCD if you pull off from ui board.
 
