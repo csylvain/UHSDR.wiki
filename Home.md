@@ -41,4 +41,4 @@ Currently there are two methods of getting the firmware onto the radio
 
 The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code.  
 
-## [Setting up a build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software) ##
+## [Setting up a Firmware build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software) ##
