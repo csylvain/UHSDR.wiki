@@ -6,6 +6,9 @@ If you feel that the instructions can be improved, extended, shortened:
 Feel free to do so and share your knowledge with all of us. 
 Log into your GitHub account and start improving this document. Thank you!
 
+If you want to contribute your improvements, read  the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/master/CONTRIBUTING.md) to
+learn how to do this. 
+
 ## Requirements and Setup
 ### Basic Software for Compilation
 The project uses gcc for compilation. Other compilers have not been tested and are not supported by the build environment. Feel free to add support for other compilers.
