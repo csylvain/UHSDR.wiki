@@ -73,7 +73,7 @@ This might be caused by the sample rate change. You have to tell Windows to  swi
 You are in CW-U or CW-L mode. Switch to USB or LSB. TX in CW modes is not supported yet (and not necessary with most
 HAM software). 
 
-### Linux: I can see the /dev/acm0 device, but it still does not work with the programs like fldigi.
+### Linux: I can see the /dev/ttyACM0 device, but it still does not work with the programs like fldigi.
 
 Most likely a program like modemmanager takes control of your devices. Many Linux distributions still install modemmanager by default. You can either change the udev rules (see [here](https://linux-tips.org/t/prevent-modem-manager-to-capture-usb-serial-devices/284) ) or simply uninstall modemmanager. 
 Another user  pointed out that "brltty" might also take over control (see output of command 'dmesg' and search for 'brltty'). Unless you have a [Braille display](https://en.wikipedia.org/wiki/Refreshable_braille_display) connected, you can safely uninstall this tool too.
