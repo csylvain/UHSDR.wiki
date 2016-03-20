@@ -9,9 +9,10 @@ The provided USB CAT functions (Computer Aided Tuning) in combination with the i
 All of this requires just a single USB cable.
 
 ## Enabling/Disabling USB CAT/AUDIO.
-  * In the Configuration menu is entry 220 CAT-MODE. You have to set this to ON. This setting is stored permanently in the configuration. You only have to enabled it once, store the configurations e.g. by normal power-off. 
+  * In the Configuration menu is entry 220 CAT-MODE (Configuration->CAT Mode). You have to set this to ON. This setting is stored permanently in the configuration. You only have to enabled it once, store the configurations e.g. by normal power-off. 
   * Connect your PC to the mini-USB port.
-  * Linux machines will now automatically detect both the virtual com port as /dev/ttyACM? and also the audio is automatically detected. Depending on the Linux sound package you are using, you may not see the capture device (sound in) in all programs. Pulse Audio does work, ALSA seems to have trouble seeing the capture interface. This may improve in future.
+  * Linux machines will now automatically detect both the virtual com port as /dev/ttyACM? and also the audio is automatically detected. Depending on the Linux sound package you are using, you may not see the capture device (sound in) in all programs. Pulse Audio does work, ALSA seems to have trouble seeing the capture interface. This may improve in future. Make sure that not programs like "modemmanager" access your device. See FAQ below.
+
   * Windows machines should load the audio in and out driver without problems. However, the virtual COM port needs special care on all Windows Version upto and including Windows 8.1. Windows 10 loads the right drivers automatically.
 All Windows version from XP on can operate the serial after installation of a "special" driver information file. See below for instructions.
 
@@ -71,5 +72,13 @@ This might be caused by the sample rate change. You have to tell Windows to  swi
 
 You are in CW-U or CW-L mode. Switch to USB or LSB. TX in CW modes is not supported yet (and not necessary with most
 HAM software). 
+
+### Linux: I can see the /dev/acm0 device, but it still does not work with the programs like fldigi.
+
+Most likely a program like modemmanager takes control of your devices. Many Linux distributions still install modemmanager by default. You can either change the udev rules (see [here](https://linux-tips.org/t/prevent-modem-manager-to-capture-usb-serial-devices/284) ) or simply uninstall modemmanager. 
+Another user  pointed out that "brltty" might also take over control (see output of command 'dmesg' and search for 'brltty'). Unless you have a [Braille display](https://en.wikipedia.org/wiki/Refreshable_braille_display) connected, you can safely uninstall this tool too.
+
+You also need to have access to the serial port. On most Linux distributions you need to be member of group 'dialout'. Do an `ls -l /dev/ttyACM*` to find out who is allowed  to access the device. Use `id` to see which groups you are member of. Use `sudo useradd -G dialout <yourusername>` to add yourself  to the group dialout. Change name of group if necessary.
+
 
 
