@@ -14,7 +14,7 @@
 
 ## Updating via USB Key
 
-You can now easily do firmware upgrade using a simple USB memory key ("USB-stick"). The advantages are:
+You can now easily do firmware upgrades using a simple USB memory key ("USB-stick"). The advantages are:
 * no need of a computer connection
 * no need to use closed source OS specific software
 
