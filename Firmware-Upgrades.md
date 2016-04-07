@@ -1,4 +1,14 @@
 # Firmware Upgrades
+
+Most of the bits that make the mcHF a radio are performed in software using DSP techniques.  As such, keeping the firmware up to date is critical to getting the most from your radio.  The latest code will be found in the git repository started by DF8OE housing this wiki.  There are several branches of code for the mcHF under active development.  Newcomers and first time builders of the radio should use the [Master](https://github.com/df8oe/mchf-github/tree/master) branch first.  The newest features will be seen first in the [Testing](https://github.com/df8oe/mchf-github/tree/testing) branch.  Once the Testing branch has survived testing by the community, those features and code revisions will move to the Master branch.  Individual developer [Devel](https://github.com/df8oe/mchf-github/tree/devel-DF8OE) branches will contain code under very active development and may not even compile properly on every system.  Those familar with open source projects will be familiar with the mcHF development model.
+
+Currently there are two methods of getting the firmware onto the radio
+
+1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519)
+2. Upgrading via USB Key (described below)
+
+
+
 ## FAQ
 
 1. Q: Is my hardware compatible with firmware relase x.y.z?
@@ -28,7 +38,7 @@ As a first step you have to apply +5V to the small USB plug for this one is the 
 
 Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode and a polyfuse (or fuse) 0.5A to the +5V pin of the small USB connector. These two parts prevent externally applied 5V (via PC...) going into mcHF and prevents mcHF if +5V on USB connector is fed to GND. At last you place a capacitor (tantalum 47...220uF/6V) from uSB connector 5V to GND. Thats all you need to modify.
 
-### Install Bootloader 
+### Install the DF8OE Bootloader 
 As a second step you must program the USB-stick capable bootloader to mcHF. You can find .dfu file in every branch on this GitHub. Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [http://www.m0nka.co.uk/?page_id=514] After programming bootloader mcHF is ready for getting firmware updates via USB-stick.
 
 ## USB Key Update Procedure
