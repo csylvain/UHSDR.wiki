@@ -6,7 +6,7 @@
 
    A: If you have an unmodified 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. 
 
-1. Q: Do I have to reenter my settings after an firmware upgrade?
+1. Q: Do I have to reenter my settings after a firmware upgrade?
    
    A: In general the answer is no. Currently only when going from  0.219.26.15 or older to any newer version, all settings have to be reentered (once). Remember to save the changed settings.
 
