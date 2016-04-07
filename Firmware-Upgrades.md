@@ -1,5 +1,4 @@
-# Firmware Updates
-
+# Firmware Upgrades
 ## FAQ
 
 1. Q: Is my hardware compatible with firmware relase x.y.z?
