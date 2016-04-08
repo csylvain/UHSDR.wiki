@@ -66,7 +66,8 @@ make
 will produce, if successful, the file firmware `mchf.bin` in this directory. `make clean` will remove all generated files.
 
 ```
-make bootloader
+cd mchf-eclipse/bootloader/src
+make
 ``` 
 will compile the bootloader code.
 
