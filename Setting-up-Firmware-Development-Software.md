@@ -9,6 +9,20 @@ Log into your GitHub account and start improving this document. Thank you!
 If you want to contribute your improvements, read  the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/master/CONTRIBUTING.md) to
 learn how to do this. 
 
+## Important Information regarding Board Revisions and Development
+
+If you want to be seriously involved in firmware development, the use of
+a cheap real-time debugger such as the ST-Link is a real time-saver.
+Unfortunately, Rev 0.5 of the UI Board removes the previously available
+connections from the P8 header to the Debug interface and repurpose the
+pins. For that reason it is going to be very difficult to connect the
+debugger to the CPU. While it is not impossible to wire it up,  TRY TO
+AVOID UI Board Rev. 0.5 if you plan to use the debugging capabilities at
+any later time.
+
+Normal use mcHF should not seriously suffer from this problem.
+
+
 ## Requirements and Setup
 ### Basic Software for Compilation
 The project uses gcc for compilation. Other compilers have not been tested and are not supported by the build environment. Feel free to add support for other compilers.
