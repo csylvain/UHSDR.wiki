@@ -29,6 +29,6 @@ Most of the bits that make the mcHF a radio are performed in software using DSP 
 
 # Contributing #
 
-The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code.  
+The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code. And an online book written directly from the git creators you can find  [here](https://git-scm.com/book/en/v1/).
 
 ## [Setting up a Firmware build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software) ##
