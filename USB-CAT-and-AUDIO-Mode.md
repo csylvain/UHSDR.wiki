@@ -77,9 +77,9 @@ HAM software).
 
 Most likely a program like modemmanager takes control of your devices. Many Linux distributions still install modemmanager by default. You can either change the udev rules (see [here](https://linux-tips.org/t/prevent-modem-manager-to-capture-usb-serial-devices/284), the rule for mcHF is `ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5732", ENV{ID_MM_DEVICE_IGNORE}="1"` ) or simply uninstall modemmanager. 
 
-Another user  pointed out that the Braille display driver 'brltty' might also take over control (see output of command `dmesg` and search for 'brltty'). Unless you have a [Braille display](https://en.wikipedia.org/wiki/Refreshable_braille_display) connected, you can safely uninstall this tool too.
+Another user  pointed out that the Braille display driver 'brltty' might also take over control (see output of command `dmesg` and search for 'brltty' or use `dmesg | grep 'brltty'`). Unless you have a [Braille display](https://en.wikipedia.org/wiki/Refreshable_braille_display) connected, you can safely uninstall this tool too.
 
-You also need to have access to the serial port. On most Linux distributions you need to be member of group 'dialout'. Do an `ls -l /dev/ttyACM*` to find out who is allowed  to access the device. Use `id` to see which groups you are member of. Use `sudo useradd -G dialout <yourusername>` to add yourself  to the group dialout. Change name of group if necessary.
+You also need to have access to the serial port. On most Linux distributions you need to be member of group 'dialout'. Do an `ls -l /dev/ttyACM*` to find out who is allowed  to access the device. Use `id` to see which groups you are member of. Use `sudo useradd -G dialout <yourusername>` to add yourself  to the group dialout. Change name of group if necessary. `test`
 
 
 
