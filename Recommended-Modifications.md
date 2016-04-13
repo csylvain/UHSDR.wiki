@@ -149,7 +149,10 @@ can be be fitted to board without any additional changings
 
 Please note, that the EEPROM must be new or filled with 0xFF completely.
 
-It is better to install no eeprom, insteal of the 24LC01, since this is not used at all.
+It is better to install no eeprom, instead of the 24LC01 ... you can not squeeze an elephant in a shoe-box :-)
+
+The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
+
 If no appropriate eeprom is found, the flash is used instead.
 
 ##### UI-04-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
