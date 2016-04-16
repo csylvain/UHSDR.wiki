@@ -83,7 +83,7 @@ You can also uninstall the modemmanager, if it is not needed for other applicati
 
 Another user  pointed out that the Braille display driver 'brltty' might also take over control (see output of command `dmesg` and search for 'brltty' or use `dmesg | grep 'brltty'`). Unless you have a [Braille display](https://en.wikipedia.org/wiki/Refreshable_braille_display) connected, you can safely uninstall this tool too.
 
-You also need to have access to the serial port. On most Linux distributions you need to be member of group 'dialout'. Do an `ls -l /dev/ttyACM*` to find out who is allowed  to access the device. Use `id` to see which groups you are member of. Use `sudo useradd -G dialout <yourusername>` to add yourself  to the group dialout. Change name of group if necessary. `test`
+You also need to have access to the serial port. On most Linux distributions you need to be member of group 'dialout'. Do an `ls -l /dev/ttyACM*` to find out who is allowed  to access the device. Use `id` to see which groups you are member of. Use `sudo useradd -G dialout <yourusername>` to add yourself  to the group dialout. Change name of group if necessary.
 
 
 
