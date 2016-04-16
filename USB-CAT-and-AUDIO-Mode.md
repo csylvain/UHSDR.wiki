@@ -75,7 +75,11 @@ HAM software).
 
 ### Linux: I can see the /dev/ttyACM0 device, but it still does not work with the programs like fldigi.
 
-Most likely a program like modemmanager takes control of your devices. Many Linux distributions still install modemmanager by default. You can either change the udev rules (see [here](https://linux-tips.org/t/prevent-modem-manager-to-capture-usb-serial-devices/284), the rule for mcHF is `ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5732", ENV{ID_MM_DEVICE_IGNORE}="1"` ) or simply uninstall modemmanager. 
+Most likely a program like modemmanager takes control of your devices. Many Linux distributions still install modemmanager by default. You can either change the udev rules (see [here](https://linux-tips.org/t/prevent-modem-manager-to-capture-usb-serial-devices/284)). The rule for the mcHF is:
+
+    `ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5732", ENV{ID_MM_DEVICE_IGNORE}="1"`
+
+You can also uninstall the modemmanager, if it is not needed for other applications.
 
 Another user  pointed out that the Braille display driver 'brltty' might also take over control (see output of command `dmesg` and search for 'brltty' or use `dmesg | grep 'brltty'`). Unless you have a [Braille display](https://en.wikipedia.org/wiki/Refreshable_braille_display) connected, you can safely uninstall this tool too.
 
