@@ -10,7 +10,7 @@ Building your own mcHF is a lot of fun (and stress) and can be done by any motiv
 ## [Adjustment and Configuration](https://github.com/df8oe/mchf-github/wiki/Adjustment-and-Configuration-Manual) ##
 
 
-## [Recommended Modifcations](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications) ##
+## [Recommended Modifications](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications) ##
 
 # Operating with the mcHF #
 
