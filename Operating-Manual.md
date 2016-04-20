@@ -2,7 +2,7 @@
 
 * tapping right hand waterfall/scope bar: toggling wf/scope
 * tapping left hand waterfall/scope bar: toggling wf/scope magnifying x 2
-* in big mode the bar is switched off for bigger viewing area ... but the toogling still works with tapping on that (now invisible) bar
+* in big mode the bar is switched off for bigger viewing area ... but the toggling still works with tapping on that (now invisible) bar
 * tapping at a frequency/peak shown in wf/spectrum (lower part of the wf/scope) will tune to the tapped frequency
 * you can get a preview how it looks if mcHF selects new bands provided by future expansion PCBs if you touch "40" of S-Meter (rf-bands-mod) or "60" of S-Meter (vhf/uhf-bands-mod) on touchscreen when youare in hardware-menu (touching toggles pcb present or not "hard-coded"). 
 * touchscreen tuning disabled when frequency lock set
