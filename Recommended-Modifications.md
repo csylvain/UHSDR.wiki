@@ -153,7 +153,7 @@ It is better to install no eeprom, instead of the 24LC01 ... you can not squeeze
 
 The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
 
-If no appropriate eeprom is found, the flash is used instead.
+If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
 
 ##### UI-04-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
 To switch the LCD from pio mode to SPI-mode three wires must be placed. This is possible for newer LCDs, sold after 01-2015.
