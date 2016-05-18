@@ -15,12 +15,14 @@ Building your own mcHF is a lot of fun (and stress) and can be done by any motiv
 # Operating with the mcHF #
 
 ## [Updating the firmware](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
-Most of the bits that make the mcHF a radio are performed in software using DSP techniques. As such, keeping the firmware up to date is critical to getting the most from your radio. The latest code will be found in the git repository started by DF8OE, which also hosts this wiki. There are several branches of code for the mcHF under active development. 
+Most of the bits that make the mcHF a radio are performed in software using DSP techniques. As such, keeping the firmware up to date is critical to getting the most from your radio. The latest code will be found in the git repository started by DF8OE, which also hosts this wiki. There is a single branch of code for the mcHF under active development but different kind of releases. 
 
-*  master Branch: Newcomers and first time builders of the radio should use the Master branch first. 
-*  testing Branch: The newest features will be seen first in the Testing branch. Once the Testing branch has survived testing by the community, those features and code revisions will move to the Master branch. 
-*  devel-DF8OE Branch: Bleeding edge code, this is where the development from the contributors is integrated.
-*  Other Branches/Repositories: Individual developers may contain code under very active development and may not even compile properly on every system. Those familar with open source projects will be familiar with the mcHF development model.
+*  Stable Releases: Newcomers and first time builders of the radio should use stable releases first. If the second part of the release version is an even number, it is a stable release.
+*  Development Releases: The newest features will be seen first in the active-devel branch. From time to time releases are made, either for preparation of new stable releases or in order to test new features with support of the community. If the second part of the release version is an odd number, it is a development release.
+*  Daily Builds: Bleeding edge code, this is where the contributors code is integrated. 
+*  Other Branches/Repositories: Individual developers may contain code under very active development and may not even compile properly on every system. Those familar with open source projects will be familiar with the mcHF development model. 
+
+Prebuilt binaries including daily builds for the latest releases are available from https://df8oe.github.com/mchf-github/ . Older Releases are available using the "Releases" link in Github.
 
 [Learn more](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
 
