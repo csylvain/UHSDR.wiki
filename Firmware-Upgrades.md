@@ -6,6 +6,7 @@ Currently there are two methods of getting the firmware onto the radio
 
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519)
 2. Upgrading via USB Key (described below)
+3. Uploading using ST-Link Debugger (expert use, see firmware development pages for more details)
 
 
 
