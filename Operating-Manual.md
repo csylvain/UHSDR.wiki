@@ -9,3 +9,43 @@
 * touchscreen steps 5kHz in AM mode
 * tapping in an imaginable box where step size incl. Hz / kHz is inside toggles dynamically tuning (shown with blue background color in that box if switched on)
 * tapping in signal meter area changes lower Signal meter (AUD, SWR, ALC) ... it is the same funktion as pressing longer on "snap" button (for those who did not make the touch screen mod)
+
+### Key Press Map
+Based on the current active-devel firmware
+
+|Name of Key(s)| When        | Short Press | Long Press | Comment|
+|--------------|-------------|-------------|------------|--------|
+|Power              |      | Dimm LCD    | Power On / Save Config and Powerdown| |
+|POWER+BAND-   |      | -           |Powerdown without saving config ||
+|BAND-         |      | Next Lower Band| - ||
+|BAND+         |      | Next Higher Band| - ||
+|M1            |      |Select Encoder 1 Value| - | |
+|M2            | No Menu      |Select Encoder 2 Value| (De)activate Noise Blanker | |
+|M2            | Menu Mode      |Select Menu Item| (De)activate Noise Blanker | |
+|M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | |
+|M3            | Menu Mode      |Select Menu Item Value| Switch Line In Channel | |
+|G1            |                |Changes (De)Modulation Mode|If SSB: Switches Sideband||
+|G2            |                |Changes DSP Modes| DSP Off||
+|G3            |                |Switches Power Levels| -||
+|G4            |                |Switches Predefined Filters|Enables Filter Selection by Encoder 3||
+|G4            | Encoder 3 Filter Selection Active|Disables Encoder 3 Filter Selection|-||
+|F1            |                |Toggles Menu Mode|Save Config to EEPROM||
+|F2            |No Menu         |Snap Carrier | Change Meter (SWR,ALC,AUD)||
+|F2            |Menu            |Prev Menu Page|First Menu Page||         
+|F3            |No Menu         |Toogles Split Mode | Toggles Memory Mode||
+|F3            |Mempory Mode         |Toggles Waterfall/Scope  | Switch to Memory Mode|Memory Mode not implemented|
+|F3            |Menu            |Next Menu Page|Last Menu Page||
+|F4            |No Menu         |Toggle VFO A/B|Copy active VFO Freq to inactive VFO||
+|F4            |Menu Mode       |Reset Menu Item Value to Default|-||
+|F5            |                |Start/Stop Tune|Disable/Enable TX||
+|STEP-         |                |Decrease Tuning Step|Temporarily Enable Smaller Step||
+|STEP+         |                |Increase Tuning Step|Temporarily Enable Larger Step||
+|STEP- + STEP+ |                |(Un)Lock Frequency Change|||
+|BAND- + BAND+ |                |Toggle Scope/Waterfall|||
+|POWER + BAND- |Autodimm Active |Turn Display On/Off|||
+|F1+F3+F5      |Splashscreen    |Ask for Reset to Default Config||
+|F2+F4         |Splashscreen    |Ask for Reset to VFOs to default||
+|F5+ Touchscreen|Splashscreen| Touchscreen Calibration|Not finished|
+
+
+    
