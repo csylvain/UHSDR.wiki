@@ -25,3 +25,5 @@ releases). Prereleases will have the number of the upcoming target release.
 
 If you want to report an issue, please indicate the version number (or 
 git commit id) of the firmware build in which you detected the issue.
+
+Daily snapshots do **not** have own version numbers! It would be much more work for me to me - sometimes I release up to 5 daily snapshots a day. So f you want to partcipate in daily snapshot testing the only way of identifying is the build date/time, which is shown in yellow numbers below version. Version stays constantly of last released version (testing or stable).
