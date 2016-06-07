@@ -41,7 +41,7 @@ You may want to play with configuration menu 400 which allows you to define the 
   * GQRX (Linux)
 
 ## Installation on  Windows XP - 8.1
-In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. 
+In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. [Windows driver download](https://github.com/olliw42/storm32bgc/tree/master/firmware%20binaries%20%26%20gui/o323bgc-release-v080-v20150613/bin/STM32%20Virtual%20COM%20Port%20Driver/stsw-stm32102).
 ### Windows Vista and newer
   * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need. Look for the file stmcdc.inf. 
   * Modify this file by replacing the respective part of the file with the following lines
