@@ -8,6 +8,7 @@ and W8WWV:
 http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm
 A second flaw is the following: consider a noise signal of a constant level. If you measure this signal in a bandwidth of 500Hz, you will measure for example a signal power level of -100dBm. Now what if you measure the same signal in a 1000Hz bandwidth? It will be twice the signal level, i.e. -97dBm. That means, a signal power level measurement is pretty useless if you do not state the bandwidth in which you have measured your signal. 
 These two points also apply to the S-Meter of the mcHF.
+
 So, how can we give other hams an indication on signal power level without having to use an unreliable S-meter and without having to state the filter bandwidth, in which this level occurs?
 I have implemented a measurement of the signal power level in the filter passband of the mcHF, which measures the total signal power inside the filter passband and divides that by the filter bandwidth (in dBHz). That ratio is a signal power level that is independent of the chosen filter bandwidth and it is given in dBm/Hz. 
 This display is given in a blue box below the S-Meter. 
@@ -18,9 +19,11 @@ Please be aware of certain characteristics of this display, which you may find s
 -	The dBm/Hz display is comparable between different antennas/setups/receivers
 Please be also aware that I did not change anything in the old S-Meter display of the mcHF. The S-Meter is still the same as always! However, it is not usable as an accurate absolute signal power level indicator! But it may still have a lot of use for your purposes!
 Whether the dBm/Hz display is usable as an accurate absolute signal power level indicator, has still to be proven, however ;-) Please test!
+
 What can you do with this display?
 -	Measure your antenna noise and compare it with other antennas
 -	Measure a signal of your QSO partner and give an objective and comparable feedback on signal strength
+
 Preliminary measurements for this display have shown a +-5dBm/Hz accuracy verified with a direct sampling SDR (Perseus).
 Please test, I may have made faulty assumptions here or implemented something wrong or useless, give your feedback.
 
