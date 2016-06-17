@@ -21,5 +21,6 @@ Whether the dBm/Hz display is usable as an accurate absolute signal power level 
 What can you do with this display?
 -	Measure your antenna noise and compare it with other antennas
 -	Measure a signal of your QSO partner and give an objective and comparable feedback on signal strength
-Preliminary measurements for this display have shown a +-2dBm/Hz accuracy verified with a direct sampling SDR (Perseus).
+Preliminary measurements for this display have shown a +-5dBm/Hz accuracy verified with a direct sampling SDR (Perseus).
 Please test, I may have made faulty assumptions here or implemented something wrong or useless, give your feedback.
+You now have the possibility to choose between the dBm/Hz display, a dBm display (which sums up all the signal energy inside the filter passband) or you can switch off the display in the Display Menu (last entry).
