@@ -9,6 +9,8 @@
 * touchscreen steps 5kHz in AM mode
 * tapping in an imaginable box where step size incl. Hz / kHz is inside toggles dynamically tuning (shown with blue background color in that box if switched on)
 * tapping in signal meter area changes lower Signal meter (AUD, SWR, ALC) ... it is the same funktion as pressing longer on "snap" button (for those who did not make the touch screen mod)
+* tapping in TUNE box resets last three digits to "000"
+* tapping in DSP box restarts Codec-I2S-Stream (neccessary, if you have "twin peaks syndrom")
 
 ### Key Press Map
 Based on the current active-devel firmware
