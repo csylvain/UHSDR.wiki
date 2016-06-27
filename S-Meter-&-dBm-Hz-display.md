@@ -28,3 +28,15 @@ Preliminary measurements for this display have shown a +-5dBm/Hz accuracy verifi
 Please test, I may have made faulty assumptions here or implemented something wrong or useless, give your feedback.
 
 You now have the possibility to choose between the dBm/Hz display, a dBm display (which sums up all the signal energy inside the filter passband) or you can switch off the display in the Display Menu (last entry).
+
+You can now also use the oldschool S-Meter of the mcHF or switch the S-Meter to be based on the dBm (calibrated to -73dBm with S9) or dBm/Hz. These are all the options available in the display menu:
+
+dbm display OFF / S-Meter old school (= os)
+dbm display ON / S-Meter old school (= os)
+dbm/Hz display / S-Meter old school (= os) [DEFAULT]
+dbm display / S-Meter based on dbm
+dbm/Hz display / S-Meter based on dbm
+dbm/Hz display / S-Meter based on dbm/Hz
+dbm display OFF / S-Meter based on dbm
+
+User choice is now stored in EEPROM. 
