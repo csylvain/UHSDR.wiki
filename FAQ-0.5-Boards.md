@@ -6,7 +6,11 @@
 ## Touchscreen
 * Q: If I connect the touchscreen according to the 0.5 schematics (R30-R34), will it work?
 
-  A: Yes, but not with the firmware for 0.3/0.4 boards. You should connect the wires according to the instructions for 0.4 (fit 0R R30-R32, do not fit R33/R34, use the PA4/PA9  pins of the MCU to link IRQ and CS). Probably at some point more details will show up in the Modifications page in this wiki.
+  A: Yes, but not with the firmware for 0.3/0.4 boards. You should connect the wires according to the instructions for 0.4 MCU pinwise (see below). Probably at some point more details will show up in the Modifications page in this wiki.
+ To use v0.4 firmware on v0.5 boards with touch enabled:
+  * fit 0R R30-R32, since these are connected to the right Touch Panel MISO,MOSI,SCK on v0.5. This was not the case on v0.4.
+  * Do not fit R33/R34, use the PA4/PA9  pins of the MCU to link IRQ and CS. PA9 is available on the ESP8266 header.
+
 
 * Q: What if I connected the touchscreen as shown in the 0.5 schematics, is there a way to get this to work?
 
