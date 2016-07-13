@@ -1,5 +1,6 @@
 # Welcome to the mchf-github wiki! #
 This wiki will serve as an community edited clearing house of information on the mcHF radio. Internal wiki pages are listed in the side box to the right.  There are currently several good sources of information on the mcHF.  The first is of course Chris's [webpage](http://www.m0nka.co.uk).  There is also a [yahoo group](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/info) where most of the development discussion occurs.  The [files](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/files) section of the yahoo group contains a wealth of community supplied documentation and modifications.
+Binary builds for this repository are available [here](http://df8oe.github.io/mchf-github/) .
 
 # Building the mcHF #
 
