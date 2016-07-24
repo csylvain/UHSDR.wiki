@@ -40,7 +40,7 @@ If you happen to run a Raspberry Pi or similar ARM based linux machines, you cou
 Use of standard compiler and tools packages included works for Ubuntu 15.04 and newer. Use `apt-get install gcc-arm-linux-gnueabihf` to get the newest available compiler release including all tools required to build the firmware.
 Install `openocd` if you plan to run hardware assisted debugging. 
 
-##### Ubuntu 14.04
+###### Ubuntu 14.04
 Use the instructions given below for Debian Jessie, installing the backport works perfectly to get gcc 4.9.
 
 ##### Debian-based Systems
