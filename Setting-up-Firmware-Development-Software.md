@@ -53,9 +53,43 @@ Use the instructions given below for Debian Jessie, installing the backport work
 ```
 
 #### Windows
+On Windows you can follow two approaches. You may go for a IDE based environment or use a command line build approach. For command line builds, you will have to use a Unix emulation (MinGW). For IDE builds you will have to use the GCC Compiler for ARM.
+
 ##### GCC Compiler for ARM
 The [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded) provides installers for Windows and more.
 Download the most recent installer and run it, leaving all settings to the defaults.
+
+##### MinGW  
+MinGW provides a Unix emulation, we simply install all the nice Unix tools and can run a Makefile build.
+
+- Install MinGW  
+- Install gcc-arm  
+- Optional but recommended: install git, git-shell etc.  
+
+You will have to make modifications to the Makefile in order to tell make where the tools  are installed:
+
+- edit mcHF Makefile like this:  
+```
+#PREFIX = /usr  
+PREFIX = „path to gccarm“ (like c:/programs/gccarm)  
+```  
+and  
+```
+clean:  
+#    $(RM) $(call FixPath,$(OBJS))  
+#    $(RM) $(call FixPath,$(LPRJ).elf)  
+#    $(RM) $(call FixPath,$(PRJ).bin)  
+#    $(RM) $(call FixPath,$(LPRJ).map)  
+#    $(RM) $(call FixPath,*~)  
+$(RM) $(OBJS)  
+$(RM) $(LPRJ).elf  
+$(RM) $(PRJ).bin  
+$(RM) $(LPRJ).map  
+$(RM) *~  
+```  
+
+After that it performs the same way as on Linux.  
+
 
 ### IDEs
 #### GNU ARM Eclipse
@@ -90,7 +124,7 @@ No, not for compiling and debugging. But for contributing, getting up-to-date so
 #### On Linux Systems
 ```
 cd mchf-eclipse
-make
+make all
 ```
 will produce, if successful, the file firmware `mchf.bin` in this directory. `make clean` will remove all generated files.
 
@@ -104,34 +138,11 @@ If it fails, make sure that all the required tools are in the execution path.
 
 #### On Windows Systems
 
-- install MinGW  
-- install gcc-arm  
-- (install git, git-shell)  
+First see MinGW install information above. Then run it just like on Linux.
 
-- edit mcHF Makefile like this:  
-```
-#PREFIX = /usr  
-PREFIX = „path to gccarm“ (like c:/programs/gccarm)  
-```  
-and  
-```
-clean:  
-#    $(RM) $(call FixPath,$(OBJS))  
-#    $(RM) $(call FixPath,$(LPRJ).elf)  
-#    $(RM) $(call FixPath,$(PRJ).bin)  
-#    $(RM) $(call FixPath,$(LPRJ).map)  
-#    $(RM) $(call FixPath,*~)  
-$(RM) $(OBJS)  
-$(RM) $(LPRJ).elf  
-$(RM) $(PRJ).bin  
-$(RM) $(LPRJ).map  
-$(RM) *~  
-```  
-
-After that it performs the same way as on Linux.  
 ```
 make clean  
-make  
+make all 
 ```
 
 ### With an IDE
