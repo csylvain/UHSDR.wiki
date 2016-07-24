@@ -30,14 +30,27 @@ The project uses gcc for compilation. Other compilers have not been tested and a
 Currently gcc versions 4.9 and 5.2 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
 
 #### Linux
-Use of standard compiler and tools packages included works for Ubuntu 15.04 and newer. Use `apt-get install gcc-arm-linux-gnueabihf` to get the newest available compiler release including all tools required to build the firmware.
-
-Install `openocd` if you plan to run hardware assisted debugging. 
+On many newer distributions you can use the compiler environment provided as packages with the distribution.
+If it is a gcc 4.9 or newer, you should be fine. To get the newest compiler, you can look at the [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded). However, for now we recommend to stick  with the recommended configurations first. Feel free to add  more instructions to this wiki.
 
 If you happen to run a Raspberry Pi or similar ARM based linux machines, you could use the provided compiler, but this is not tested. 
 
-##### Debian-based Systems.
-See [Cross Tool Chains Wiki](https://wiki.debian.org/CrossToolchains) 
+##### Ubuntu
+###### Ubuntu 15.04 and newer:
+Use of standard compiler and tools packages included works for Ubuntu 15.04 and newer. Use `apt-get install gcc-arm-linux-gnueabihf` to get the newest available compiler release including all tools required to build the firmware.
+Install `openocd` if you plan to run hardware assisted debugging. 
+
+##### Ubuntu 14.04
+Use the instructions given below for Debian Jessie, installing the backport works perfectly to get gcc 4.9.
+
+##### Debian-based Systems
+
+###### Debian Jessie
+```
+   sudo add-apt-repository "deb http://ftp.debian.org/debian jessie-backports main"
+   sudo apt-get update
+   sudo apt-get install -t jessie-backports -y --force-yes gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib openocd
+```
 
 #### Windows
 ##### GCC Compiler for ARM
