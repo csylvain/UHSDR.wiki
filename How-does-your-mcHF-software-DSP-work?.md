@@ -53,6 +53,23 @@ What we have achieved up to now, is the downconversion of the RF signal into an 
 
 This is the path, that the audio signal now has to go through:
 
+1. Hilbert transform with Hilbert FIR filters
+2. Demodulation according to the formulae above
+3. Decimation
+4. Automatic notch filter (if activated)
+5. Automatic noise reduction (if activated)
+6. Audio Filter (depending on user choice, see below)
+7. AGC processing
+8. Manual notch filter (if activated)
+9. Manual peak filter (if activated)
+9. Bass equalizer
+10. Interpolation
+11. Anti-Alias Filter (only for certain filter combinations)
+12. Treble Equalizer
+
+
+
+
 
 
 
