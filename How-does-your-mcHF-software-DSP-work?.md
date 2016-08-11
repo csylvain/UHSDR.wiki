@@ -110,10 +110,14 @@ Here an example of a typical lowpass IIR filter of the mcHF:
 ![lowpass IIR filter 2.7kHz](https://www.amateurfunk-sulingen.de/forum/attachments/LPF_2k7.jpg)
 
 
-´7. AGC processor: The mcHF has a very good working AGC, that can be adjusted by the user for virtually every specific purpose.
+´7. **AGC processor** : The mcHF has a very good working AGC, that can be adjusted by the user for virtually every specific purpose.
 
-´8. & 9. Manual notch and peak filters: These two filters are implemented using an IIR biquad filter. In comparison with the IIR ARMA structure filter, that uses precalculated coefficients, these filters use coefficients that are calculated on-the-fly in the mcHF! They are very efficient, using very low processor power, nonetheless enabling a notch filter with a Q of 100 leading to a notch bandwidth of a few Hz only! The formulae for the calculation of the coefficients are based on the famous DSP EQ cookbook by Robert Bristow-Johnson:
+´8. & 9. **Manual notch and peak filter and bass equalizer** : These three filters are implemented using cascaded IIR biquad filters. In comparison with the IIR ARMA structure filter, that uses precalculated coefficients, these filters use coefficients that are calculated on-the-fly in the mcHF! Notch and peak frequencies and bass attenuation/enhancement can therefore be adjusted by the user in very fine steps. These filters are very efficient, using very low processor power, nonetheless enabling a notch filter with a Q of 10 leading to a notch bandwidth of a few tens of Hz only! [it could even be much narrower, but you would no longer be able to use it, because you would not find the notch ;-)] The formulae for the calculation of the coefficients are based on the famous DSP EQ cookbook by Robert Bristow-Johnson:
 http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt
+
+´10. & 11. In order to get to the 48kHz sample rate again, we use the CMSIS interpolation routine. Again, this has a built in interpolation FIR filter. We only use the minimal version with 4 taps. The interpolation filtering is then done with an IIR filter, which is more effective in terms of processor power. For some bandwidths it is better to have a 16 tap FIR interpolation filter, in these cases we do not use an additional IIR interpolation filter. With this strategy we have completely eliminated alias products in the audio range.
+
+`12. This treble equalizer has the same structure as the bass equalizer filter,   
 
 
 
