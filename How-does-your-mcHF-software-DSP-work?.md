@@ -177,6 +177,7 @@ Weaver, D. (1956): A Third Method of Generation of Single-Sideband Signals. – 
 Wheatley, M. (2011): CuteSDR Technical Manual Ver. 1.01. - http://sourceforge.net/projects/cutesdr/
 
 Youngblood, G. (2003): A software-defined radio for the masses (Part 4). – QEX Mar/Apr 2003: 20-31.
+http://www.arrl.org/software-defined-radio
 
 
 
