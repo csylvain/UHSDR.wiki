@@ -12,7 +12,7 @@ In general, there are four methods for a receiver to demodulate signals (Youngbl
 ## mcHF IQ processing
 The mcHF uses the standard approach for an IQ SDR radio (also implemented by many of the PC-based or stand-alone commercial SDR radios like the KX2, KX3, Flex-Radio series, Softrock etc.) – i.e. a hardware QSD (fourth method) to produce the I & Q signals and the phasing method (second method) implemented in software to suppress the undesired sideband in various ways. 
 
-The hardware used to produce the I & Q signals in the mcHF is a single balanced QSD (based on U15 = 3253) followed by an operation amp OPA 2350 (U16) to amplify (and lowpass filter) the IQ signals together with the sampling caps C68 and C69 which also determine the bandwidth of this QSD.
+The hardware used to produce the I & Q signals in the mcHF is a single balanced QSD (based on U15 = 3253) followed by an operation amp OPA 2350 (U16) to amplify (and lowpass filter) the IQ signals together with the sampling caps C68 and C69 which also determine the bandwidth of this QSD. [Insert calculation of the bandwidth here !]
 
 Local oscillator (LO) is the famous Si570. Famous not only for the low phase noise, but also for its quite high power consumption and the restriction to frequencies below 4MHz. [Best would be to take something like the Si514 as the LO, which has much lower power demand, but comparable phase noise, and also produces frequencies from 100kHz upwards - (vladn has very good experience with this LO: http://theradioboard.com/rb/viewtopic.php?f=4&t=6641).]. The LO runs with four times the Rx or Tx frequency and feeds a Johnson counter (U11). Thus, the phase noise requirements are not that high, because the use of the Johnson counter U11 (7474) with fLO = 4 x fRx reduces the phase noise by a factor of four.
 
@@ -20,8 +20,8 @@ The I & Q signals from the QSD are then input to the Audio codec. They are conve
  
 From this point on, all the processing is in software and is performed by the STM32F4, a 32-bit microprocessor.
 
-## mcHF software IQ processing
-The software path starts with stuffing the I & Q audio samples into two buffer variables. The I and Q signals are 90 degrees out of phase and that is the key to the flexibility to use them for all kind of demodulation and also other goodies in your mcHF.
+## mcHF software IQ processing with the STM32F4
+The software path starts by stuffing the I & Q audio samples into two buffer variables. The I and Q signals are just sampled amplitude measurements of the input signal measured in 1/48000 sec = 20.1 µsec intervalls. They are however 90 degrees out of phase (I = cos, Q = sin) and that is the key to the flexibility to use them for all kind of demodulation and also other goodies in your mcHF.
 
 What the I & Q signals are used for in your mcHF: 
 
