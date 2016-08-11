@@ -31,10 +31,16 @@ The software path starts by stuffing the I & Q audio samples into two buffer var
 
 - demodulation: this is of course the core of the mcHF: demodulation with I & Q is very easy ;-):
 I + Q = USB
+
 I - Q = LSB
+
 SQRT (I * I + Q * Q) = AM
+
 USB + LSB = DSB = SAM
-FM = atan(Q * I_old - I * Q_old, I * I_old + Q * Q_old)
+
+FM = atan(Q * I_old - I * Q_old, I * I_old + Q * Q_old)  [taken from the excellent description by Clint, KA7OEI]
+
+
 
 
 
