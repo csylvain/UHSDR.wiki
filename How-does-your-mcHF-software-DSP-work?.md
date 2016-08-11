@@ -92,11 +92,11 @@ These coefficients have been precalculated with Iowa Hills FIR Filter Designer a
 
 
 
-3. **Decimation** means reducing the sampling rate of a signal. This has the advantage, that less samples have to be processed per time unit and filters can have a steeper stopband transition with the same number of coefficients. To prevent aliasing, we need good lowpass filtering BEFORE the decimation. This function is already fulfilled by the Hilbert/FIR filters, so we do not need to care much about that. The CMSIS decimation functions that are used in the mcHF have built-in lowpass FIR filtering with a minimum no. of 4 taps, so we use these 4 taps in order to be processor efficient. 
+´3. **Decimation** means reducing the sampling rate of a signal. This has the advantage, that less samples have to be processed per time unit and filters can have a steeper stopband transition with the same number of coefficients. To prevent aliasing, we need good lowpass filtering BEFORE the decimation. This function is already fulfilled by the Hilbert/FIR filters, so we do not need to care much about that. The CMSIS decimation functions that are used in the mcHF have built-in lowpass FIR filtering with a minimum no. of 4 taps, so we use these 4 taps in order to be processor efficient. 
 
-4. & 5. The automatic notch filter and automatic noise reduction have been implemented by Clint KA7OEI using LMS algorithms. 
+´4. & 5. The automatic notch filter and automatic noise reduction have been implemented by Clint KA7OEI using LMS algorithms. 
 
-6. This is the main audio filter, the brick wall that shapes your audio signal and prevents other signals of disturbung your audio experience ;-). Clint has implemented very efficient IIR filters here. The main advantage of these kind of filters over FIR filters is their high efficiency compared to the processor power that they use. Their main disadvantage is the non-linear phase response (which, at this place of the audio chain, does not matter any more) and the complexity of calculating the coeffcients and ensuring that these filters are stable (unstable IIR filters oscillate and have annoying output even when they have no input . . . ). The mcHF uses ARMA structure ladder filters at this place, which are very stable, when the coefficients are calculated with the algorithms implemented in fdatools in MATLAB. We mainly use 10th order IIR filters. We expanded the range of filters that the user can choose at this place of the audio chain to the following:
+´6. This is the main audio filter, the brick wall that shapes your audio signal and prevents other signals of disturbung your audio experience ;-). Clint has implemented very efficient IIR filters here. The main advantage of these kind of filters over FIR filters is their high efficiency compared to the processor power that they use. Their main disadvantage is the non-linear phase response (which, at this place of the audio chain, does not matter any more) and the complexity of calculating the coeffcients and ensuring that these filters are stable (unstable IIR filters oscillate and have annoying output even when they have no input . . . ). The mcHF uses ARMA structure ladder filters at this place, which are very stable, when the coefficients are calculated with the algorithms implemented in fdatools in MATLAB. We mainly use 10th order IIR filters. We expanded the range of filters that the user can choose at this place of the audio chain to the following:
 Bandwidths:
 
 Lowpass & bandpass version, for some of them several bandpass versions: 300Hz, 500Hz, 1.4kHz, 1.6kHz, 1.8kHz, 2.1kHz, 2.3kHz, 2.5kHz, 2.7kHz, 2.9kHz, 3.2kHz, 3.4kHz, 3.6kHz, 3.8kHz 
@@ -109,6 +109,11 @@ Only lowpass version: 4.0kHz, 4.2kHz, 4.4kHz, 4.6kHz, 4.8kHz, 5.0kHz, 5.5kHz, 6.
 Here an example of a typical lowpass IIR filter of the mcHF:
 ![lowpass IIR filter 2.7kHz](https://www.amateurfunk-sulingen.de/forum/attachments/LPF_2k7.jpg)
 
+
+´7. AGC processor: The mcHF has a very good working AGC, that can be adjusted by the user for virtually every specific purpose.
+
+´8. & 9. Manual notch and peak filters: These two filters are implemented using an IIR biquad filter. In comparison with the IIR ARMA structure filter, that uses precalculated coefficients, these filters use coefficients that are calculated on-the-fly in the mcHF! They are very efficient, using very low processor power, nonetheless enabling a notch filter with a Q of 100 leading to a notch bandwidth of a few Hz only! The formulae for the calculation of the coefficients are based on the famous DSP EQ cookbook by Robert Bristow-Johnson:
+http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt
 
 
 
