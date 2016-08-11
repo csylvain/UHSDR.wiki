@@ -29,7 +29,12 @@ The software path starts by stuffing the I & Q audio samples into two buffer var
 
 - very accurate frequency determination from an AM carrier (SNAP): the name "SNAP" was borrowed from vladns implementation of an SDR.
 
-- demodulation: this is of course the core of the mcHF: 
+- demodulation: this is of course the core of the mcHF: demodulation with I & Q is very easy ;-):
+I + Q = USB
+I - Q = LSB
+SQRT (I * I + Q * Q) = AM
+USB + LSB = DSB = SAM
+
 
 
 
