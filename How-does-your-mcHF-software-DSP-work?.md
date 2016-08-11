@@ -1,4 +1,4 @@
-## [Attention: WORK IN PROGRESS !!!]
+## [Attention: WORK IN PROGRESS, comments welcome]
 
 DSP means "digital signal processing" - this is the basic foundation of the audio processing in the mcHF and all other SDRs (software defined radios) on the market.
 
@@ -121,6 +121,23 @@ http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt
 `12. This treble equalizer has the same structure as the bass equalizer filter (IIR biquad), but works at the 48kHz sample rate in order to prevent aliasing.   
 
 ## TX - transmit path
+
+1. Audio source (microphone, USB, LINE)
+
+2. IIR Filter
+
+3. Bass & Treble Equalizer
+
+4. FIR Hilbert Transform
+
+5. Compression
+
+6. Frequency translation
+
+7. I & Q amplitude and phase correction
+
+
+TO BE CONTINUED . . . 
 
 
 ### Acknowledgements
