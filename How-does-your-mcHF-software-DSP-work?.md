@@ -2,7 +2,7 @@ DSP means "digital signal processing" - this is the basic foundation of the audi
 
 This document is meant as a brief description of the functioning of the mcHF software (and part of the hardware) in order to help users to understand the basic principles of their transceiver as well as to give the programmer an overview over the main functioning software DSP blocks in the mcHF.
 
-[parts of this document have been taken from my decription of the Teensy SDR and adapted for the mcHF, DD4WH 2016_08_11]
+[parts of this document have been taken from my decription of the Teensy SDR and adapted for the mcHF and inspired by the excellent source code description by Clint KA7OEI, DD4WH 2016_08_11]
 
 ## Basics of a software radio
 As with all IQ SDR radios, the real RF (radio frequency) input signals are transformed by hardware components into complex I & Q signals (see Smith 1998 for a mathematical description of these signals). These analog I & Q signals are then digitized by an ADC (analog-digital-converter) and further processed (filtered, demodulated etc.) in software. At the end, the digital signals are again transformed into analog audio by the DAC (digital-analog-converter) and amplified in the headphone amp for listening. That´s basically all for Rx and in Tx the whole thing works the other way round! ;-)
