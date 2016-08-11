@@ -21,11 +21,18 @@ The I & Q signals from the QSD are then input to the Audio codec. They are conve
 From this point on, all the processing is in software and is performed by the STM32F4, a 32-bit microprocessor.
 
 ## mcHF software IQ processing
-The software path starts with stuffing the audio samples into two buffer variables 
+The software path starts with stuffing the I & Q audio samples into two buffer variables. The I and Q signals are 90 degrees out of phase and that is the key to the flexibility to use them for all kind of demodulation and also other goodies in your mcHF.
+
+What the I & Q signals are used for in your mcHF: 
+
+- spectrum display and waterfall: 
 
 
 
-the audio input. From these, the signals are directly processed by myFFT, a 256point complex FFT. In contrast to the standard FFT script from the excellent Teensy Audio library (which only computes the real values), the script I use computes both the real and imaginary values of the FFT, so that they can be used to display a spectrum of the full 44.1kHz – the sampling rate (Thanks to kpc from the PJRC Teensy forum). 
+
+
+FFT, a 256point complex FFT. In contrast to the standard FFT script from the excellent Teensy Audio library (which only computes the real values), the script I use computes both the real and imaginary values of the FFT, so that they can be used to display a spectrum of the full 44.1kHz – the sampling rate (Thanks to kpc from the PJRC Teensy forum). 
+
 Because of tolerances in the hardware components, the amplitudes and phases of the I and Q signals are not perfectly matched accurately (although I used matched 33nF SMD CGO capacitors for the sampling caps). (BTW, since I switched from using poly caps as sampling caps to ceramic caps, my radio has a very high sensitivity to microphonics, this was also noted by W6JL, maybe I should use poly caps again!?).
 The amplitude of I and Q can be calibrated by simply adjusting input gains in the two mixers (audio_in_I, 0) and (audio_in_Q, 0). Phase calibration is just as simple: A small amount of the I signal can be mixed into the Q channel (audio_in_Q, 1) and vice versa (audio_in_I, 1). This is equivalent to a slight phase shift of the signals (because the amplitude of a wave of different phase added to another wave determines the phase of the resulting wave). The amplitude- and phase-corrected I and Q signals then leave the two mixers and enter the complex quadrature oscillator.
 Both adjustments –IQ amplitude and IQ phase- can be best done when listening to a signal of a very strong broadcast station (like Chine Radio Intl) 10kHz below (or injecting a strong RF signal with a signal generator, of course). A heterodyne signal of receive frequency fRx + 2 * IF will become visible in the spectrum display and of course hearable. The intermediate frequency is 5515Hz at the moment. In my favourite example Turkey is on fRx = 5980.021kHz, the mirror is at 5991.051kHz and can be heard as a heterodyne when you tune to 5990 in LSB/USB or DSB. Then you use the menu button to go to menu IQ Ampl. and turn the encoder until the tone is of minimal strength. Go further one step in the menu to IQ Phase and turn encoder again until tone is not hearable any more or at least very very hard to hear. I have not measured mirror rejection, but my sophisticated guess would be at least 45dB, try it and measure it by yourself, it´s amazing to hear how the mirror signal vanishes into the noise by adjusting IQ amplitude and phase in software ;-).
