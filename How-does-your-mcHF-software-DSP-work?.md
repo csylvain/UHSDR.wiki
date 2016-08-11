@@ -1,4 +1,4 @@
-## [Attention: WORK IN PROGRESS, comments welcome]
+## [WORK IN PROGRESS, comments welcome]
 
 DSP means "digital signal processing" - this is the basic foundation of the audio processing in the mcHF and all other SDRs (software defined radios) on the market.
 
@@ -145,7 +145,12 @@ Thanks to all contributors in forums and all SDR radio fans who helped and/or co
 
 ### Useful references (some cited in the text):
 
-KA7OEI: http://ka7oei.blogspot.de/2015_03_01_archive.html
+KA7OEI: 
+http://ka7oei.blogspot.de/2015_03_01_archive.html
+http://ka7oei.blogspot.de/2015/12/adding-fm-transmit-to-mchf-transceiver.html
+http://ka7oei.blogspot.de/2015/11/fm-squelch-and-subaudible-tone.html
+http://ka7oei.blogspot.de/2015/05/adding-waterfall-display-to-mchf.html
+http://ka7oei.blogspot.de/2015/03/update-on-mchf-adding-more-features.html
 
 Hayward, W., R. Campbell & B. Larkin (2003): Experimental Methods in RF Design. – ARRL. [= EMRFD] 
 
