@@ -96,7 +96,8 @@ These coefficients have been precalculated with Iowa Hills FIR Filter Designer a
 
 ´4. & 5. The automatic notch filter and automatic noise reduction have been implemented by Clint KA7OEI using LMS algorithms. 
 
-´6. This is the main audio filter, the brick wall that shapes your audio signal and prevents other signals of disturbung your audio experience ;-). Clint has implemented very efficient IIR filters here. The main advantage of these kind of filters over FIR filters is their high efficiency compared to the processor power that they use. Their main disadvantage is the non-linear phase response (which, at this place of the audio chain, does not matter any more) and the complexity of calculating the coeffcients and ensuring that these filters are stable (unstable IIR filters oscillate and have annoying output even when they have no input . . . ). The mcHF uses ARMA structure ladder filters at this place, which are very stable, when the coefficients are calculated with the algorithms implemented in fdatools in MATLAB. We mainly use 10th order IIR filters. We expanded the range of filters that the user can choose at this place of the audio chain to the following:
+´6. This is the main audio filter, the brick wall that shapes your audio signal and prevents other signals of disturbung your audio experience ;-). Clint has implemented very efficient IIR filters here. The main advantage of these kind of filters over FIR filters is their high efficiency compared to the processor power that they use. Their main disadvantage is the non-linear phase response (which, at this place of the audio chain, does not matter any more) and the complexity of calculating the coeffcients and ensuring that these filters are stable (unstable IIR filters oscillate and have annoying output even when they have no input . . . ). The mcHF uses ARMA structure ladder filters at this place, which are very stable, when the coefficients are calculated with the algorithms implemented in fdatools in MATLAB. We mainly use 10th order IIR filters. We expanded the range of filters that the user can choose at this place of the audio chain to the following (all filters have elliptic response and 60dB stopband):
+
 Bandwidths:
 
 Lowpass & bandpass version, for some of them several bandpass versions: 300Hz, 500Hz, 1.4kHz, 1.6kHz, 1.8kHz, 2.1kHz, 2.3kHz, 2.5kHz, 2.7kHz, 2.9kHz, 3.2kHz, 3.4kHz, 3.6kHz, 3.8kHz 
@@ -117,26 +118,10 @@ http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt
 
 ´10. & 11. In order to get to the 48kHz sample rate again, we use the CMSIS interpolation routine. Again, this has a built in interpolation FIR filter. We only use the minimal version with 4 taps. The interpolation filtering is then done with an IIR filter, which is more effective in terms of processor power. For some bandwidths it is better to have a 16 tap FIR interpolation filter, in these cases we do not use an additional IIR interpolation filter. With this strategy we have completely eliminated alias products in the audio range.
 
-`12. This treble equalizer has the same structure as the bass equalizer filter,   
+`12. This treble equalizer has the same structure as the bass equalizer filter (IIR biquad), but works at the 48kHz sample rate in order to prevent aliasing.   
 
+## TX - transmit path
 
-
-
-
-
-FIR_I and FIR_Q are the heart of the filtering process in my Teensy SDR. In AM mode, these are standard FIR filters with 66 taps. For the other modes (LSB, USB, DSB, stereoAM), these filters are phase shifted Hilbert FIR with 100 taps. In both types of filters, depending on the users choice of desired bandwidth, these filter bandwidths are choosable by passing precalculated coefficients to the filters: 1.8kHz, 2.6kHz, 3.6kHz, 4.4kHz, 6.5kHz and 8kHz. I use Hilbert filters with plus45degrees and minus45degrees phase shift. I also tried 0/90 degrees filters with the same number of taps, but not the smallest difference in sound quality was notified, so I stayed with the +45/-45 degrees filters. However, the difference in opposite sideband rejection was not systematically checked between these filters and could be very different (thanks Clint). The AM module calculates the magnitude of the filtered I and Q signals as sqrt(I*I+Q*Q). This is a very good sounding module when signals are of moderate to large strength, but if the signal-to-noise-ratio is small, this envelope demodulator sounds distorted (by its nature!) and the signal can be comparatively difficult to demodulate. In these situations, SAM demodulation mode can have an advantage over AM envelope demodulation. For all modes, after filtering in FIR_I and FIR_Q, the audio is passed to the mixers/demodulators USB and LSB. Strictly spoken, they do not act as mixers, but as an adder (I+Q = USB), substractor (I-Q = LSB) or switches (for AM). 
-
-Up to this point in the software path, the audio has been prefiltered by the FIR filter and demodulated according to the user defined mode (LSB, USB, AM, DSB, stereoAM). The audio is further processed in the two paths – LSB path and USB path. Each path is filtered with two cascaded IIR filters. These are very computation efficient filters implemented as four stages of biquad filters, thus each of them is equivalent to an 8th order IIR filter. The first stage in each path, biquad1 and biquad2 is implemented as an IIR filter with an inverted Chebychev response (I tried elliptic response, but those filters were not stable with fixed point calculations). The coefficients have been calculated with the Iowa Hills IIR filter designer for the same bandwidths as for the FIR filters (1.8, 2.6, 3.6, 4.4, 6.5, 8.0kHz). I also made several attempts to use other filter reponses (especially elliptic) and also modified the original audio library to be able to use more than four cascaded stages for the biquad filters. However, with six stages the IIR filters oscillated more or less heavily (resulting in very annoying noise exactly at the designed filter cutoff frequency), regardless of the desired filter responses (elliptic, Chebychev, Butterworth . . .). This is probably due to the inherent inaccuracies in the fixed point calculations of the Teensy (?), so I sticked to the originally allowed maximum number of four cascaded biquad stages. The second IIR filter stage with biquad3 and biquad4 is the standard implementation with a Linkwitz-Riley Response (two cascaded two-stage Butterworth response biquads) with 48db/octave. The inv. Chebychev filters have a more than 2.5 times steeper filter slope. Coefficients for biquad3 and biquad4 are calculated by the Teensy on the fly for the exact bandwidth, not using precalculated coefficients like the other filters.
-
-
-
-
-
-## RX - receive
-
-## TX - transmit
-
-Audio path:
 
 ### Acknowledgements
 Thanks to all contributors in forums and all SDR radio fans who helped and/or commented: Clint KA7OEI, vladn, Andreas DF8OE, Danilo DB4PLE, Michael DL2FW, Esteban Benito, Joris van Scheindelen PE1KTH, Pete El Supremo, Rich Heslip VE3MKC, Rob PA0RWE, and kpc. 
