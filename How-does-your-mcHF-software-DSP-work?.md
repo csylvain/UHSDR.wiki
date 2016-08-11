@@ -94,7 +94,11 @@ These coefficients have been precalculated with Iowa Hills FIR Filter Designer a
 
 3. **Decimation** means reducing the sampling rate of a signal. This has the advantage, that less samples have to be processed per time unit and filters can have a steeper stopband transition with the same number of coefficients. To prevent aliasing, we need good lowpass filtering BEFORE the decimation. This function is already fulfilled by the Hilbert/FIR filters, so we do not need to care much about that. The CMSIS decimation functions that are used in the mcHF have built-in lowpass FIR filtering with a minimum no. of 4 taps, so we use these 4 taps in order to be processor efficient. 
 
-4.    
+4. & 5. The automatic notch filter and automatic noise reduction have been implemented by Clint KA7OEI using LMS algorithms. 
+
+6. This is the main audio filter, the brick wall that shapes your audio signal and prevents other signals of disturbung your audio experience ;-). Clint has implemented very efficient IIR filters here. The main advantage of these kind of filters over FIR filters is their high efficiency compared to the processor power that they use. Their main disadvantage is the non-linear phase response (which, at this place of the audio chain, does not matter any more) and the complexity of calculating the coeffcients and ensuring that these filters are stable (unstable IIR filters oscillate and have annoying output even when they have no input . . . ). The mcHF uses ARMA structure ladder filters at this place, which are very stable, when the coefficients are calculated with the algorithms implemented in fdatools in MATLAB. We mainly use 10th order IIR filters. We expanded the range of filters that the user can choose at this place of the audio chain to the following:
+
+
 
 
 
@@ -121,6 +125,9 @@ Audio path:
 Thanks to all contributors in forums and all SDR radio fans who helped and/or commented: Clint KA7OEI, vladn, Andreas DF8OE, Danilo DB4PLE, Michael DL2FW, Esteban Benito, Joris van Scheindelen PE1KTH, Pete El Supremo, Rich Heslip VE3MKC, Rob PA0RWE, and kpc. 
 
 ### Useful references (some cited in the text):
+
+KA7OEI: http://ka7oei.blogspot.de/2015_03_01_archive.html
+
 Hayward, W., R. Campbell & B. Larkin (2003): Experimental Methods in RF Design. – ARRL. [= EMRFD] 
 
 Heslip, R. (2015): The Teensy Software Defined Radio. – The QRP Quarterly July 2015: 37-40.
