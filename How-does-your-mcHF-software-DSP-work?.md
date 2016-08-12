@@ -124,8 +124,12 @@ All audio calculations in the TX path are at 48kHz sample rate.
 
 1. Audio source (microphone, USB, LINE)
 
-2. IIR Filter: There are three TX audio filters the user can choose from:
+2. IIR Filter: All TX IIR filters are Bandpass filters with ARMA structure IIR filters of 10th order elliptic with 60dB stopband response with precalculated coefficients [fdatools in MATLAB].
 
+There are three TX audio filters the user can choose from:
+SOPRANO: 250-2950Hz
+TENOR:   150-2850Hz
+BASS:     50-2750Hz
 
 3. Bass & Treble Equalizer
 
