@@ -17,7 +17,7 @@ modifications are performed.
 
   * Frequency coverage: 
     * Transmit: 160, 80, 60, 40, 30, 20, 17, 15, 12 and 10 meter amateur bands.
-    * Receive: 3.5-30 MHz nominal including general coverage, 1.8-32 MHz at reduced specifications.
+    * Receive: 3.5-30 MHz nominal including general coverage, 0.8-32 MHz at reduced specifications.
     * Note that the ability of the Si570 to tune the radio below 2.5 MHz is not guaranteed in its
 specifications, but most units have enough range to tune just below 1.8 Mhz. Maybe there are some small gaps where LO does not work - if it works, it works fine. 
 Indicator is the color of the frequency digits:
@@ -43,9 +43,8 @@ this: Follow the discussions in the Yahoo group.
   * Frequency stability: +/- 30 Hz at 14 MHz over the range of 10 to 35 C, ambient with the
 transceiver in the case or better with the TCXO active. (It can be much better than this.)
 
-  * Available TX/RX modes in this firmware version: 
-    * CW, USB, LSB, AM (full-carrier, double-sideband) and FM. AM transmit and FM transmit/receive capabilities are 
-available ONLY if the “frequency translate” is activated (highly recommended!)
+  * Available TX/RX modes: 
+    * CW, USB, LSB, AM (full-carrier, double-sideband), SAM (double side band reception) and FM. AM transmit and FM transmit/receive capabilities are available ONLY if the “frequency translate” is activated (highly recommended!)
 
   * FM options: Carrier (ultrasonic) squelch, subaudible tone encoding and decoding, tone burst (“whistle up”) generation, “narrow” (+/-2.5 kHz) and “wide” (+/-5 kHz) deviation and the selection of 7.2, 10, 12 or 15 kHz pre-detection receive bandwidths.
   * FM sensitivity for 12 dB SINAD, CCITT filtering:
