@@ -37,7 +37,7 @@ The downsampled I & Q samples are then processed by the 256-point FFT that feeds
 You might wonder why the spectrum and waterfall display have very different speeds depending on the magnification: this is a fundamental property or law of DSP (digital signal processing): when you require more frequency resolution, you need time (and loose time resolution) and vice versa. In terms of downsampling, this means that for high magnification, you need to collect many many samples before you can perform the FFT with that high resolution, so the refreshing of the display happens in long time intervalls when you have high frequency resolution. This is an elementary property of DSP and you have to live with it ;-).
 
  
-
+http://www.arc.id.au/ZoomFFT.html
 
   
 
