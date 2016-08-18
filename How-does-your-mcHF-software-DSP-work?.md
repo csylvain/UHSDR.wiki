@@ -117,7 +117,7 @@ http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt
 
 ´10. & 11. In order to get to the 48kHz sample rate again, we use the CMSIS interpolation routine. Again, this has a built in interpolation FIR filter. We only use the minimal version with 4 taps. The interpolation filtering is then done with an IIR filter, which is more effective in terms of processor power. For some bandwidths it is better to have a 16 tap FIR interpolation filter, in these cases we do not use an additional IIR interpolation filter. With this strategy we have completely eliminated alias products in the audio range.
 
-`12. This treble equalizer has the same structure as the bass equalizer filter (IIR biquad), but works at the 48kHz sample rate in order to prevent aliasing.   
+`12. This treble equalizer has the same structure as the bass equalizer filter (IIR biquad). The nature of treble audio signals is a higher frequency, so we work at the 48kHz sample rate in order to prevent aliasing.   
 
 ## TX - transmit path
 All audio calculations in the TX path are at 48kHz sample rate.
