@@ -3,9 +3,11 @@ Menu Display --> Spectrum Magnify [adjust to the desired magnification] OR
 Menu Display --> Spectrum Size [Normal] --> leave Menu and then touch until you reach the desired magnification level
 
 
-There was a longstanding wish of many mcHF users to be able to see the signals in the spectrum or waterfall display with higher resolution. Clint has provided us with a 2x Magnification mode that doubles the resolution, but in reality the same resolution is used, but the points in the display are interpolated. The problem remained that it needs more processor power to calculate higher resolution FFTs in order to obtain more resolution. The solution is to use a technique that is described by Lyons (2011) as the **Zoom FFT**.
+There was a longstanding wish of many mcHF users to be able to see the signals in the spectrum or waterfall display with higher resolution. Clint has provided us with a 2x Magnification mode that doubles the resolution, but in reality the same resolution was used and the points in the display were interpolated. However, the problem remained that it needed more processor power to calculate higher resolution FFTs in order to obtain more resolution. 
 
-The Zoom FFT is used when fine-grained spectral resolution is needed within a small portion of a signal´s overall frequency bandwidth range (Lyons 2011). That is exactly the situation we face when we want to see a small part of the spectrum display of the mcHF, but with high resolution. The Zoom FFT helps us to perform this without having to calculate high order FFTs. It consists of the following components:
+One solution to this problem is to use a technique that is described by Lyons (2011) as the **Zoom FFT**.
+
+The Zoom FFT is used when fine-grained spectral resolution is needed within a small portion of a signal´s overall frequency bandwidth range (Lyons 2011), especially when computing resources are low. That is exactly the situation we face when we want to see a small part of the spectrum display of the mcHF, but with high resolution. The Zoom FFT helps us to perform this without having to calculate high order FFTs. It consists of the following components:
 
 
 1. complex frequency conversion to baseband
@@ -35,7 +37,7 @@ These decimation filters BEFORE the downsampling prevent the production of alias
 
 After the decimation filter follows the downsampling which is performed with the built in ARM decimation functions and uses an additional rudimentary FIR decimation filter with 4 taps. These 4 taps have also been precalculated and are switched depending on the magnification.
 
-The downsampled I & Q samples are then processed by the 256-point FFT that feeds the spectrum and waterfall display. the FFT is always a 256-point FFT, but depending on the grade of downsampling the frequency resolution can be as fine as:
+The downsampled I & Q samples are then processed by the 256-point FFT that feeds the spectrum and waterfall display. The FFT is always a 256-point FFT, but depending on the grade of downsampling the frequency resolution (= bin  bandwidth) can be as fine as:
 
 1.5kHz / 256 = 5.9Hz [32 x magnification]
 
@@ -43,6 +45,8 @@ You might wonder why the spectrum and waterfall display have very different spee
 
  
 http://www.arc.id.au/ZoomFFT.html
+
+Lyons, R.G. (2011): Understanding Digital Signal Processing. - Pearson, 3rd edition.
 
   
 
