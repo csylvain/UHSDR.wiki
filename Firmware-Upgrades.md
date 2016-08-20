@@ -30,14 +30,16 @@ You can now easily do firmware upgrades using a simple USB memory key ("USB-stic
 
 ## Preparing the mcHF for USB Key Updates
 
-### Required Additional Hardware
+### Required Additional Hardware (only for bootloader version 1.0.0)
 
 You will need to buy or make a Female-Female adapter Mini-USB to USB to plug into the cable so the USB Key can be fitted. These are typically called "Mini-USB OTG Adapter". Make sure to get a Mini-USB, not a Micro-USB one (which are more common).
 
-### Hardware Modification of UI 0.4 and older
+### Hardware Modification of UI 0.4 and older (only for bootloader version 1.0.0)
 As a first step you have to apply +5V to the small USB plug for this one is the one the USB-stick must be connected to. 
 
 Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode and a polyfuse (or fuse) 0.5A to the +5V pin of the small USB connector. These two parts prevent externally applied 5V (via PC...) going into mcHF and prevents mcHF if +5V on USB connector is fed to GND. At last you place a capacitor (tantalum 47...220uF/6V) from uSB connector 5V to GND. Thats all you need to modify.
+
+Since bootloader 2.0.0 USB-stick must be plugged in big USB-A plug.
 
 ### Install the DF8OE Bootloader 
 As a second step you must program the USB-stick capable bootloader to mcHF. You can find .dfu file in every branch on this GitHub. Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [http://www.m0nka.co.uk/?page_id=514] After programming bootloader mcHF is ready for getting firmware updates via USB-stick.
