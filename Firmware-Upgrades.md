@@ -56,8 +56,8 @@ As a second step you must program the USB-stick capable bootloader to mcHF. You 
 
 A flashing backlight indicates ERROR state. Mostly causes are:
 * incompatible USB stick (not uncommon, try older sticks, these tend to work better)
-* missing 5V connection on USB plug
-* diode has too high voltage loss (> 0.4V). Voltage with connected USB-Key must be >4.6V
+* missing 5V connection on USB plug (only bootloader 1.0.0)
+* diode has too high voltage loss (> 0.4V). Voltage with connected USB-Key must be >4.6V (only bootloader 1.0.0)
 
 The USB stick bootloader does not support programming firmware via mcHF-manager and is NOT recognized by PC!
 
