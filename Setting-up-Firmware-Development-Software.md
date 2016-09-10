@@ -184,6 +184,45 @@ is the quickest way to do it and the only one which gives you also full debuggin
 	* TBD
 	
 ## Debugging
-TBD
+### Life Debuggging
+The easiest way to debug the mcHF Software is to run the mcHF connected to a PC via ST LINK V2 USB Adapter and Eclipse installed as described before. This offers starting and stopping the mcHF, reading the memory, variables, setting breakpoints easily in the code editor and so on. 
+You can even use special calls (trace_printf/trace_write) which will insert debug output in the code. The output is shown on the PC (data is sent via the debug interface, no extra connection required).
+
+Similar functionality is available on the command line, with gdb and openocd.
+
+In a nutshell, if you can flash the mchf using Eclipse or gdb/openocd, you can also run debug using the same interface.
+
+#### How to Enable Debug Output
+By default the debug output via semihosting is disabled. Two reasons for that: It takes resources and even more importantly, if enabled, it produces binaries which do not work without the ST LINK debugger active! Only activate this in your local builds.
+
+In order to have semihosting working, you need to add two defines to your build system:
+
+* OS_USE_TRACE_SEMIHOSTING_STDOUT
+* TRACE
+
+In Eclipse, you can select the Build Configuration "DebugSemihosting", which has these defines set.
+
+##### Profiling
+We added support for profiling the mcHF software (sort of). It helps you to count how often something happens and/or how long something takes at the granularity of single CPU clock cycle, which is 5,9nS (yes, nanoseconds).
+
+You have to include "profiling.h" in the source file of interest, define a new profiling event in ProfiledEventNames (or reuse an existing one, if it is not in use, check carefully).
+
+Profiling will be disabled by default. If "PROFILE_EVENTS" is defined, it is active.
+
+###### Event Counting
+Call profileEvent(EventName). This will increment the counter of the event in the eventProfile datastructure.
+Access the data there via "eventProfile[EventName].count".
+You may use the trace print functionality to print out the counter or you simply use the debugger to inspect the value in memory.
+
+###### Event Timing
+This is a little more complex. 
+* First start the cycle timer with "profileTimeEventInit()" .This resets the timer and makes it run.
+* At any time call profileTimedEventStart(EventName) to have the start being recorded. At the end of the event call profileTimedEventStop(EventName)
+
+The duration of a single event should not be longer then 2^32 / clock frequency, i.e. ~25s @168 Mhz for a single event. Total duration recorded should not be more than 2^64 cycles which is quite a lot, i.e. there is no limit on that for the average person in this universe.
+
+Due to the approach multiple events can be recorded simultaneously correctly but outer events include the overhead of the calculation of the duration of the inner ones. Only the innermost events are more or less accurate. In many cases this deficit is neglectable since the measurement has very low overhead. 
+
+The recorded data is the time in cycles of the all active periods of that event. There is also a counter, so that it is possible to calculate the average event duration: "eventProfile[<EventName>].duration/eventProfile[EventName].count" 
 ### Debugging Tips
  
