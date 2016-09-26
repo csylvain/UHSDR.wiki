@@ -123,9 +123,8 @@ Check the firmware on the [github](http://df8oe.github.io/mchf-github/)
 
 ##### RF-04-N-015 Replace T5
 To increase the TX power replace T5 with an self build transformer based on a BN43-2402 core.
-The primary side needs 3 turns CuL 0.3mm, the secondary side 4 turns CuL with 0.3mm with an middle connection.
-There are some other designs using a ration 5:4 that show also good results.
-Please check the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download)
+The primary side needs 5 turns CuL 0.3mm, the secondary side 4 turns CuL with 0.3mm with an middle connection.
+Please check also the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download). I cannot confirm improvements with modified output transformers compared to original solution.
 
 ##### RF-04-N-016 Replace RFC5 and RFC6
 Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm ti increase the TX power
@@ -136,7 +135,7 @@ Firmware updates can be done via USB. The USB connector  must be deliver 5V:
 - For safety reasons is is recommended to install a  fuse (or polyfuse) within this connection
 - Connect a 100uF/6V tantalum capacitor from the 5V pin of the USB connector to the ground
 
-Please note that the DF8OE bootloader must be installed to use the USB firmware update (hgithub](http://df8oe.github.io/mchf-github/).
+Please note that the DF8OE bootloader must be installed to use the USB firmware update [github](http://df8oe.github.io/mchf-github/).
 There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
 
 
