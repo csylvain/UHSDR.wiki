@@ -98,7 +98,7 @@ Using EEPROM 24LC1026:
 ##### RF-04-N-011 Reduce standby current
 The standby current is not switched by PTT and flows also when the mcHF is switched off.
 To switch the standby current with the PTT, following modification around Q3 and Q4 must be done:
-- Change R74 and R76 from 2.2K to 470R
+- Change R74 and R76 from 470R to 2.2K
 - remove R73 and R75
 - solder R73 and R75 upright on the pad that is connected to the base
 - solder a 100nF capacitor upright from the ground-base of R79
