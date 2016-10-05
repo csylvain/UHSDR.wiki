@@ -64,7 +64,7 @@ Depending on the configuration one or two SSB modes are available on short press
 A long press toggles to the alternative mode for the currently selected mode (Mode1 -> Mode2 and Mode2 -> Mode1):
 
 |Mode1|Mode2|
-------------
+|-----|-----|
 |LSB|USB|
 |AM|SAM|
 |CW-L|CW-U|
