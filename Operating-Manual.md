@@ -70,7 +70,7 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 |CW-L|CW-U|
 |DI-L|DI-U|
 
-FM does not have an alternative mode, a long press doesn't anything.
+FM does not have an alternative mode, a long press doesn't do anything.
 
 
 
