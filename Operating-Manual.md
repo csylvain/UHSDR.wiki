@@ -1,10 +1,10 @@
 ### LCD touchscreen functions:
 
-older firmware < 08/19/2016 (< 1.1.4):
+#### Older firmware < 08/19/2016 (< 1.1.4):
 * tapping right hand waterfall/scope bar: toggling wf/scope
 * tapping left hand waterfall/scope bar: toggling wf/scope magnifying x 2
 
-newer firmware >= 08/19/2016 (>= 1.1.4):
+#### Newer firmware >= 08/19/2016 (>= 1.1.4):
 * tapping right hand waterfall/scope bar < : selecting wf/scope magnifying down
 * tapping right hand waterfall/scope bar > : selecting wf/scope magnifying up
 * tapping left hand waterfall/scope bar: toggle waterfall / scope
@@ -32,7 +32,7 @@ Based on the current active-devel firmware
 |M2            | Menu Mode      |Select Menu Item| (De)activate Noise Blanker | |
 |M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | |
 |M3            | Menu Mode      |Select Menu Item Value| Switch Line In Channel | |
-|G1            |                |Changes (De)Modulation Mode|If SSB: Switches Sideband||
+|G1            |                |Changes (De)Modulation Mode|Switches to alternate mode, see below||
 |G2            |                |Changes DSP Modes| DSP Off||
 |G3            |                |Switches Power Levels| -||
 |G4            |                |Switches Predefined Filters|Enables Filter Selection by Encoder 3||
@@ -57,4 +57,22 @@ Based on the current active-devel firmware
 |F5+ Touchscreen|Splashscreen|Touchscreen Calibration|Not finished|
 
 
+#### G1 - Mode Switch (>= 1.3.1)
+A short press cycles through all enabled (de)modulation modes (USB/LSB, CW, AM, FM, SAM, DIG).
+Depending on the configuration one or two SSB modes are available on short press cycle (LSB/USB Autoselect off: 2, otherwise: 1).
+
+A long press toggles to the alternative mode for the currently selected mode (Mode1 -> Mode2 and Mode2 -> Mode1):
+
+|Mode1|Mode2|
+------------
+|LSB|USB|
+|AM|SAM|
+|CW-L|CW-U|
+|DI-L|DI-U|
+
+FM does not have an alternative mode, a long press doesn't anything.
+
+
+
+ 
     
