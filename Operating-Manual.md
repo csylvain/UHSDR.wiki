@@ -58,8 +58,11 @@ Based on the current active-devel firmware
 
 
 #### G1 - Mode Switch (>= 1.3.1)
-A short press cycles through all enabled (de)modulation modes (USB/LSB, CW, AM, FM, SAM, DIG).
-Depending on the configuration one or two SSB modes are available on short press cycle (LSB/USB Autoselect off: 2, otherwise: 1).
+A short press cycles through all enabled (de)modulation modes (SSB, CW, AM, FM, SAM, DIG).
+
+Each band has at least one mode which is always available. For all HF bands at least one SSB mode, for 10m: in addtion to SSB also FM if USB/LSB Autoselect is on (!).
+
+Which SSB bands are in the "short press" list depends on the setting of USB/LSB Autoselect in the menu. If off, both modes are there, if on, depending on the band's frequency either USB or LSB.
 
 A long press toggles to the alternative mode for the currently selected mode (Mode1 -> Mode2 and Mode2 -> Mode1):
 
