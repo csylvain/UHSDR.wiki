@@ -1,10 +1,6 @@
 ### LCD touchscreen functions:
 
-#### Older firmware < 08/19/2016 (< 1.1.4):
-* tapping right hand waterfall/scope bar: toggling wf/scope
-* tapping left hand waterfall/scope bar: toggling wf/scope magnifying x 2
-
-#### Newer firmware >= 08/19/2016 (>= 1.1.4):
+#### Firmware >= 08/19/2016 (>= 1.1.4):
 * tapping right hand waterfall/scope bar < : selecting wf/scope magnifying down
 * tapping right hand waterfall/scope bar > : selecting wf/scope magnifying up
 * tapping left hand waterfall/scope bar: toggle waterfall / scope
