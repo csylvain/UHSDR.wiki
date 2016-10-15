@@ -28,9 +28,9 @@ Based on the current active-devel firmware
 |POWER+BAND-   |      | -           |Powerdown without saving config ||
 |BAND-         |      | Next Lower Band| - ||
 |BAND+         |      | Next Higher Band| - ||
-|M1            |      |Select Encoder 1 Value| - | |
-|M2            | No Menu      |Select Encoder 2 Value| (De)activate Noise Blanker | |
-|M2            | Menu Mode      |Select Menu Item| (De)activate Noise Blanker | |
+|M1            |      |Select Encoder 1 Value| - |   |
+|M2            | No Menu      |Select Encoder 2 Value| (De)activate Noise Blanker ||
+|M2            | Menu Mode      |Select Menu Item| (De)activate Noise Blanker |  |
 |M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | |
 |M3            | Menu Mode      |Select Menu Item Value| Switch Line In Channel | |
 |G1            |                |Changes (De)Modulation Mode|Switches to alternate mode, see below||
@@ -58,6 +58,47 @@ Based on the current active-devel firmware
 |F5+ Touchscreen|Splashscreen|Touchscreen Calibration|Not finished|
 
 
+#### Encoder 1 & M1 Button 
+
+M1 is used to select the following settings/values with a short press. Change these values using Encoder 1.
+The actively controlled value is typically indicated using a yellow box background.
+ 
+|Label|Name|When|Comment|
+|---|---|---|---|
+|AFG |AF Gain |RX| Audio Volume for Speaker or Headphone |
+|STG |Sidetone Gain |TX in CW|Controls volume of control tone if in CW mode|
+
+
+#### Encoder 2 & M2 Button 
+
+M2 is used to select the following settings/values with a short press. Change these values using Encoder 2.
+The actively controlled value is typically indicated using a yellow box background.
+ 
+|Label|Name|When|Comment|
+|---|---|---|---|
+|RFG |RF Gain |RX| |
+|DSP |Noise Blanker |RX||
+|PEAK| Peak Filter|RX||
+|NOTCH| Notch Filter|RX||
+|NR| Noise Reduction|RX||
+|BAS| Bass | RX,TX|RX and TX have independent settings|
+|TRB| Treble| RX,TX|RX and TX have independent settings| 
+
+#### Encoder 3 & M3 Button 
+
+M3 is used to select the following settings/values with a short press. Change these values using Encoder 3.
+The actively controlled value is typically indicated using a yellow box background.
+ 
+|Label|Name|When|Comment|
+|---|---|---|---|
+|RIT |RIT |RX| RX frequency deviation (20Hz steps) |
+|MIC |TX Micropohe Signal |TX||
+|L-> |TX Left LineIn Signal |TX||
+|R-> |TX Right LineIn Signal |TX||
+|DIG |TX USB Audio Signal |TX||
+|DIQ |TX USB IQ Signal |TX|48Khz IQ Baseband Signal e.g. from HDSDR. Do not send normal audio, USB Audio sent to PC is also IQ|
+|WPM| Words Per Minute|TX in CW| CW Keyer Setting|
+ 
 #### G1 - Mode Switch (>= 1.3.1)
 A short press cycles through all enabled (de)modulation modes (SSB, CW, AM, FM, SAM, DIG).
 
@@ -75,8 +116,6 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 |DI-L|DI-U|
 
 FM does not have an alternative mode, a long press doesn't do anything.
-
-
 
  
     
