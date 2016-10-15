@@ -1,23 +1,24 @@
 ### LCD touchscreen functions:
 
 #### Firmware >= 08/19/2016 (>= 1.1.4):
-* tapping right hand waterfall/scope bar < : selecting wf/scope magnifying down
-* tapping right hand waterfall/scope bar > : selecting wf/scope magnifying up
-* tapping left hand waterfall/scope bar: toggle waterfall / scope
-* in big mode the bar is switched off for bigger viewing area ... but the toggling still works with tapping on that (now invisible) bar
-* tapping at a frequency/peak shown in wf/spectrum (lower part of the wf/scope) will tune to the tapped frequency
-* you can get a preview how it looks if mcHF selects new bands provided by future expansion PCBs if you touch "40" of S-Meter (rf-bands-mod) or "60" of S-Meter (vhf/uhf-bands-mod) on touchscreen when you are in hardware-menu (touching toggles pcb present or not "hard-coded"). 
-* touchscreen tuning disabled when frequency lock set
-* touchscreen steps 5kHz in AM and SAM mode
-* tapping in an imaginable box where step size incl. Hz / kHz is inside toggles dynamically tuning (shown with blue background color in that box if switched on)
-* tapping in signal meter area changes lower Signal meter (AUD, SWR, ALC) ... it is the same funktion as pressing longer on "snap" button (for those who did not make the touch screen mod)
-* tapping in TUNE box resets last three digits to "000"
-* tapping in Mode box toggles modes
-* tapping in Audio in box toggles audio in sources
-* tapping in TX power box toggles TX power
-* tapping left hand red band display digits switches band -
-* tapping right hand red band display digits switches band +
-* tapping in DSP box restarts Codec-I2S-Stream (neccessary, if you have "twin peaks syndrom")
+|Where|Action|When|Comment|
+|---|---|---|---|
+| "<" Waterfall/Scope bar| Waterfall/Scope magnification reduced|RX,TX |Works also in big mode with no bar shown |
+| ">" Waterfall/Scope bar| Waterfall/Scope magnification increased|RX,TX |Works also in big mode with no bar shown  |
+|Left side Waterfall/Scope bar| Toggle Waterfall/Scope|RX,TX |Works also in big mode with no bar shown|
+|Lower part Waterfall/Scope| Tune to the tapped frequency|RX|Not if tuning frequency is locked, in AM and SAM 5khz grid is used|
+|Signal Meter|Show next measurement|RX,TX| AUD, SWR, ALC|
+|TUNE Button Label| Frequency set to KHz Boundary|RX||
+|MODE Button Label| Toggle Menu Mode |RX|Short Press Button F1|
+|Audio Signal Box| Next audio source|RX,TX| See Encoder 3 & M3|
+|TX Power Box| Next TX power level|RX,TX|Short Press Button G3|
+|DSP Box|Restart Codec I2S Stream|RX|Use if you have "twin peaks syndrom"|
+|Left of Band Name|Next lower band|RX||
+|Right of Band Name|Next higher band|RX||
+|Tune Step Size Box|Toogle Dynamic Tuning|RX|Blue box -> dynamic tuning active|
+
+#### Extra Touch Actions
+You can get a preview how it looks if mcHF selects new bands provided by future expansion PCBs if you touch "40" of S-Meter (rf-bands-mod) or "60" of S-Meter (vhf/uhf-bands-mod) on touchscreen when you are in hardware-menu (touching toggles pcb present or not "hard-coded"). 
 
 ### Key Press Map
 Based on the current active-devel firmware
