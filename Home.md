@@ -14,7 +14,7 @@ Building your own mcHF is a lot of fun (and stress) and can be done by any motiv
 
 ## [Recommended Modifications](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications) ##
 
-# Operating with the mcHF #
+# [Operating with the mcHF](https://github.com/df8oe/mchf-github/wiki/Operating-Manual) #
 
 ## [Updating the firmware](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
 Most of the bits that make the mcHF a radio are performed in software using DSP techniques. As such, keeping the firmware up to date is critical to getting the most from your radio. The latest code will be found in the git repository started by DF8OE, which also hosts this wiki. There is a single branch of code for the mcHF under active development but different kind of releases. 
