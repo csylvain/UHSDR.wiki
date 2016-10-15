@@ -55,7 +55,7 @@ Based on the current active-devel firmware
 |POWER + BAND- |Autodimm Active |Turn Display On/Off|||
 |F1+F3+F5      |Splashscreen    |Ask for Reset to Default Config||
 |F2+F4         |Splashscreen    |Ask for Reset to VFOs to default||
-|any Button|Splashscreen|Button and Touchscreen Test||
+|Any Button|Splashscreen|Button and Touchscreen Test||
 |F5+ Touchscreen|Splashscreen|Touchscreen Calibration|Not finished|
 
 
