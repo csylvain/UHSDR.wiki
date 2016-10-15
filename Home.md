@@ -14,7 +14,11 @@ Building your own mcHF is a lot of fun (and stress) and can be done by any motiv
 
 ## [Recommended Modifications](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications) ##
 
-# [Operating with the mcHF](https://github.com/df8oe/mchf-github/wiki/Operating-Manual) #
+# Using the mcHF#
+The following part provides you with information how to operate and maintain the mcHF. See this as an attempt to move away from the very nice manual made by Clint, KA7OEI, which you can find [here](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/mcHF_Operators_Manual_firmware_ver_0_0_219_26.pdf). The document from Clint is based on a very old firmware version (0.0.219.26) and is partially outdated by our continuous work on the firmware. Still the document is worth reading, as is the [quick manual](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/mcHF_quick_manual_firmware_ver_0_0_219_26.pdf) but you should have a look at the following links first. 
+
+## [Operating Manual](https://github.com/df8oe/mchf-github/wiki/Operating-Manual) #
+Explains which button / touch actions does what. *Strongly recommended* read!  
 
 ## [Updating the firmware](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
 Most of the bits that make the mcHF a radio are performed in software using DSP techniques. As such, keeping the firmware up to date is critical to getting the most from your radio. The latest code will be found in the git repository started by DF8OE, which also hosts this wiki. There is a single branch of code for the mcHF under active development but different kind of releases. 
