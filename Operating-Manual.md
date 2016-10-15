@@ -1,3 +1,6 @@
+![mchf front](https://www.amateurfunk-sulingen.de/data/uploads/mchf.png)
+
+
 ### LCD touchscreen functions:
 
 #### Firmware >= 08/19/2016 (>= 1.1.4):
