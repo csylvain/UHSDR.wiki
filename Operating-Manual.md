@@ -1,9 +1,11 @@
+If not mentioned otherwise, the information below applies to the newest daily build. So sometimes there may be some differences if you use older firmware releases.
+
+
 ![mchf front](https://www.amateurfunk-sulingen.de/data/uploads/mchf.png)
 
 
-### LCD touchscreen functions:
+### LCD Touchscreen Functions
 
-#### Firmware >= 08/19/2016 (>= 1.1.4):
 |Where|Action|When|Comment|
 |---|---|---|---|
 | "<" Waterfall/Scope bar| Waterfall/Scope magnification reduced|RX,TX |Works also in big mode with no bar shown |
