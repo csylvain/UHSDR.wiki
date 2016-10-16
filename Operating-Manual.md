@@ -5,7 +5,7 @@ If not mentioned otherwise, the information below applies to the newest daily bu
 
 ![mchf front](https://www.amateurfunk-sulingen.de/data/uploads/mchf.png)
 
-Please note, that in mcHF related context are also sometimes other names being used for buttons. Names with starting with capital "S" are the names in the Schematic and found on the PCB. We do not use these here and do not recommend to use them anywhere.
+Please note, that in mcHF related context are also sometimes other names being used for buttons. Names with starting with capital "S" are the names in the schematic and found on the PCB. We do not use these here and do not recommend to use them anywhere.
 
 
 ### LCD Touchscreen Functions
