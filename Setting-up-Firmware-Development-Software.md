@@ -106,10 +106,10 @@ The GitHub project contains a working [CoIDE](http://www1.coocox.org/index.html)
 #### ST-LINK V2
   * Get yourself a ST-LINK V2 compatible USB stick. These sell for 8-15USD/EUR/GBP on Amazon
   * Update to newest stick to newest ST LINK V2 firmware. This solves some issues. 
-  * Solder a 4 pin strip 90 degrees to connector P4
+  * Solder a 4 pin strip 90 degrees to connector P8
   * Solder another pin from a  pin strip to a place where you can get a ground connection (or clip a wire to the casing of one of the USB sockets)
-  * Connect SWDIO,SWCLK,NRST to the respective pins on P4. Connect ground pin from stick to mcHF. At this point latest the mcHF will go into reset.
-  * To connect original ST-LINK/V2 you have to connect pin 1 from 20 pin header from ST-LINK to UI_3V_MCU on UI board. E.g. you can use one of P6 pins.
+  * Connect SWDIO,SWCLK,NRST to the respective pins on P8. Connect ground pin from stick to mcHF. At this point latest the mcHF will go into reset.
+  * To connect the original ST-LINK/V2 you have to connect pin 1 from 20 pin header from ST-LINK to UI_3V_MCU on UI board. E.g. you can use one of P6 pins. If you use a "clone" ST-LINK/V2 stick, you do not have to connect 3.3V
   * One of the verified configurations in ST-LINK Utility - Mode: Hot Plug, Reset Mode: Hardware Reset, Frequency: 1,8MHz
   * Use a *SHORT* cable to connect ST-LINK and mcHF. Less than 10cm is recommended. All sort of sporadic errors happen with longer cables. You have been warned. 
 
