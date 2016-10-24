@@ -180,8 +180,11 @@ It is very important to remove the resistors R30..R32
 Please note, that the RED wires are only necessary to use SPI with LCD (see UI-04-N-025)
 
 
-
-
-
-
+##### UI-05-N-026 Activate touchscreen (recommended to use actual FW features)
+Touchscreen implementation on board 0.5 is done incomplete and at some place not according to firmware. On board 0.5 you must modify on ui board:
+- *fit* R30...R32
+- *remove* R33 and R34
+- *don't fit* R47b and R47d
+- put a wire between R33(side to LCD) and R47d (side to MCU)
+- put a wire between R34(side to LCD) and R47b (side to MCU)
 
