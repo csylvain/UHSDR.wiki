@@ -14,7 +14,11 @@
 
 * Q: What if I connected the touchscreen as shown in the 0.5 schematics, is there a way to get this to work?
 
-  A: Yes, should someone contribute code to detect the different connection types reliably, this will be possible. Since the 0.5 touchscreen pins (PA13/14) are the live debugging pins, no live debugging possible if the touchscreen connections for CS and IRQ are fitted as intended in 0.5 schematic. This makes it not very attractive for the developers to develop support for this touchscreen configuration, since this means loosing a real time and pain saver.
+  A1: Yes, should someone contribute code to detect the different connection types reliably, this will be possible. Since the 0.5 touchscreen pins (PA13/14) are the live debugging pins, no live debugging possible if the touchscreen connections for CS and IRQ are fitted as intended in 0.5 schematic. This makes it not very attractive for the developers to develop support for this touchscreen configuration, since this means loosing a real time and pain saver.
+
+  A2: Yes, but you need development environment (arm cross compiler).
+    *  make EXTRACFLAGS=-DMCHF_BOARD_0P5 clean all
+  wii make mchf.bin for 0.5 board. See pull request #582 for more infomation.
 
 ## Wifi with ESP8266-01 module?
 * Q: Does the firmware support the Wifi ESP8266-01 option?
