@@ -18,6 +18,7 @@
 
   A2: Yes, but you need development environment (arm cross compiler).
     *  make EXTRACFLAGS=-DMCHF_BOARD_0P5 clean all
+
   wii make mchf.bin for 0.5 board. See pull request #582 for more infomation.
 
 ## Wifi with ESP8266-01 module?
