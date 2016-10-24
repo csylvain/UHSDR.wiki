@@ -52,7 +52,7 @@ Based on the current active-devel firmware
 |F2            |No Menu         |Snap Carrier | Change Meter (SWR,ALC,AUD)||
 |F2            |Menu            |Prev Menu Page|First Menu Page||         
 |F3            |No Menu         |Toogles Split Mode | Toggles Memory Mode||
-|F3            |Mempory Mode         |Toggles Waterfall/Scope  | Switch to Memory Mode|Memory Mode not implemented|
+|F3            |Memory Mode         |Toggles Waterfall/Scope  | Switch to Memory Mode|Memory Mode not implemented|
 |F3            |Menu            |Next Menu Page|Last Menu Page||
 |F4            |No Menu         |Toggle VFO A/B|Copy active VFO Freq to inactive VFO||
 |F4            |Menu Mode       |Reset Menu Item Value to Default|-||
