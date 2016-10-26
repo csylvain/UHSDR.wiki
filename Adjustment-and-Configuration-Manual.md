@@ -1,3 +1,7 @@
+### **Basic BIAS Adjustment**
+Chosse mode LSB or USB. Connect a microphone to your mchf. Put an amperemeter in the positive power supply line (range 2A) and switch on mcHF. Now write down current which is drawn in RX mode.
+Next stp enter "PA Configuration Menu", "PA Bias". Press PTT without talking to microphone. It is important that *no RF is produced*. Now adjust Bias that current is 500mA higher than in RX mode.
+
 ### **TX: Adjustment for maximum RF power**  
 Before this step a PA_bias should be setup to achieve roughly 500mA DC current increase on transmit without any modulation.  
 
