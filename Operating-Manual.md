@@ -41,7 +41,7 @@ Based on the current active-devel firmware
 |M1            |      |Select Encoder 1 Value| - |   |
 |M2            | No Menu      |Select Encoder 2 Value| (De)activate Noise Blanker ||
 |M2            | Menu Mode      |Select Menu Item| (De)activate Noise Blanker |  |
-|M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | |
+|M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | See below for explaination of line in channel labels |
 |M3            | Menu Mode      |Select Menu Item Value| Switch Line In Channel | |
 |G1            |                |Changes (De)Modulation Mode|Switches to alternate mode, see below||
 |G2            |                |Changes DSP Modes| DSP Off||
@@ -103,8 +103,8 @@ The actively controlled value is typically indicated using a yellow box backgrou
 |---|---|---|---|
 |RIT |RIT |RX| RX frequency deviation (20Hz steps) |
 |MIC |TX Micropohe Signal |TX||
-|L-> |TX Left LineIn Signal |TX||
-|R-> |TX Right LineIn Signal |TX||
+|L>L |TX Left LineIn Signal |TX||
+|L>R |TX Right LineIn Signal |TX||
 |DIG |TX USB Audio Signal |TX||
 |DIQ |TX USB IQ Signal |TX|48Khz IQ Baseband Signal e.g. from HDSDR. Do not send normal audio, USB Audio sent to PC is also IQ|
 |WPM| Words Per Minute|TX in CW| CW Keyer Setting|
