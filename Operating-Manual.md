@@ -102,10 +102,10 @@ The actively controlled value is typically indicated using a yellow box backgrou
 |Label|Name|When|Comment|
 |---|---|---|---|
 |RIT |RIT |RX| RX frequency deviation (20Hz steps) |
-|MIC |TX Micropohe Signal |TX||
-|L>L |TX Left LineIn Signal |TX||
-|L>R |TX Right LineIn Signal |TX||
-|DIG |TX USB Audio Signal |TX||
+|MIC |TX Microphone Signal |TX|Microphone jack|
+|L>L |TX Left LineIn Signal |TX|LineIn jack, left channel|
+|L>R |TX Right LineIn Signal |TX|LineIn jack, right channel|
+|DIG |TX USB Audio Signal |TX|USB Speaker, 48kHz stereo, but only left channel is used|
 |DIQ |TX USB IQ Signal |TX|48Khz IQ Baseband Signal e.g. from HDSDR. Do not send normal audio, USB Audio sent to PC is also IQ|
 |WPM| Words Per Minute|TX in CW| CW Keyer Setting|
  
