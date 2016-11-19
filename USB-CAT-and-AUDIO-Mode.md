@@ -89,6 +89,6 @@ Audio Tx is named plughw: card=interface DEV=0
 Audio RX is named plughw: card=interface DEV=1
 
 
-### When I use CW-L and CAT, every frequency change via CAT switches to CW-U even if CW-L was used.
+### When I use CW-L and CAT, every frequency change via CAT switches to CW-U. Why?
 
-That is a consequence of the used FT817 emulation. The FT817 CAT protocol know two CW modes, CW and CW-R. On a real FT817 this is used to received CW in the two side bands and the user can control which is mapped to CW (USB by default) and CW-R (LSB by default). The mcHF maps CW to CW-USB and CW-R to CW-LSB. I.e. in order to keep the mcHF in CW-L, you have to tell your CAT program to use CW-R instead of CW. How to do that depends on the program itself.
+That is a consequence of the used FT817 CAT protocol emulation. The FT817 CAT protocol know two CW modes, CW and CW-R. On a real FT817 this is used to received CW in the two side bands and the user can control which is mapped to CW (USB by default) and CW-R (LSB by default). The mcHF maps CW to CW-USB and CW-R to CW-LSB. I.e. in order to keep the mcHF in CW-L, you have to tell your CAT program to use CW-R instead of CW. How to do that depends on the program itself.
