@@ -102,6 +102,8 @@ CoIDE is a all-in-one IDE for ARM processors on Windows. It is simpler to use th
 
 The GitHub project contains a working [CoIDE](http://www1.coocox.org/index.html) 1.7.x project. Download [CoIDE 1.7.8](http://www.coocox.org/download/Tools/CoIDE-1.7.8.exe). In addition you will need only a GCC ARM Tool Chain. Follow the instructions given [above](#gcc-compiler-for-arm) to install one.
 
+**DO NOT USE** CoIDE 2.0 or newer. Build fails on these. There are no plans to migrate the CoIDE project to 2.0, however, if you made a successful migration, let us know and we may be able to integrate that. Otherwise, stick to CoIDE 1.7.8.
+
 ### Hardware for Flashing and Debugging
 #### ST-LINK V2
   * Get yourself a ST-LINK V2 compatible USB stick. These sell for 8-15USD/EUR/GBP on Amazon
