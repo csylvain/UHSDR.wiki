@@ -179,9 +179,9 @@ The PCB layout is prepared to support the SPI mode for the HY28A display. Just s
 
 ###### UI 0.5 HY28B/HY28A
 If the touchscreen SPI is enabled, i.e. R30 - R32 are fitted, it does not matter on wich side you connect the wires from the HY28B/HY28A pins. Otherwise you have to identify the pad which goes to the MCU and not to the display.
-- connect R30 (towards MCU) to LCD pin 16-HY28B /5-HY28A (SDO)
-- connect R31 (towards MCU) to LCD pin 17-HY28B /6-HY28A (SDI)
-- connect R32 (towards MCU) to LCD pin 13-HY28B /3-HY28A (SCK)
+- connect R30 (side to MCU) to LCD pin 16-HY28B /5-HY28A (SDO)
+- connect R31 (side to MCU) to LCD pin 17-HY28B /6-HY28A (SDI)
+- connect R32 (side to MCU) to LCD pin 13-HY28B /3-HY28A (SCK)
 
 This will be used in future to get some more GPIO pins for further enhancements.
 There are big advancements in the speed of SPI mode in the last months.
