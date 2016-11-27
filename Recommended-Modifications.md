@@ -154,13 +154,31 @@ The newer firmware versions will try to use the eeprom but the lc01 is way to sm
 
 If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
 
-##### UI-04-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
-To switch the LCD from pio mode to SPI-mode three wires must be placed. This is possible for newer LCDs, sold after 01-2015.
-- connect R30/33 to LCD pin 16 (SDO)
+##### UI-04-N-025 / UI-05-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
+By default the mcHF software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
+This modification is about using the displays in SPI mode. Be aware that both schematics, 0.4 and 0.5 UI, show a HY28A. The SPI connections of an HY28B are on different pins on the display (16 - SDO, 17 - SDI, 13 - SCK).
+
+###### HY28B Display SPI Mode Settings
+Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are closed, IM2 is open  
+
+###### HY28A Display SPI Mode Settings
+The HY28A display are fixed to be either SPI or parallel.
+
+###### UI 0.4 HY28B
+ [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+
+- connect R30/R33 to LCD pin 16 (SDO)
 - connect R31/R34 to LCD pin 17 (SDI)
 - connect R32/R35 to LCD pin 13 (SCK)
 
- [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+###### UI 0.4 HY28A
+The PCB layout is prepared to support the SPI mode for the HY28A display. Just solder 3 0R resistors to R30 - R32.
+
+###### UI 0.5 HY28B/HY28A
+If the touchscreen SPI is enabled, i.e. R30 - R32 are fitted, it does not matter on wich side you connect the wires from the HY28B/HY28A pins. Otherwise you have to identify the pad which goes to the MCU and not to the display.
+- connect R30 (towards MCU) to LCD pin 16-HY28B /5-HY28A (SDO)
+- connect R31 (towards MCU) to LCD pin 17-HY28B /6-HY28A (SDI)
+- connect R32 (towards MCU) to LCD pin 13-HY28B /3-HY28A (SCK)
 
 This will be used in future to get some more GPIO pins for further enhancements.
 There are big advancements in the speed of SPI mode in the last months.
