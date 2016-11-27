@@ -1,7 +1,7 @@
 ## PA Power Calibration
 ### Basic BIAS Adjustment
 1. Choose mode LSB or USB, the band is not important. 
-1. [Optional] Connect dummy load or antenna. Since no actual RF is being produced if everything goes right, the mcHF doesn't have to be connected to an dummy load or antenna. But to play safe, it doesn't hurt and is required for the next calibration steps anyway.
+1. [Optional] Connect dummy load or antenna. Since no actual RF is being produced if everything goes right, the mcHF doesn't have to be connected to a dummy load or antenna. But to play safe, it doesn't hurt and is required for the next calibration steps anyway.
 1. Connect a microphone to your mchf. 
 1. Put an amperemeter in the positive power supply line (range 2A) and switch on mcHF
 1. Write down current which is drawn in RX mode.
