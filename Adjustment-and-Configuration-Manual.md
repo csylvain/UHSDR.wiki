@@ -37,6 +37,8 @@ Procedure to setup RF power in `Full Power` menu for each frequency band you int
 1. Set the gain up to the point, where RF power stays at maximum and only DC current increases  
 1. Reduce the gain back to get approximately 1dB less RF power (down-to 79%). To avoid possible instability of the PA a setting power back -1.5dB (down to 70%) is recommended.
 
+Using the integrated two tone signal generator, you can also adjust for nice looking two tone signal with an oscilloscope instead of using the above procedure. Except lower maximum output power settings when using this method, since it will keep you in the (more) linear range of the PA.  
+
 #### TX: Adjustment RF Power Meter
 The RF Power Meter should be calibrated to show proper values. Calibration needs to be done for some but not all bands, the software calculates the values for other bands.
 
