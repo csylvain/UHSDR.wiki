@@ -165,12 +165,14 @@ Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are 
 The HY28A display are fixed to be either SPI or parallel.
 
 ###### UI 0.4 HY28B
- [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
 R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28A displays in SPI mode. You will get a white screen with the HY28B and these resistors fitted with any recent firmware. Very old firmwares may work since they do not use the SPI for touch screen.
 
 - connect R30/R33 to LCD pin 16 (SDO)
 - connect R31/R34 to LCD pin 17 (SDI)
 - connect R32/R35 to LCD pin 13 (SCK)
+
+[Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+
 
 ###### UI 0.4 HY28A
 The PCB layout is prepared to support the SPI mode for the HY28A display. Just solder 3 0R resistors to R30 - R32.
