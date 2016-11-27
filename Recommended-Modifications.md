@@ -6,54 +6,54 @@ All modifications are named according to a scheme. Generally, it is useful to fi
   * Y:  "N" = modification with normal priority, "H" = Strongly recommended modification
   * ZZZ: sequential numbering of all modifications
 
-##### RF-04-N-001 PA Overshoot
+#### RF-04-N-001 PA Overshoot
 
 The final stage tended to "dynamic overshoot". Means: depending on drive level the pa section could in addition to the desired signal emit own oscillations around 1MHz. Remedy brings a 10uF tantalum (!!) capacitor in parallel with C106.
 
-##### RF-04-N-002 PA RX Quiescent Current Reduction
+#### RF-04-N-002 PA RX Quiescent Current Reduction
 The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting is C96 changed from 2.2uF to 100uF tantalum (!!).
 
-##### UI-04-N-003 Easily Removable/Replacable Display
+#### UI-04-N-003 Easily Removable/Replacable Display
 The screen is not soldered directly but put two female connectors. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
 To have the height of the display above the ui board not much bigger as it was before (when soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves about 3 ... 4mm cut off with scissors.
 
-##### UI-04-N-004 HY28A Display vs. HY28B Display Changes
+#### UI-04-N-004 HY28A Display vs. HY28B Display Changes
 R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder otherwise the future use of the touch function of the display panel. If you have the old HY28A, one may only populate when operating the display in SPI mode, otherwise you disabled even there the touch function.
 
-##### RF-04-N-005 I/Q Signal Phase Improvement
+#### RF-04-N-005 I/Q Signal Phase Improvement
 The phasing of the I/Q-audio signals is changed by a series circuit of capacitors. To minimize, the phase differences in both channels C71 and C73 are replaced by 0R resistors.
 
-##### UI-04-N-006 Display Dimming Interference Reduction
+#### UI-04-N-006 Display Dimming Interference Reduction
 The harmonics of the display PWM dimming schemes can cause interference. To minimize this, the electrolytic capacitor C74a is replaced with a tantalum capacitor of equal value. (better use no dimming at all cause it also adds noise to receiving signal sometimes)
 
-##### RF-04-N-007 RX Sensitivty Improvement
+#### RF-04-N-007 RX Sensitivty Improvement
 The PIN diodes for switching the antenna switch is not a low enough through, thereby the sensitivity of the receiver is reduced. As a remedy, is replaced by 220R and R54 22K by 3.9K R53 1K. (another mod is in development where the switching diodes will be replaced with a relay contact)
 
-##### UI-04-N-008 Better Power Supply Filtering
+#### UI-04-N-008 Better Power Supply Filtering
 Chokes RFC1-RFC3 on the ui board be changed from 4,7uH to 47uH.
 
-##### RF-04-N-018 RX Sensitivity Improvement
+#### RF-04-N-018 RX Sensitivity Improvement
 The transistor Q2 and the resistor R40 omitted. The entire receiver scheme is now "disappeared" in the firmware and the sound chip. An assembly of these two components would only weaken the sensitivity of the receiver.
 
-##### UI-04-N-020 Simplified Bootloader Reprogramming
+#### UI-04-N-020 Simplified Bootloader Reprogramming
 The two pins of P6 be extended wire with a few centimeters and mounted in the housing that later easily reprogram the bootloader is possible without having to disassemble half machine.
 
-##### UI-04-H-021
+#### UI-04-H-021
 is replaced by UI-04-N-025. Those who had already performed this mod, remove the wires, please.
 
-##### RF-04-N-023 SWR Meter Operation Improvment
+#### RF-04-N-023 SWR Meter Operation Improvment
 In the SWR measuring bridge is a design error. The end of the many windings of T3, which now goes to the RF side of the final stage, has to be pulled from his pad again. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and solder the drawn end of the wire there again. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
 
-##### AG-xx-N-024 Recommendation for connector placement on RF/UI Board
+#### AG-xx-N-024 Recommendation for connector placement on RF/UI Board
 To make it possible to exchange boards with other users, we should agree on a consistent use of the male and female connectors. We propose the use of the female connector (socket header) on the RF board and using the male connector (pin header) for the UI board. (that way you have no power pins but power in sockets ... and it is not easy to short them)
 
-##### UI-04-N-027 Keyer Input Line ESD Protection Improvement
+#### UI-04-N-027 Keyer Input Line ESD Protection Improvement
 To prevent damaging the STM32F4 with static (dis)charges on the keyer lines and on the PTT line two zener diodes of 3.3v should be connected at those lines towards ground. These signal lines can be found on pin 12 and 13 on the ui board (and the diodes can be directly soldered to the board at those pins)
 
-##### RF-04-N-009 PA Self Oscillation Prevention
+#### RF-04-N-009 PA Self Oscillation Prevention
 The two gate resistors R81 and R82 were of 220R reduced to 100R (only if the amplifier has self oscillatiion at high output levels).
 
-##### RF-04-N-010 Reduce Ripple coming from NF PA
+#### RF-04-N-010 Reduce Ripple coming from NF PA
 At high speaker volume, the ripple of the 8V supply voltage coupled to the receiver mixer. Why is the NF-amplifier connected to the stabilized voltage? It can be connected directly to the 12V input voltage with a FET. Current change caused by higher volume levels now no longer influence the regulated voltage for the internal receiver stages. 
 
 Additionally, I have connected this switched 12V input to the 8V voltage regulator and the two voltage divider elements directly to the 12V. As a result, the quiescent current consumption in "off" mode is now fallen to less than 1uA. (THIS IS THE POWER OFF MOD!)
@@ -72,7 +72,7 @@ http://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png
 
 http://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png
 
-##### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
+#### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
 If you have old UI board (rev. 03 and older), and want that new features according newer FWs works fluently, you have to add additional EEPROM on it. EEPROM should be located just above C73  (see attached link). You can use two EEPROMs, both 1Mb, 24LC1025 or newer 24LC1026. Because they are minor different inside, please follow instructions below:
 Be aware that this modification is suitable for UI Board Rev. 03 or older only!
 
@@ -95,7 +95,7 @@ Using EEPROM 24LC1026:
 [EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
 [EEPROM pinouts](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1940952521#zax/1940952521)
  
-##### RF-04-N-011 Reduce standby current
+#### RF-04-N-011 Reduce standby current
 The standby current is not switched by PTT and flows also when the mcHF is switched off.
 To switch the standby current with the PTT, following modification around Q3 and Q4 must be done:
 - Change R74 and R76 from 470R to 2.2K
@@ -104,7 +104,7 @@ To switch the standby current with the PTT, following modification around Q3 and
 - solder a 100nF capacitor upright from the ground-base of R79
 - connect the three upright parts (R73,R75,100nF) with U2, pin1 (PTT_5V)
  
-##### RF-04-N-012, RF-04-N-022 Correct unsymmetrical ADC in the SWR measurement
+#### RF-04-N-012, RF-04-N-022 Correct unsymmetrical ADC in the SWR measurement
 Due to unsymmetrical ADC converter and the leak of firmware correction the SWR circuit needs some changes to work properly:
 - Replace R59 and R60 with 0R (former value 1K)
 - Change R58 and R62 from 100K to 2.2K
@@ -112,24 +112,24 @@ Due to unsymmetrical ADC converter and the leak of firmware correction the SWR c
 
 Please also have a look at RF-04-!-023
 
-##### AG-xx-N-013 Shield between the boards
+#### AG-xx-N-013 Shield between the boards
 The clock signal on the UI board can interfere the RF board.
 To minimize is, an isolated  copper foil should be installed between the boards. The foil can be wrapped around the board.
 
-##### FW-xx-N-014 SI570 autodetect
+#### FW-xx-N-014 SI570 autodetect
 There are different SI570 versions available.
 The actual firmware will automatically check the startup frequency and the I2C address.
 Check the firmware on the [github](http://df8oe.github.io/mchf-github/)
 
-##### RF-04-N-015 Replace T5
+#### RF-04-N-015 Replace T5
 To increase the TX power replace T5 with an self build transformer based on a BN43-2402 core.
 The primary side needs 5 turns CuL 0.3mm, the secondary side 4 turns CuL with 0.3mm with an middle connection.
 Please check also the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download). I cannot confirm improvements with modified output transformers compared to original solution.
 
-##### RF-04-N-016 Replace RFC5 and RFC6
+#### RF-04-N-016 Replace RFC5 and RFC6
 Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm ti increase the TX power
 
-##### UI-04-N-017 5V on USB to use USB for firmware updates
+#### UI-04-N-017 5V on USB to use USB for firmware updates
 Firmware updates can be done via USB. The USB connector  must be deliver 5V:
 - Connect the 5V side of R45 through a Schottky-Diode with the 5V PIN of the USB-OTG connector
 - For safety reasons is is recommended to install a  fuse (or polyfuse) within this connection
@@ -139,7 +139,7 @@ Please note that the DF8OE bootloader must be installed to use the USB firmware 
 There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
 
 
-##### UI-04-N-019 Replace U7 EEProm
+#### UI-04-N-019 Replace U7 EEProm
 The U7 24LC01 eeprom is too small to store the configuration.
 There are different types you can install instead:
 - 24LC1025: You need to install a connection between pin3 and pin8
@@ -154,17 +154,17 @@ The newer firmware versions will try to use the eeprom but the lc01 is way to sm
 
 If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
 
-##### UI-04-N-025 / UI-05-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
+#### UI-04-N-025 / UI-05-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
 By default the mcHF software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
 This modification is about using the displays in SPI mode. Be aware that both schematics, 0.4 and 0.5 UI, show a HY28A. The SPI connections of an HY28B are on different pins on the display (16 - SDO, 17 - SDI, 13 - SCK).
 
-###### HY28B Display SPI Mode Settings
+##### HY28B Display SPI Mode Settings
 Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are closed, IM2 is open  
 
-###### HY28A Display SPI Mode Settings
+##### HY28A Display SPI Mode Settings
 The HY28A display are fixed to be either SPI or parallel.
 
-###### UI 0.4 HY28B
+##### UI 0.4 HY28B
 R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28A displays in SPI mode. You will get a white screen with the HY28B and these resistors fitted with any recent firmware. Very old firmwares may work since they do not use the SPI for touch screen.
 
 - connect R30/R33 to LCD pin 16 (SDO)
@@ -174,10 +174,10 @@ R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28
 [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
 
 
-###### UI 0.4 HY28A
+##### UI 0.4 HY28A
 The PCB layout is prepared to support the SPI mode for the HY28A display. Just solder 3 0R resistors to R30 - R32.
 
-###### UI 0.5 HY28B/HY28A
+##### UI 0.5 HY28B/HY28A
 If the touchscreen SPI is enabled, i.e. R30 - R32 are fitted, it does not matter on wich side you connect the wires from the HY28B/HY28A pins. Otherwise you have to identify the pad which goes to the MCU and not to the display.
 - connect R30 (side to MCU) to LCD pin 16-HY28B /5-HY28A (SDO)
 - connect R31 (side to MCU) to LCD pin 17-HY28B /6-HY28A (SDI)
@@ -187,7 +187,7 @@ This will be used in future to get some more GPIO pins for further enhancements.
 There are big advancements in the speed of SPI mode in the last months.
 This change ist (not yet) necessary.
 
-##### UI-04-N-026 Activate touchscreen (recommended to use actual FW features)
+#### UI-04-N-026 Activate touchscreen (recommended to use actual FW features)
 To use touchscreen five wires must be connected.
 It is very important to remove the resistors R30..R32
 - connect PA4 MCU to LCD TP_IRQ
@@ -201,7 +201,7 @@ It is very important to remove the resistors R30..R32
 Please note, that the RED wires are only necessary to use SPI with LCD (see UI-04-N-025)
 
 
-##### UI-05-N-026 Activate touchscreen (recommended to use actual FW features)
+#### UI-05-N-026 Activate touchscreen (recommended to use actual FW features)
 Touchscreen implementation on board 0.5 is done incomplete and at some place not according to firmware. On board 0.5 you must modify on ui board:
 - *fit* R30...R32
 - *remove* R33 and R34
