@@ -1,3 +1,5 @@
+**THIS PAGE APPLIES TO 0.4 UI BOARDS ONLY**
+
 1) Remove R30, R31, R32. These three bridges connect MOSI, MISO and SCK to the positions of the "old" HY28A and should only be applied if you use old HY28A *AND* want to run SPI mode.
 
 **Attention:**
