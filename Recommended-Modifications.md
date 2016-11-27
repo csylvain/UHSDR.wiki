@@ -166,6 +166,7 @@ The HY28A display are fixed to be either SPI or parallel.
 
 ###### UI 0.4 HY28B
  [Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28A displays in SPI mode. You will get a white screen with the HY28B and these resistors fitted with any recent firmware. Very old firmwares may work since they do not use the SPI for touch screen.
 
 - connect R30/R33 to LCD pin 16 (SDO)
 - connect R31/R34 to LCD pin 17 (SDI)
