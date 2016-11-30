@@ -22,7 +22,7 @@ All power levels below 5W are derived from the 5W settings, thus it is important
 
 1. Choose mode LSB or USB. 
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
-1. Enter "PA Configuration Menu", "xxm Full PWR Adjust". You will be able to change the value for a band only if the band is selected!
+1. Enter "PA Configuration Menu", "*xx*m Full PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
 1. Set gain to achieve 5W of output power.
 1. Press F5 - "Tune" again.
@@ -32,7 +32,7 @@ Procedure to setup RF power in `Full Power` menu for each frequency band you int
 
 1. Choose mode LSB or USB. 
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
-1. Enter "PA Configuration Menu", "xxm Full PWR Adjust". You will be able to change the value for a band only if the band is selected!
+1. Enter "PA Configuration Menu", "*xx*m Full PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
 1. Set the gain up to the point, where RF power stays at maximum and only DC current increases  
 1. Reduce the gain back to get approximately 1dB less RF power (down-to 79%). To avoid possible instability of the PA a setting power back -1.5dB (down to 70%) is recommended.
@@ -45,7 +45,7 @@ The RF Power Meter should be calibrated to show proper values. Calibration needs
 1. Choose mode LSB or USB. 
 1. Choose 5W power
 1. Set "PA Configuration Menu", "Tune Tone" to "Single".
-1. Enter "PA Configuration Menu", "xxm Coupling Adj.". You will be able to change the value for a band only if the band is selected!
+1. Enter "PA Configuration Menu", "*xx*m Coupling Adj." (replace *xx* with 15, 20, 40, 80 ,160). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
 1. Set the coupling up to the point, where RF power meter shows roughly 5W.
 
