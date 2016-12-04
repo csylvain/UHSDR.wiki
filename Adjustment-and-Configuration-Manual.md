@@ -56,11 +56,15 @@ Please, keep in mind that transmitting FM or digital modes means there is a cont
 Since in the real world certain influence affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees. In the software domain we can use calibration to reduce/correct this problem.
 This requires careful adjustment of IQ phase and gain balance both for the RX and TX signal path.
 
-### RX IQ Adjustments
+### RX IQ Adjustments [DO NOT USE YET, DRAFT STATE]
 Ideally you have a signal generator covering 80m to 10m (or a HF transceiver  with proper attenuation). It is not too relevant how exact the transmitted frequency is, it should just generate a strong signal in the mcHF. Otherwise use a strong station on the respective band. 
 
 
-#### Preparation [DO NOT USED YET, DRAFT]
+##### Preparation
+1. Set AGC to FAST ("Settings Menu").
+1. Get the frequency translation to -12khz (after calibration you may set any value you want)
+
+
 ##### 80m calibration
 1. Set the signal source to generate a frequency F (e.g. 3.601.000 Hz) in the 80m band.
 1. Switch mcHF to 80m band, USB (long press on Mode button)
