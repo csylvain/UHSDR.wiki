@@ -78,7 +78,7 @@ You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this f
 1. You may vary both settings alternatively slightly to find the best setting. 
 
 ##### 10m calibration
-You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.100.000 Mhz, the second <uSB frequency is then 28.074.000 khz.
+You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.100.000 Mhz, the second <USB frequency is then 28.076.000 khz.
 
 ### RX IQ Adjustments [Valid from 1.5.2]
 You will need a signal generator for 80m and 10m. 
