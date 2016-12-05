@@ -20,6 +20,9 @@ The following part provides you with information how to operate and maintain the
 ## [Operating Manual](https://github.com/df8oe/mchf-github/wiki/Operating-Manual) #
 Explains which button / touch actions does what. *Strongly recommended* read!  
 
+## [USB CAT and Audio support](https://github.com/df8oe/mchf-github/wiki/USB-CAT-and-AUDIO-Mode) ##
+The mcHF provides CAT control and also audio (demodulated audio or even 48khz IQ) via USB. This page tells you how to use it.
+
 ## [Updating the firmware](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
 Most of the bits that make the mcHF a radio are performed in software using DSP techniques. As such, keeping the firmware up to date is critical to getting the most from your radio. The latest code will be found in the git repository started by DF8OE, which also hosts this wiki. There is a single branch of code for the mcHF under active development but different kind of releases. 
 
@@ -32,11 +35,11 @@ Prebuilt binaries including daily builds for the latest releases are available f
 
 [Learn more](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
 
-## [USB CAT and Audio support](https://github.com/df8oe/mchf-github/wiki/USB-CAT-and-AUDIO-Mode) ##
-The mcHF provides CAT control and also audio (demodulated audio or even 48khz IQ) via USB. This page tells you how to use it.
 
-# Contributing #
+# Contributing
 
 The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code. And an online book written directly from the git creators you can find  [here](https://git-scm.com/book/en/v1/).
 
-## [Setting up a Firmware build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software) ##
+## [Setting up a Firmware build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software)
+
+If you think, the mcHF is missing some cool feature, start.
