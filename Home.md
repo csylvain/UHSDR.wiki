@@ -42,4 +42,4 @@ The heart of any open source project is the contributions by individuals.  Sourc
 
 ## [Setting up a Firmware build enviroment](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software)
 
-If you think, the mcHF is missing some cool feature, start.
+If you think, the mcHF is missing some cool feature, you could simply program it yourself. Start with setting up your development environment. It is easy and it can be done on Linux, Windows or even Mac OS X.
