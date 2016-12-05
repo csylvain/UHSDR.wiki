@@ -5,9 +5,11 @@
 1. Connect a microphone to your mchf. 
 1. Put an amperemeter in the positive power supply line (range 2A) and switch on mcHF
 1. Write down current which is drawn in RX mode.
-1. Enter "PA Configuration Menu", "PA Bias". 
-1. Press PTT without talking into microphone. It is important that *no RF is produced*. 
-1. Now adjust bias so that current is 500mA higher than in RX mode.
+1. Enter "PA Configuration Menu", "PA Bias".
+1. Setting must be "0" (if not - correct it after pressing PTT).
+1. Press PTT without talking into microphone. It is important that *no RF is produced*.
+1. Now consumpted current is the "start mark"
+1. Now adjust bias so that current is 500mA higher than this start mark.
 
 ### TX: RF Power Adjustment  
 Before this step the PA Bias should be set 500mA, see previous step. 
@@ -70,7 +72,7 @@ You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this f
 1. Set the mcHF to 3.600.000 Hz in the 80m band.
 1. Start "Tune". You should now be able to listen to the generated signal on a second receiver. It should have a good strength (around S9)
 1. Switch off "Tune".
-1. tune second receiver to 3.577.500 Hz
+1. Tune second receiver to 3.577.500 Hz
 1. You should be able to hear a much weaker tone. Maybe you must change frequency of second receiver +/- 500 Hz for getting tone in reasonable frequency.
 1. Enter the "Configuration Menu", go to the "TX IQ Phase (80m)" setting. 
 1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
@@ -91,8 +93,8 @@ You will need a signal generator for 80m and 10m.
 ##### 80m calibration
 1. Switch mcHF to 80m band, LSB
 1. Set the signal generator to 3.600.000 Hz in the 80m band.
-1. you should be able to receive signal generator with mcHF. 
-1. tune mcHF to 3.623.500 Hz (+/- 500Hz for getting tone in reasonable frequency).
+1. You should be able to receive signal generator with mcHF. 
+1. Tune mcHF to 3.623.500 Hz (+/- 500Hz for getting tone in reasonable frequency).
 1. You should be able to hear a much weaker tone.
 1. Enter the "Configuration Menu", go to the "RX IQ Phase (80m)" setting. 
 1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
