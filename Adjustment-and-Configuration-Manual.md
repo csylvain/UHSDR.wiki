@@ -97,9 +97,9 @@ You will need a signal generator for 80m and 10m.  You may use a 1. If you use a
 1. Set the signal generator to 3.601.000 Hz in the 80m band (If using a second TRX: 3.600.000 Hz in USB mode, activate Tune mode).
 1. Switch mcHF to 80m band at 3.600.000 Hz.
 1. Switch to **USB** mode. To switch use a long press on the Mode button.
-1. You should be able to receive signal generator with mcHF. 
+1. You should be able to receive the generated signal with the mcHF. 
 1. Tune mcHF to 3.624.000 Hz.
-1. Switch to **LSB** mode (!!) by a long press on the Mode button. Adjust +/- 500Hz for getting tone in reasonable frequency, if not right on spot.
+1. Switch to **LSB** mode (!!) by a long press on the Mode button. If necessary, adjust +/- 500Hz for getting tone in reasonable frequency, if not right on spot.
 1. You should be able to hear a much weaker tone.
 1. Enter the "Configuration Menu", go to the "RX IQ Phase (80m)" setting. 
 1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
