@@ -10,7 +10,7 @@ Building your own mcHF is a lot of fun (and stress) and can be done by any motiv
 [Learn more](https://github.com/df8oe/mchf-github/wiki/Building-Your-Very-Own-mcHF)
 
 ## [Adjustment and Configuration](https://github.com/df8oe/mchf-github/wiki/Adjustment-and-Configuration-Manual) ##
-Before using the mcHF it is strongly recommended to run the appropriate adjustment procedures in order to have calibrated output, proper signals, etc. Don't skip over this [section](https://github.com/df8oe/mchf-github/wiki/Building-Your-Very-Own-mcHF).
+Before using the mcHF it is strongly recommended to run the appropriate adjustment procedures in order to have calibrated output, proper signals, etc. Don't skip over this [section](https://github.com/df8oe/mchf-github/wiki/Adjustment-and-Configuration-Manual).
 
 ## [Recommended Modifications](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications) ##
 
