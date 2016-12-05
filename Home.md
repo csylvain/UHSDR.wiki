@@ -33,7 +33,7 @@ Prebuilt binaries including daily builds for the latest releases are available f
 [Learn more](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)
 
 ## [USB CAT and Audio support](https://github.com/df8oe/mchf-github/wiki/USB-CAT-and-AUDIO-Mode) ##
-
+The mcHF provides CAT control and also audio (demodulated audio or even 48khz IQ) via USB. This page tells you how to use it.
 
 # Contributing #
 
