@@ -66,17 +66,38 @@ You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this f
 1. Connect dummy load or attenuator, if nothing else is available, use an antenna.
 
 ##### 80m calibration
-1. Switch mcHF to 80m band, USB (long press on Mode button)
-1. Set the mcHF to 3.624.000 Hz in the 80m band.
-1. Start "Tune". You should now be able to listen to the generated signal. It should have a good strength (around S9)
+1. Switch mcHF to 80m band, LSB
+1. Set the mcHF to 3.600.000 Hz in the 80m band.
+1. Start "Tune". You should now be able to listen to the generated signal on a second receiver. It should have a good strength (around S9)
 1. Switch off "Tune".
-1. Now tune down exactly 24000 kHz below to 3.600.000 Hz)
-1. Switch to LSB (long press on Mode button).
-1. You should be able to hear a much weaker tone of same frequency.
+1. tune second receiver to 3.574.000 Hz
+1. You should be able to hear a much weaker tone. Maybe you must change frequency of second receiver +/- 500 Hz for getting tone in reasonable frequency.
 1. Enter the "Configuration Menu", go to the "TX IQ Phase (80m)" setting. 
 1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
 1. Once you found the minimum using the "TX IQ Phase (80m)", and you still here something, use the "TX IQ Balance (80m)" setting to further reduce the tone.
 1. You may vary both settings alternatively slightly to find the best setting. 
 
 ##### 10m calibration
-You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.124.000 Mhz, the second LSB frequency is then 28.100.000 khz.
+You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.100.000 Mhz, the second <uSB frequency is then 28.074.000 khz.
+
+### RX IQ Adjustments [Valid from 1.5.2]
+You will need a signal generator for 80m and 10m. 
+
+
+##### Preparation
+1. Get the frequency translation to -12khz (after calibration you may set any value you want)
+1. Connect signal generator to mcHF (maybe via attenuator regarding output of signal generator)
+
+##### 80m calibration
+1. Switch mcHF to 80m band, LSB
+1. Set the signal generator to 3.600.000 Hz in the 80m band.
+1. you should be able to receive signal generator with mcHF. 
+1. tune mcHF to 3.624.000 Hz (+/- 500Hz for getting tone in reasonable frequency).
+1. You should be able to hear a much weaker tone.
+1. Enter the "Configuration Menu", go to the "RX IQ Phase (80m)" setting. 
+1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
+1. Once you found the minimum using the "RX IQ Phase (80m)", and you still here something, use the "RX IQ Balance (80m)" setting to further reduce the tone.
+1. You may vary both settings alternatively slightly to find the best setting. 
+
+##### 10m calibration
+You simply repeat all steps for the 80m band. Only this time in the 10m band and using the RX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.100.000 Mhz, the second LSB frequency is then 28.124.000 khz.
