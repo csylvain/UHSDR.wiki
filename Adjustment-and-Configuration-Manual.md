@@ -1,3 +1,15 @@
+# Essential Calibration and Setup Steps
+Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but these listed here should be done initially and in most case, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
+
+1. Frequency Calibration
+1. Touchscreen Orientation
+1. SWR Meter Reverse/Forward Orientation
+1. TX PA Calibration
+1. TX/RX IQ Balance Calibration
+1. Voltmeter Calibration
+1. Power Meter Calibration
+
+
 ## PA Power Calibration
 ### Basic BIAS Adjustment
 1. Choose mode LSB or USB, the band is not important. 
