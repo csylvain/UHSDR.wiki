@@ -1,5 +1,5 @@
 # Essential Calibration and Setup Steps
-Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but these listed here should be done initially and in most case, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
+Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but the ones listed here should be done initially. And in most cases, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
 
 1. Frequency Calibration
 1. Touchscreen Orientation
