@@ -16,5 +16,5 @@ In general the entries will cover the newest version of the software, comments w
 ## Configuration Menu
 
 |Name          | Value Range | Default |  Explaination | Comment|
-|-----------------|-------------|---------|--------------|--------|
-| TX/RX Mute Delay (ms)| 0 - 250     |  0 | 10 |  When switching between TX/RX and RX/TX the audio and hf output will be muted for roughly VALUE ms. This does not apply in CW mode. | From 1.5.4 shown as milliseconds and applied in both directions. |
+---------------|-------------|---------|--------------|--------|
+| TX/RX Mute Delay| 0 - 250ms |  10 |  When switching between TX/RX and RX/TX the audio and hf output will be muted for roughly VALUE ms. This does not apply in CW mode. | From 1.5.4 shown as milliseconds and applied in both directions (before was 1 == 10ms). Default changed to 10ms, was 0. |
