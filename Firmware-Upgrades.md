@@ -53,8 +53,8 @@ As a second step you must program the USB stick capable bootloader to mcHF. You 
 1. Firmware you want to upload must be named mchf.bin and must reside in root directory of the stick
 1. Connect the stick via adapter cable to the SMALL USB connector if you use bootloader 1.0.0, see note above on the right cable. [Standard USB-USB cables have a male connector on the end. <vk3pe>] If you use bootloader 1.2.0 or newer you connect the stick to the big USB plug (USB_A) without the need of an adapter.
 1. Press&hold BAND- Button (also known as BANDM or S4 on PCB).
-1. Switch on mcHF with power button. Backlight lights and after 1...3 seconds green LED lights, too. Now (!!) you can release BANDM button. During green LED is ON mcHF saves contents of flash from STM32F4 to USB stick to file "mchfold.bin". Green LED stays light and after a few seconds red LED lights, too. At this stage file contents of "mchf.bin" is programmed to flash of STM32F4. Again after a few seconds backlight goes dark and both LEDs remain ON. This is behaviour if everything succeeded.
-1. You can now: remove USB stick (mcHF restarts to normal operation) or push power button (mcHF powers down) or push BANDM button (mcHF restarts to normal operation).
+1. Switch on mcHF with power button. Backlight lights and after 1...3 seconds green LED lights, too. Now (!!) you can release BAND- button. During green LED is ON mcHF saves contents of flash from STM32F4 to USB stick to file "mchfold.bin". Green LED stays light and after a few seconds red LED lights, too. At this stage file contents of "mchf.bin" is programmed to flash of STM32F4. Again after a few seconds backlight goes dark and both LEDs remain ON. This is behaviour if everything succeeded.
+1. You can now: remove USB stick (mcHF restarts to normal operation) or push power button (mcHF powers down) or push BAND- button (mcHF restarts to normal operation).
 
 A flashing backlight indicates ERROR state. Mostly causes are:
 * incompatible USB stick (not uncommon, try older sticks, these tend to work better)
