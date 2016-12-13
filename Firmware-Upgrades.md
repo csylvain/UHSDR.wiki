@@ -22,27 +22,29 @@ Currently there are two methods of getting the firmware onto the radio
 
 
 
-## Updating via USB Key
+## Updating via USB Stick
 
-You can now easily do firmware upgrades using a simple USB memory key ("USB-stick"). The advantages are:
+You can now easily do firmware upgrades using a simple USB flash memory / pen drive / flash drive ("USB stick"). The advantages are:
 * no need of a computer connection
 * no need to use closed source OS specific software
 
 ## Preparing the mcHF for USB Key Updates
+It is recommended to use the DF8OE bootloader version 2.x.x  or newer, which requires no hardware modification and uses the large USB A plug.
 
-### Required Additional Hardware (only for bootloader version 1.0.0)
+### Required Additional Hardware (only for bootloader version 1.0.0, not for 2.x.x)
 
-You will need to buy or make a Female-Female adapter Mini-USB to USB to plug into the cable so the USB Key can be fitted. These are typically called "Mini-USB OTG Adapter". Make sure to get a Mini-USB, not a Micro-USB one (which are more common).
+You will need to buy or make a Female-Female adapter Mini-USB to USB to plug into the cable so the USB Key can be fitted. These are typically called "Mini-USB OTG Adapter". Make sure to get a Mini-USB, not a Micro-USB one (which are more common these days).
 
-### Hardware Modification of UI 0.4 and older (only for bootloader version 1.0.0)
-As a first step you have to apply +5V to the small USB plug for this one is the one the USB-stick must be connected to. 
+#### Hardware Modification of UI 0.4 and older (only for bootloader version 1.0.0, , not for 2.x)
+As a first step you have to apply +5V to the small USB plug for this one is the one the USB stick must be connected to. 
 
 Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode and a polyfuse (or fuse) 0.5A to the +5V pin of the small USB connector. These two parts prevent externally applied 5V (via PC...) going into mcHF and prevents mcHF if +5V on USB connector is fed to GND. At last you place a capacitor (tantalum 47...220uF/6V) from uSB connector 5V to GND. Thats all you need to modify.
 
-Since bootloader 2.0.0 USB-stick must be plugged in big USB-A plug.
+### Hardware Bootloader DF8OE Version 2.0.0 and newer
+Just to make sure: Since DF8OE Bootloader Version 2.0.0 the USB stick must be plugged in big USB-A plug directly. No modifications to the original hardware of 0.4/0.5 boards required. Modifications for DF8OE Bootloader Version 1.0.0 to the small Mini-USB plug can be removed or left in place, your choice.
 
 ### Install the DF8OE Bootloader 
-As a second step you must program the USB-stick capable bootloader to mcHF. You can find .dfu file in every branch on this GitHub. Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [http://www.m0nka.co.uk/?page_id=514] After programming bootloader mcHF is ready for getting firmware updates via USB-stick.
+As a second step you must program the USB stick capable bootloader to mcHF. You can find the necessary bootloader.dfu file in every branch on this GitHub, its recommended to use the one from the latest release or from even easier, from [here](https://df8oe.github.io/mchf-github/). Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [http://www.m0nka.co.uk/?page_id=514] After programming bootloader mcHF is ready for getting firmware updates via USB stick.
 
 ## USB Key Update Procedure
 
@@ -59,6 +61,6 @@ A flashing backlight indicates ERROR state. Mostly causes are:
 * missing 5V connection on USB plug (only bootloader 1.0.0)
 * diode has too high voltage loss (> 0.4V). Voltage with connected USB-Key must be >4.6V (only bootloader 1.0.0)
 
-The USB stick bootloader does not support programming firmware via mcHF-manager and is NOT recognized by PC!
+**The USB stick bootloader does not support programming firmware via mcHF-manager and is NOT recognized by PC**!
 
-Bootloader has some features old bootloader don't have (e.g. "restarting mcHF" does not work with old bootloader - mcHF powers down when this function is called in firmware) and there are some bugfixes regarding stack handling which may improve stability of firmware.
+Bootloader has some features the old bootloader doesn't have (e.g. "restarting mcHF" does not work with old bootloader - mcHF powers down when this function is called in firmware) and there are some bugfixes regarding stack handling which may improve stability of older firmware.
