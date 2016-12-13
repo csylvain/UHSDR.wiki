@@ -14,7 +14,7 @@ Currently there are three methods of getting the firmware onto the radio
 
 1. Q: Is my hardware compatible with firmware relase x.y.z?
 
-   A: If you have an unmodified 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. 
+   A: If you have an unmodified 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. For 0.5 hardware the answer is more complex, but in general yes. Please see [FAQ 0.5](https://github.com/df8oe/mchf-github/wiki/FAQ-0.5-Boards).
 
 1. Q: Do I have to reenter my settings after a firmware upgrade?
    
