@@ -6,7 +6,7 @@ Currently there are two methods of getting the firmware onto the radio
 
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519)
 2. Upgrading via USB Key (described below)
-3. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See (firmware development pages)[https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface] for more details.
+3. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details.
 
 
 
