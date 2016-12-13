@@ -2,11 +2,11 @@
 
 Most of the bits that make the mcHF a radio are performed in software using DSP techniques.  As such, keeping the firmware up to date is critical to getting the most from your radio.  The latest code will be found in the git repository started by DF8OE housing this wiki.  At serious states there releases of testing or stable versions are published. This is done when speed of development has decreased and a version is not changed much during some days. Of course the releases can contain issues - as this is natural behaviour of EVERY software or firmware... If you choose testing or stable releases, you can rest there for a while and send issue reports to this GitHub. If you want to test the newest features you can get daily snapshots which are build from every active-devel stage where functional changes have been made. Those familar with open source projects will be familiar with the mcHF development model.
 
-Currently there are two methods of getting the firmware onto the radio
+Currently there are three methods of getting the firmware onto the radio
 
+1. Upgrading via USB Key (described below)
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519)
-2. Upgrading via USB Key (described below)
-3. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details.
+1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details.
 
 
 
