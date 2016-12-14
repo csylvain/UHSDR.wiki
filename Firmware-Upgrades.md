@@ -4,9 +4,9 @@ Most of the bits that make the mcHF a radio are performed in software using DSP 
 
 Currently there are three methods of getting the firmware onto the radio
 
-1. Upgrading via USB Key (described below)
-1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519)
-1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details.
+1. Upgrading via USB Key (described below). Requires DF8OE bootloader to be installed first.
+1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519). Requires M0NKA bootloader 0.0.14 to be installed first.
+1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. Requires one of the two bootloader to be installed first (which one does not matter).
 
 
 
@@ -44,7 +44,7 @@ Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode a
 Just to make sure: Since DF8OE Bootloader Version 2.0.0 the USB stick must be plugged in big USB-A plug directly. No modifications to the original hardware of 0.4/0.5 boards required. Modifications for DF8OE Bootloader Version 1.0.0 to the small Mini-USB plug can be removed or left in place, your choice.
 
 ### Install the DF8OE Bootloader 
-As a second step you must program the USB stick capable bootloader to mcHF. You can find the necessary bootloader.dfu file in every branch on this GitHub, its recommended to use the one from the latest release or from even easier, from [here](https://df8oe.github.io/mchf-github/). Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA.[See this document](http://www.m0nka.co.uk/wp-content/uploads/2016/03/Bootloader-Install.pdf). After programming bootloader mcHF is ready for getting firmware updates via USB stick.
+As a second step you must program the USB stick capable bootloader to mcHF. You can find the necessary bootloader.dfu file in every branch on this GitHub, its recommended to use the one from the latest release or from even easier, from [here](https://df8oe.github.io/mchf-github/). Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](http://www.m0nka.co.uk/wp-content/uploads/2016/03/Bootloader-Install.pdf). After programming this bootloader the mcHF is ready for getting firmware updates via USB stick.
 
 ## USB Key Update Procedure
 
