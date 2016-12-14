@@ -4,7 +4,7 @@ Most of the bits that make the mcHF a radio are performed in software using DSP 
 
 Currently there are three methods of getting the firmware onto the radio
 
-1. Upgrading via USB Key (described below). Requires DF8OE bootloader to be installed first.
+1. Upgrading via USB Key (described below). Requires DF8OE bootloader to be installed first. See below for instructions.
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519). Requires M0NKA bootloader 0.0.14 to be installed first.
 1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. Requires one of the two bootloader to be installed first (which one does not matter).
 
