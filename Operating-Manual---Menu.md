@@ -17,4 +17,5 @@ In general the entries will cover the newest version of the software, comments w
 
 |Name          | Value Range | Default |  Explaination | Comment|
 ---------------|-------------|---------|--------------|--------|
-| TX Initial Muting Time| 0 - 250ms |  10 |  When switching from RX to TX the audio and HF output will be muted for roughly VALUE ms. This does not apply in CW mode. | From 1.5.4 shown as milliseconds (before was 1 == 10ms). Default changed to 10ms, was 0. There are now several minimum times for muting defined in the firmware. Input from Mic: 80ms, Input from Line In: 10ms, Digital Inputs (CW, USB DIG, USB IQ): about 1.33ms. If the user defined set "TX Initial Muting Time" not zero, the maximum of both input time and user defined time is used.|
+| TX Initial Muting Time| 0 - 250ms |  10 |  When switching from RX to TX the audio and HF output will be muted for roughly VALUE ms. This does not apply in CW mode. | From 1.5.4 shown as milliseconds (before was 1 == 10ms).  <br/> Default changed to 10ms, was 0.<br/> There are now several minimum times for muting defined in the firmware:<br/><br/> Input from Mic: 80ms<br/> Input from Line In: 10ms<br/> Digital Inputs (CW, USB DIG, USB IQ): about 1.33ms.<br/><br/> If the user defined "TX Initial Muting Time" is set to more than zero, the maximum of both fixed input time and user defined time is used.|
+
