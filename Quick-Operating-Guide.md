@@ -2,6 +2,6 @@
 
 This document is useful if you are looking for a very simple guide operating mcHF:
 
-![mchf quick operating guide](https://www.amateurfunk-sulingen.de/data/uploads/mchf_kurzbedienung.png)
+![mchf quick operating guide](https://github.com/df8oe/mchf-github/raw/active-devel/mchf-eclipse/useful_manuals/mcHF-quick-manual.png)
 
-[Download pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_Kurzbedienung.pdf)
+This file is part of the source tarball.
