@@ -12,7 +12,6 @@
   * fit 0R R30-R32, since these are connected to the right Touch Panel MISO,MOSI,SCK on v0.5. This was not the case on v0.4.
   * Do not fit R33/R34, use the PA4/PA9  pins of the MCU to link IRQ and CS. PA9 is available on the ESP8266 header.
 
-
 * Q: What if I connected the touchscreen as shown in the 0.5 schematics, is there a way to get this to work?
 
   A: Yes, but you have to compile the firmware by yourself with the right switch set in the build configuration, see below. 
@@ -32,7 +31,11 @@ Drawback: Since the 0.5 touchscreen pins (PA13/14) are the live debugging pins, 
 
   A: As long as it is cool and does not break firmware usability for others without the module, why not?
 
-
+## Errata
+Issues found with the 0.5 PCB etc.
+### Wrong Silkscreen
+On the RF board R92 silkscreen is duplicated. PA bias should have R82 instead. Found by US7IGN 
+https://camo.githubusercontent.com/2cccead35bb207663d218176d38b9363aa334da7/687474703a2f2f692e696d6775722e636f6d2f4c58727a36626e2e706e67
   
 
  
