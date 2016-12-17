@@ -1,2 +1,2 @@
-Document for installing bootloader is available at [viewing location](https://github.com/df8oe/mchf-github/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
+Document for installing bootloader is available at [viewing location](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
 [Download location](https://github.com/df8oe/mchf-github/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
