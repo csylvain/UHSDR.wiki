@@ -1,1 +1,0 @@
-This pages is now obsolete, please refer to the [general modifications page](https://github.com/df8oe/mchf-github/wiki/Recommended-Modifications#ui-04-n-025--ui-05-n-025-switch-lcd-to-spi-mode-optional-please-read-the-newsgroup)
