@@ -35,7 +35,8 @@ Drawback: Since the 0.5 touchscreen pins (PA13/14) are the live debugging pins, 
 Issues found with the 0.5 PCB etc.
 ### Wrong Silkscreen
 On the RF board R92 silkscreen is duplicated. PA bias should have R82 instead. Found by US7IGN 
-https://camo.githubusercontent.com/2cccead35bb207663d218176d38b9363aa334da7/687474703a2f2f692e696d6775722e636f6d2f4c58727a36626e2e706e67
+![0.5 PCB](https://camo.githubusercontent.com/2cccead35bb207663d218176d38b9363aa334da7/687474703a2f2f692e696d6775722e636f6d2f4c58727a36626e2e706e67)
+
   
 
  
