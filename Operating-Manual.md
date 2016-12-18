@@ -81,6 +81,7 @@ The actively controlled value is typically indicated using a yellow box backgrou
 |---|---|---|---|
 |AFG |AF Gain |RX| Audio Volume for Speaker or Headphone |
 |STG |Sidetone Gain |TX in CW|Controls volume of control tone if in CW mode|
+|CMP |Audio Compressor |TX in Voice|Controls the strength of the audio compressor (0 -> lowest) |
 
 
 #### Encoder 2 & M2 Button 
