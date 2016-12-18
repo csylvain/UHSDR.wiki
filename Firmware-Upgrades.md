@@ -6,7 +6,7 @@ Currently there are three methods of getting the firmware onto the radio
 
 1. Upgrading via USB Key (described below). Requires DF8OE bootloader to be installed first. See below for instructions.
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519). Requires M0NKA bootloader 0.0.14 to be installed first.
-1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](https://github.com/df8oe/mchf-github/wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. Requires one of the two bootloader to be installed first (which one does not matter).
+1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. Requires one of the two bootloader to be installed first (which one does not matter).
 
 
 
@@ -14,7 +14,7 @@ Currently there are three methods of getting the firmware onto the radio
 
 1. Q: Is my hardware compatible with firmware relase x.y.z?
 
-   A: If you have an unmodified 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. For 0.5 hardware the answer is more complex, but in general yes. Please see [FAQ 0.5](https://github.com/df8oe/mchf-github/wiki/FAQ-0.5-Boards).
+   A: If you have an unmodified 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. For 0.5 hardware the answer is more complex, but in general yes. Please see [FAQ 0.5](../wiki/FAQ-and-Errata-0.5-Boards).
 
 1. Q: Do I have to reenter my settings after a firmware upgrade?
    
