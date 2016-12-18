@@ -3,7 +3,7 @@ This wiki will serve as an community edited clearing house of information on the
 
 Binary builds for this repository are available [here](http://df8oe.github.io/mchf-github/) .
 
-For the impatient we have the [Quick Operating Guide](../Quick-Operating-Guide)
+For the impatient we have the [Quick Operating Guide](../wiki/Quick-Operating-Guide)
 
 # Building the McHF #
 
