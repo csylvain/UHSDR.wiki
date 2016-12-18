@@ -38,7 +38,7 @@ Based on the current active-devel firmware
 |Name of Key(s)| When        | Short Press | Long Press | Comment|
 |--------------|-------------|-------------|------------|--------|
 |Power              |      | Dimm LCD    | Power On / Save Config and Powerdown| |
-|Power + BAND-  |      | -           |Powerdown without saving config ||
+|Power + BAND+  |      | -           |Powerdown without saving config ||
 |Power + BAND-  | Bootloader DF8OE, mcHF is off  | -           | Update firmware from USB pendrive | See [this page](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)|
 |BAND-         |      | Next Lower Band| - ||
 |BAND+         |      | Next Higher Band| - ||
