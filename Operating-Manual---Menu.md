@@ -25,247 +25,249 @@ In general the entries will cover the newest version of the software, comments w
 We will improve the generation process for the documentation below so that it will become the reference documentation for the menu entries straight from code! Do not comment or change anything below in the Wiki itself. 
 
 
-[//]: # (                                                             ) 
-[//]: # ( WARNING: generated data!  DO NOT EDIT MANUALLY ! ! !        )
-[//]: # (                                                             )
-[//]: # ( generated from  <${BUILD_ID}>  at  2016-12-23T11:46:52  by  ui_menu_graph.py )
-[//]: # (                                                             )
-[//]: # ( mcHF SDR TRX - Menue Structure Diagram as MarkDown-Table    )
-[//]: # (                                                             )
-[//]: # ( see <https://help.github.com/categories/writing-on-github/> )
-[//]: # (                                                             )
+[//]: # (                                                                              )
+[//]: # ( WARNING: generated data!  DO NOT EDIT MANUALLY ! ! !                         )
+[//]: # (                                                                              )
+[//]: # ( generated from  <${BUILD_ID}>  at  2016-12-24T03:08:56  by  ui_menu_graph.py )
+[//]: # (                                                                              )
+[//]: # ( mcHF SDR TRX - Menu Structure Diagram as MarkDown-Table                      )
+[//]: # (                                                                              )
+[//]: # ( see <https://help.github.com/categories/writing-on-github/>                  )
+[//]: # (                                                                              )
     
-## Menue MENU_CONF 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_CONF | CONFIG_FREQ_MEM_LIMIT_RELAX  | Save Out-Of-Band Freq. | 
-| MENU_CONF | CONFIG_TX_OUT_ENABLE  | TX on Out-Of-Band Freq. | 
-| MENU_CONF | CONFIG_TX_DISABLE  | Transmit Disable | 
-| MENU_CONF | CONFIG_AUDIO_MAIN_SCREEN_MENU_SWITCH  | Menu SW on TX disable | 
-| MENU_CONF | CONFIG_MUTE_LINE_OUT_TX  | TX Mute LineOut | 
-| MENU_CONF | CONFIG_TXRX_SWITCH_AUDIO_MUTE  | TX Initial Muting Time | 
-| MENU_CONF | CONFIG_MAX_VOLUME  | Max Volume | 
-| MENU_CONF | CONFIG_MAX_RX_GAIN  | Max RX Gain (0=Max) | 
-| MENU_CONF | CONFIG_BEEP_ENABLE  | Key Beep | 
-| MENU_CONF | CONFIG_BEEP_FREQ  | Beep Frequency | 
-| MENU_CONF | CONFIG_BEEP_VOLUME  | Beep Volume | 
-| MENU_CONF | CONFIG_CAT_ENABLE  | CAT Mode | 
-| MENU_CONF | CONFIG_CAT_IN_SANDBOX  | CAT Running In Sandbox | 
-| MENU_CONF | CONFIG_CAT_XLAT  | CAT-IQ-FREQ-XLAT | 
-| MENU_CONF | CONFIG_XVTR_OFFSET_MULT  | XVTR Offs/Mult | 
-| MENU_CONF | CONFIG_XVTR_FREQUENCY_OFFSET  | XVTR Offset | 
-| MENU_CONF | CONFIG_STEP_SIZE_BUTTON_SWAP  | Step Button Swap | 
-| MENU_CONF | CONFIG_BAND_BUTTON_SWAP  | Band+/- Button Swap | 
-| MENU_CONF | MENU_REVERSE_TOUCHSCREEN  | Reverse Touchscreen | 
-| MENU_CONF | CONFIG_VOLTMETER_CALIBRATION  | Voltmeter Cal. | 
-| MENU_CONF | CONFIG_FREQUENCY_CALIBRATE  | Freq. Calibrate | 
-| MENU_CONF | CONFIG_RF_FWD_PWR_NULL  | Pwr. Det. Null | 
-| MENU_CONF | CONFIG_FWD_REV_SENSE_SWAP  | FWD/REV ADC Swap. | 
-| MENU_CONF | CONFIG_80M_RX_IQ_GAIN_BAL  | RX IQ Balance (80m) | 
-| MENU_CONF | CONFIG_80M_RX_IQ_PHASE_BAL  | RX IQ Phase   (80m) | 
-| MENU_CONF | CONFIG_10M_RX_IQ_GAIN_BAL  | RX IQ Balance (10m) | 
-| MENU_CONF | CONFIG_10M_RX_IQ_PHASE_BAL  | RX IQ Phase   (10m) | 
-| MENU_CONF | CONFIG_80M_TX_IQ_GAIN_BAL  | TX IQ Balance (80m) | 
-| MENU_CONF | CONFIG_80M_TX_IQ_PHASE_BAL  | TX IQ Phase   (80m) | 
-| MENU_CONF | CONFIG_10M_TX_IQ_GAIN_BAL  | TX IQ Balance (10m) | 
-| MENU_CONF | CONFIG_10M_TX_IQ_PHASE_BAL  | TX IQ Phase   (10m) | 
-| MENU_CONF | CONFIG_DSP_NR_DECORRELATOR_BUFFER_LENGTH  | DSP NR BufLen | 
-| MENU_CONF | CONFIG_DSP_NR_FFT_NUMTAPS  | DSP NR FFT NumTaps | 
-| MENU_CONF | CONFIG_DSP_NR_POST_AGC_SELECT  | DSP NR Post-AGC | 
-| MENU_CONF | CONFIG_DSP_NOTCH_CONVERGE_RATE  | DSP Notch ConvRate | 
-| MENU_CONF | CONFIG_DSP_NOTCH_DECORRELATOR_BUFFER_LENGTH  | DSP Notch BufLen | 
-| MENU_CONF | CONFIG_DSP_NOTCH_FFT_NUMTAPS  | DSP Notch FFTNumTap | 
-| MENU_CONF | CONFIG_AGC_TIME_CONSTANT  | NB AGC T/C (<=Slow) | 
-| MENU_CONF | CONFIG_RESET_SER_EEPROM  | Reset Config EEPROM | 
- 
-## Menue MENU_FILTER 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_FILTER | MENU_FP_SSB_01  | SSB Filter 1 | 
-| MENU_FILTER | MENU_FP_SSB_02  | SSB Filter 2 | 
-| MENU_FILTER | MENU_FP_SSB_03  | SSB Filter 3 | 
-| MENU_FILTER | MENU_FP_SSB_04  | SSB Filter 4 | 
-| MENU_FILTER | MENU_FP_CW_01  | CW Filter 1 | 
-| MENU_FILTER | MENU_FP_CW_02  | CW Filter 2 | 
-| MENU_FILTER | MENU_FP_CW_03  | CW Filter 3 | 
-| MENU_FILTER | MENU_FP_CW_04  | CW Filter 4 | 
-| MENU_FILTER | MENU_FP_AM_01  | AM Filter 1 | 
-| MENU_FILTER | MENU_FP_AM_02  | AM Filter 2 | 
-| MENU_FILTER | MENU_FP_AM_03  | AM Filter 3 | 
-| MENU_FILTER | MENU_FP_AM_04  | AM Filter 4 | 
-| MENU_FILTER | MENU_FP_SAM_01  | SAM Filter 1 | 
-| MENU_FILTER | MENU_FP_SAM_02  | SAM Filter 2 | 
-| MENU_FILTER | MENU_FP_SAM_03  | SAM Filter 3 | 
-| MENU_FILTER | MENU_FP_SAM_04  | SAM Filter 4 | 
-| MENU_FILTER | CONFIG_AM_TX_FILTER_DISABLE  | AM  TX Audio Filter | 
-| MENU_FILTER | CONFIG_SSB_TX_FILTER  | SSB TX Audio Filter2 | 
- 
-## Menue MENU_BASE 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_BASE | MENU_SSB_AUTO_MODE_SELECT  | LSB/USB Auto Select | 
-| MENU_BASE | MENU_DIGI_DISABLE  | Digital Modes | 
-| MENU_BASE | MENU_CW_DISABLE  | CW Mode | 
-| MENU_BASE | MENU_AM_DISABLE  | AM Mode | 
-| MENU_BASE | MENU_DEMOD_SAM  | SyncAM Mode | 
-| MENU_BASE | MENU_FM_MODE_ENABLE  | FM Mode | 
-| MENU_BASE | MENU_FM_GEN_SUBAUDIBLE_TONE  | FM Sub Tone Gen | 
-| MENU_BASE | MENU_FM_DET_SUBAUDIBLE_TONE  | FM Sub Tone Det | 
-| MENU_BASE | MENU_FM_TONE_BURST_MODE  | FM Tone Burst | 
-| MENU_BASE | MENU_FM_DEV_MODE  | FM Deviation | 
-| MENU_BASE | MENU_AGC_MODE  | AGC Mode | 
-| MENU_BASE | MENU_RF_GAIN_ADJ  | RF Gain | 
-| MENU_BASE | MENU_CUSTOM_AGC  | Custom AGC (+=Slower) | 
-| MENU_BASE | MENU_CODEC_GAIN_MODE  | RX Codec Gain | 
-| MENU_BASE | MENU_NOISE_BLANKER_SETTING  | RX NB Setting | 
-| MENU_BASE | MENU_RX_FREQ_CONV  | RX/TX Freq Xlate | 
-| MENU_BASE | MENU_MIC_LINE_MODE  | Mic/Line Select | 
-| MENU_BASE | MENU_MIC_GAIN  | Mic Input Gain | 
-| MENU_BASE | MENU_LINE_GAIN  | Line Input Gain | 
-| MENU_BASE | MENU_TX_COMPRESSION_LEVEL  | TX Audio Compress | 
-| MENU_BASE | MENU_ALC_RELEASE  | TX ALC Release Time | 
-| MENU_BASE | MENU_ALC_POSTFILT_GAIN  | TX ALC Input Gain | 
-| MENU_BASE | MENU_DSP_NR_STRENGTH  | DSP NR Strength | 
-| MENU_BASE | MENU_TCXO_MODE  | TCXO Off/On/Stop | 
-| MENU_BASE | MENU_TCXO_C_F  | TCXO Temp. (C/F) | 
-| MENU_BASE | MENU_BACKUP_CONFIG  | Backup Config | 
-| MENU_BASE | MENU_RESTORE_CONFIG  | Restore Config | 
-| MENU_BASE | MENU_RESTART_CODEC  | Restart Codec | 
- 
-## Menue MENU_TOP 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_TOP | MENU_BASE  | Standard Menu | 
-| MENU_TOP | MENU_CONF  | Configuration Menu | 
-| MENU_TOP | MENU_DISPLAY  | Display Menu | 
-| MENU_TOP | MENU_CW  | CW Mode Settings | 
-| MENU_TOP | MENU_FILTER  | Filter Selection | 
-| MENU_TOP | MENU_POW  | PA Configuration | 
-| MENU_TOP | MENU_SYSINFO  | System Info | 
-| MENU_TOP | MENU_DEBUG  | Debug/Exper. Settings | 
- 
-## Menue MENU_POW 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_POW | CONFIG_TUNE_POWER_LEVEL  | Tune Power Level | 
-| MENU_POW | CONFIG_TUNE_TONE_MODE  | Tune Tone (SSB) | 
-| MENU_POW | CONFIG_REDUCE_POWER_ON_LOW_BANDS  | Reduce Power on Low Bands | 
-| MENU_POW | CONFIG_CW_PA_BIAS  | CW PA Bias (If >0 ) | 
-| MENU_POW | CONFIG_PA_BIAS  | PA Bias | 
-| MENU_POW | CONFIG_2200M_5W_ADJUST  | 2200m 5W PWR Adjust | 
-| MENU_POW | CONFIG_630M_5W_ADJUST  | 630m  5W PWR Adjust | 
-| MENU_POW | CONFIG_160M_5W_ADJUST  | 160m  5W PWR Adjust | 
-| MENU_POW | CONFIG_80M_5W_ADJUST  | 80m   5W PWR Adjust | 
-| MENU_POW | CONFIG_60M_5W_ADJUST  | 60m   5W PWR Adjust | 
-| MENU_POW | CONFIG_40M_5W_ADJUST  | 40m   5W PWR Adjust | 
-| MENU_POW | CONFIG_30M_5W_ADJUST  | 30m   5W PWR Adjust | 
-| MENU_POW | CONFIG_20M_5W_ADJUST  | 20m   5W PWR Adjust | 
-| MENU_POW | CONFIG_17M_5W_ADJUST  | 17m   5W PWR Adjust | 
-| MENU_POW | CONFIG_15M_5W_ADJUST  | 15m   5W PWR Adjust | 
-| MENU_POW | CONFIG_12M_5W_ADJUST  | 12m   5W PWR Adjust | 
-| MENU_POW | CONFIG_10M_5W_ADJUST  | 10m   5W PWR Adjust | 
-| MENU_POW | CONFIG_6M_5W_ADJUST  | 6m    5W PWR Adjust | 
-| MENU_POW | CONFIG_4M_5W_ADJUST  | 4m    5W PWR Adjust | 
-| MENU_POW | CONFIG_2M_5W_ADJUST  | 2m    5W PWR Adjust | 
-| MENU_POW | CONFIG_70CM_5W_ADJUST  | 70cm  5W PWR Adjust | 
-| MENU_POW | CONFIG_23CM_5W_ADJUST  | 23cm  5W PWR Adjust | 
-| MENU_POW | CONFIG_2200M_FULL_POWER_ADJUST  | 2200m Full PWR Adjust | 
-| MENU_POW | CONFIG_630M_FULL_POWER_ADJUST  | 630m  Full PWR Adjust | 
-| MENU_POW | CONFIG_160M_FULL_POWER_ADJUST  | 160m  Full PWR Adjust | 
-| MENU_POW | CONFIG_80M_FULL_POWER_ADJUST  | 80m   Full PWR Adjust | 
-| MENU_POW | CONFIG_60M_FULL_POWER_ADJUST  | 60m   Full PWR Adjust | 
-| MENU_POW | CONFIG_40M_FULL_POWER_ADJUST  | 40m   Full PWR Adjust | 
-| MENU_POW | CONFIG_30M_FULL_POWER_ADJUST  | 30m   Full PWR Adjust | 
-| MENU_POW | CONFIG_20M_FULL_POWER_ADJUST  | 20m   Full PWR Adjust | 
-| MENU_POW | CONFIG_17M_FULL_POWER_ADJUST  | 17m   Full PWR Adjust | 
-| MENU_POW | CONFIG_15M_FULL_POWER_ADJUST  | 15m   Full PWR Adjust | 
-| MENU_POW | CONFIG_12M_FULL_POWER_ADJUST  | 12m   Full PWR Adjust | 
-| MENU_POW | CONFIG_10M_FULL_POWER_ADJUST  | 10m   Full PWR Adjust | 
-| MENU_POW | CONFIG_6M_FULL_POWER_ADJUST  | 6m    Full PWR Adjust | 
-| MENU_POW | CONFIG_4M_FULL_POWER_ADJUST  | 4m    Full PWR Adjust | 
-| MENU_POW | CONFIG_2M_FULL_POWER_ADJUST  | 2m    Full PWR Adjust | 
-| MENU_POW | CONFIG_70CM_FULL_POWER_ADJUST  | 70cm  Full PWR Adjust | 
-| MENU_POW | CONFIG_23CM_FULL_POWER_ADJUST  | 23cm  Full PWR Adjust | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_2200M_ADJ  | 2200m Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_630M_ADJ  | 630m Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_160M_ADJ  | 160m Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_80M_ADJ  | 80m  Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_40M_ADJ  | 40m  Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_20M_ADJ  | 20m  Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_15M_ADJ  | 15m  Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_6M_ADJ  | 6m   Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_2M_ADJ  | 2m   Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_70CM_ADJ  | 70cm Coupling Adj. | 
-| MENU_POW | CONFIG_FWD_REV_COUPLING_23CM_ADJ  | 23cm Coupling Adj. | 
- 
-## Menue MENU_SYSINFO 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_SYSINFO | INFO_DISPLAY  | Display | 
-| MENU_SYSINFO | INFO_DISPLAY_CTRL  | Disp. Controller | 
-| MENU_SYSINFO | INFO_SI570  | SI570 | 
-| MENU_SYSINFO | INFO_EEPROM  | EEPROM | 
-| MENU_SYSINFO | INFO_TP  | Touchscreen | 
-| MENU_SYSINFO | INFO_CPU  | CPU | 
-| MENU_SYSINFO | INFO_FLASH  | Flash Size (kB) | 
-| MENU_SYSINFO | INFO_RAM  | RAM Size (kB) | 
-| MENU_SYSINFO | INFO_FW_VERSION  | Firmware | 
-| MENU_SYSINFO | INFO_BUILD  | Build | 
-| MENU_SYSINFO | INFO_BL_VERSION  | Bootloader | 
-| MENU_SYSINFO | INFO_RFMOD  | RF Bands Mod | 
-| MENU_SYSINFO | INFO_VHFUHFMOD  | V/UHF Mod | 
- 
-## Menue MENU_CW 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_CW | MENU_KEYER_MODE  | CW Keyer Mode | 
-| MENU_CW | MENU_KEYER_SPEED  | CW Keyer Speed | 
-| MENU_CW | MENU_SIDETONE_GAIN  | CW Sidetone Gain | 
-| MENU_CW | MENU_SIDETONE_FREQUENCY  | CW Side/Off Freq | 
-| MENU_CW | MENU_PADDLE_REVERSE  | CW Paddle Reverse | 
-| MENU_CW | MENU_CW_TX_RX_DELAY  | CW TX->RX Delay | 
-| MENU_CW | MENU_CW_OFFSET_MODE  | CW Freq. Offset | 
- 
-## Menue MENU_DEBUG 
- 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_DEBUG | MENU_DEBUG_TX_AUDIO  | TX Audio via USB | 
- 
-## Menue MENU_DISPLAY 
- 
-| ID      | NR    | LABEL | 
-| ------- | ----- | ----- | 
-| MENU_DISPLAY | CONFIG_LCD_AUTO_OFF_MODE  | LCD Auto Blank | 
-| MENU_DISPLAY | CONFIG_FREQ_STEP_MARKER_LINE  | Step Size Marker | 
-| MENU_DISPLAY | CONFIG_DISP_FILTER_BANDWIDTH  | Filter BW Display | 
-| MENU_DISPLAY | MENU_SPECTRUM_MODE  | Spectrum Type | 
-| MENU_DISPLAY | MENU_SPECTRUM_MAGNIFY  | Spectrum Magnify | 
-| MENU_DISPLAY | MENU_SPECTRUM_SIZE  | Spectrum Size | 
-| MENU_DISPLAY | MENU_SPECTRUM_FILTER_STRENGTH  | Spectrum Filter | 
-| MENU_DISPLAY | MENU_SPECTRUM_FREQSCALE_COLOUR  | Spec FreqScaleClr | 
-| MENU_DISPLAY | MENU_SPECTRUM_CENTER_LINE_COLOUR  | Spectrum LineClr | 
-| MENU_DISPLAY | CONFIG_SPECTRUM_FFT_WINDOW_TYPE  | Spectrum FFT | 
-| MENU_DISPLAY | MENU_SCOPE_LIGHT_ENABLE  | Scope Light | 
-| MENU_DISPLAY | MENU_SCOPE_SPEED  | Scope 1/Speed | 
-| MENU_DISPLAY | MENU_SCOPE_AGC_ADJUST  | Scope AGC Adj. | 
-| MENU_DISPLAY | MENU_SCOPE_TRACE_COLOUR  | Scope Trace Colour | 
-| MENU_DISPLAY | MENU_SCOPE_GRID_COLOUR  | Scope Grid Colour | 
-| MENU_DISPLAY | MENU_SCOPE_DB_DIVISION  | Scope Div. | 
-| MENU_DISPLAY | MENU_SCOPE_NOSIG_ADJUST  | Scope NoSig Adj. | 
-| MENU_DISPLAY | MENU_WFALL_SPEED  | Wfall 1/Speed | 
-| MENU_DISPLAY | MENU_WFALL_COLOR_SCHEME  | Wfall Colours | 
-| MENU_DISPLAY | MENU_WFALL_STEP_SIZE  | Wfall Step Size | 
-| MENU_DISPLAY | MENU_WFALL_OFFSET  | Wfall Brightness | 
-| MENU_DISPLAY | MENU_WFALL_CONTRAST  | Wfall Contrast | 
-| MENU_DISPLAY | MENU_WFALL_NOSIG_ADJUST  | Wfall NoSig Adj. | 
-| MENU_DISPLAY | MENU_S_METER  | S-Meter | 
-| MENU_DISPLAY | MENU_METER_COLOUR_UP  | Meter Colour Up | 
-| MENU_DISPLAY | MENU_METER_COLOUR_DOWN  | Meter Colour Down | 
-| MENU_DISPLAY | MENU_DBM_DISPLAY  | dBm display | 
-| MENU_DISPLAY | CONFIG_FWD_REV_PWR_DISP  | Disp. Pwr (mW) | 
- 
 
-[//]: # ( EOFILE                                                            )
+## Standard Menu (STD, `MENU_BASE`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **LSB/USB Auto Select      ** (031) | :soon:                                                  | 
+| **Digital Modes            ** (030) | :soon:                                                  | 
+| **CW Mode                  ** (030) | :soon:                                                  | 
+| **AM Mode                  ** (030) | :soon:                                                  | 
+| **SyncAM Mode              ** (SAM) | :soon:                                                  | 
+| **FM Mode                  ** (040) | :soon:                                                  | 
+| **FM Sub Tone Gen          ** (041) | :soon:                                                  | 
+| **FM Sub Tone Det          ** (042) | :soon:                                                  | 
+| **FM Tone Burst            ** (043) | :soon:                                                  | 
+| **FM Deviation             ** (045) | :soon:                                                  | 
+| **AGC Mode                 ** (050) | :soon:                                                  | 
+| **RF Gain                  ** (051) | :soon:                                                  | 
+| **Custom AGC (+=Slower)    ** (052) | :soon:                                                  | 
+| **RX Codec Gain            ** (053) | :soon:                                                  | 
+| **RX NB Setting            ** (054) | :soon:                                                  | 
+| **RX/TX Freq Xlate         ** (055) | :soon:                                                  | 
+| **Mic/Line Select          ** (060) | :soon:                                                  | 
+| **Mic Input Gain           ** (061) | :soon:                                                  | 
+| **Line Input Gain          ** (062) | :soon:                                                  | 
+| **TX Audio Compress        ** (065) | :soon:                                                  | 
+| **TX ALC Release Time      ** (063) | :soon:                                                  | 
+| **TX ALC Input Gain        ** (064) | :soon:                                                  | 
+| **DSP NR Strength          ** (010) | :soon:                                                  | 
+| **TCXO Off/On/Stop         ** (090) | :soon:                                                  | 
+| **TCXO Temp. (C/F)         ** (091) | :soon:                                                  | 
+| **Backup Config            ** (197) | :soon:                                                  | 
+| **Restore Config           ** (198) | :soon:                                                  | 
+| **Restart Codec            ** (198) | :soon:                                                  | 
+
+
+## Configuration Menu (CON, `MENU_CONF`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **Save Out-Of-Band Freq.   ** (232) | :soon:                                                  | 
+| **TX on Out-Of-Band Freq.  ** (207) | :soon:                                                  | 
+| **Transmit Disable         ** (203) | :soon:                                                  | 
+| **Menu SW on TX disable    ** (204) | :soon:                                                  | 
+| **TX Mute LineOut          ** (205) | :soon:                                                  | 
+| **TX Initial Muting Time   ** (206) | :soon:                                                  | 
+| **Max Volume               ** (210) | :soon:                                                  | 
+| **Max RX Gain (0=Max)      ** (211) | :soon:                                                  | 
+| **Key Beep                 ** (212) | :soon:                                                  | 
+| **Beep Frequency           ** (213) | :soon:                                                  | 
+| **Beep Volume              ** (214) | :soon:                                                  | 
+| **CAT Mode                 ** (220) | :soon:                                                  | 
+| **CAT Running In Sandbox   ** (530) | :soon:                                                  | 
+| **CAT-IQ-FREQ-XLAT         ** (400) | :soon:                                                  | 
+| **XVTR Offs/Mult           ** (280) | :soon:                                                  | 
+| **XVTR Offset              ** (281) | :soon:                                                  | 
+| **Step Button Swap         ** (201) | :soon:                                                  | 
+| **Band+/- Button Swap      ** (202) | :soon:                                                  | 
+| **Reverse Touchscreen      ** (122) | :soon:                                                  | 
+| **Voltmeter Cal.           ** (208) | :soon:                                                  | 
+| **Freq. Calibrate          ** (230) | :soon:                                                  | 
+| **Pwr. Det. Null           ** (271) | :soon:                                                  | 
+| **FWD/REV ADC Swap.        ** (276) | :soon:                                                  | 
+| **RX IQ Balance (80m)      ** (240) | :soon:                                                  | 
+| **RX IQ Phase   (80m)      ** (241) | :soon:                                                  | 
+| **RX IQ Balance (10m)      ** (242) | :soon:                                                  | 
+| **RX IQ Phase   (10m)      ** (243) | :soon:                                                  | 
+| **TX IQ Balance (80m)      ** (250) | :soon:                                                  | 
+| **TX IQ Phase   (80m)      ** (251) | :soon:                                                  | 
+| **TX IQ Balance (10m)      ** (252) | :soon:                                                  | 
+| **TX IQ Phase   (10m)      ** (253) | :soon:                                                  | 
+| **DSP NR BufLen            ** (310) | :soon:                                                  | 
+| **DSP NR FFT NumTaps       ** (311) | :soon:                                                  | 
+| **DSP NR Post-AGC          ** (312) | :soon:                                                  | 
+| **DSP Notch ConvRate       ** (313) | :soon:                                                  | 
+| **DSP Notch BufLen         ** (314) | :soon:                                                  | 
+| **DSP Notch FFTNumTap      ** (315) | :soon:                                                  | 
+| **NB AGC T/C (<=Slow)      ** (320) | :soon:                                                  | 
+| **Reset Config EEPROM      ** (341) | :soon:                                                  | 
+
+
+## Display Menu (DIS, `MENU_DISPLAY`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **LCD Auto Blank           ** (090) | :soon:                                                  | 
+| **Step Size Marker         ** (091) | :soon:                                                  | 
+| **Filter BW Display        ** (092) | :soon:                                                  | 
+| **Spectrum Type            ** (109) | :soon:                                                  | 
+| **Spectrum Magnify         ** (105) | :soon:                                                  | 
+| **Spectrum Size            ** (117) | :soon:                                                  | 
+| **Spectrum Filter          ** (101) | :soon:                                                  | 
+| **Spec FreqScaleClr        ** (104) | :soon:                                                  | 
+| **Spectrum LineClr         ** (108) | :soon:                                                  | 
+| **Spectrum FFT             ** (340) | :soon:                                                  | 
+| **Scope Light              ** ( 99) | :soon:                                                  | 
+| **Scope 1/Speed            ** (100) | :soon:                                                  | 
+| **Scope AGC Adj.           ** (106) | :soon:                                                  | 
+| **Scope Trace Colour       ** (102) | :soon:                                                  | 
+| **Scope Grid Colour        ** (103) | :soon:                                                  | 
+| **Scope Div.               ** (107) | :soon:                                                  | 
+| **Scope NoSig Adj.         ** (115) | :soon:                                                  | 
+| **Wfall 1/Speed            ** (114) | :soon:                                                  | 
+| **Wfall Colours            ** (110) | :soon:                                                  | 
+| **Wfall Step Size          ** (111) | :soon:                                                  | 
+| **Wfall Brightness         ** (112) | :soon:                                                  | 
+| **Wfall Contrast           ** (113) | :soon:                                                  | 
+| **Wfall NoSig Adj.         ** (116) | :soon:                                                  | 
+| **S-Meter                  ** (121) | :soon:                                                  | 
+| **Meter Colour Up          ** (122) | :soon:                                                  | 
+| **Meter Colour Down        ** (123) | :soon:                                                  | 
+| **dBm display              ** (120) | :soon:                                                  | 
+| **Disp. Pwr (mW)           ** (270) | :soon:                                                  | 
+
+
+## CW Mode Settings (CW , `MENU_CW`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **CW Keyer Mode            ** (070) | :soon:                                                  | 
+| **CW Keyer Speed           ** (071) | :soon:                                                  | 
+| **CW Sidetone Gain         ** (072) | :soon:                                                  | 
+| **CW Side/Off Freq         ** (073) | :soon:                                                  | 
+| **CW Paddle Reverse        ** (074) | :soon:                                                  | 
+| **CW TX->RX Delay          ** (075) | :soon:                                                  | 
+| **CW Freq. Offset          ** (076) | :soon:                                                  | 
+
+
+## Filter Selection (FIL, `MENU_FILTER`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **SSB Filter 1             ** (600) | :soon:                                                  | 
+| **SSB Filter 2             ** (600) | :soon:                                                  | 
+| **SSB Filter 3             ** (600) | :soon:                                                  | 
+| **SSB Filter 4             ** (600) | :soon:                                                  | 
+| **CW Filter 1              ** (600) | :soon:                                                  | 
+| **CW Filter 2              ** (600) | :soon:                                                  | 
+| **CW Filter 3              ** (600) | :soon:                                                  | 
+| **CW Filter 4              ** (600) | :soon:                                                  | 
+| **AM Filter 1              ** (600) | :soon:                                                  | 
+| **AM Filter 2              ** (600) | :soon:                                                  | 
+| **AM Filter 3              ** (600) | :soon:                                                  | 
+| **AM Filter 4              ** (600) | :soon:                                                  | 
+| **SAM Filter 1             ** (600) | :soon:                                                  | 
+| **SAM Filter 2             ** (600) | :soon:                                                  | 
+| **SAM Filter 3             ** (600) | :soon:                                                  | 
+| **SAM Filter 4             ** (600) | :soon:                                                  | 
+| **AM  TX Audio Filter      ** (330) | :soon:                                                  | 
+| **SSB TX Audio Filter2     ** (332) | :soon:                                                  | 
+
+
+## PA Configuration (POW, `MENU_POW`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **Tune Power Level         ** (P00) | :soon:                                                  | 
+| **Tune Tone (SSB)          ** (P99) | :soon:                                                  | 
+| **Reduce Power on Low Bands** (P0A) | :soon:                                                  | 
+| **CW PA Bias (If >0 )      ** (260) | :soon:                                                  | 
+| **PA Bias                  ** (261) | :soon:                                                  | 
+| **2200m 5W PWR Adjust      ** (P01) | :soon:                                                  | 
+| **630m  5W PWR Adjust      ** (P02) | :soon:                                                  | 
+| **160m  5W PWR Adjust      ** (P03) | :soon:                                                  | 
+| **80m   5W PWR Adjust      ** (P04) | :soon:                                                  | 
+| **60m   5W PWR Adjust      ** (P05) | :soon:                                                  | 
+| **40m   5W PWR Adjust      ** (P06) | :soon:                                                  | 
+| **30m   5W PWR Adjust      ** (P07) | :soon:                                                  | 
+| **20m   5W PWR Adjust      ** (P08) | :soon:                                                  | 
+| **17m   5W PWR Adjust      ** (P09) | :soon:                                                  | 
+| **15m   5W PWR Adjust      ** (P10) | :soon:                                                  | 
+| **12m   5W PWR Adjust      ** (P11) | :soon:                                                  | 
+| **10m   5W PWR Adjust      ** (P12) | :soon:                                                  | 
+| **6m    5W PWR Adjust      ** (P13) | :soon:                                                  | 
+| **4m    5W PWR Adjust      ** (P14) | :soon:                                                  | 
+| **2m    5W PWR Adjust      ** (P15) | :soon:                                                  | 
+| **70cm  5W PWR Adjust      ** (P16) | :soon:                                                  | 
+| **23cm  5W PWR Adjust      ** (P17) | :soon:                                                  | 
+| **2200m Full PWR Adjust    ** (O01) | :soon:                                                  | 
+| **630m  Full PWR Adjust    ** (O02) | :soon:                                                  | 
+| **160m  Full PWR Adjust    ** (O03) | :soon:                                                  | 
+| **80m   Full PWR Adjust    ** (O04) | :soon:                                                  | 
+| **60m   Full PWR Adjust    ** (O05) | :soon:                                                  | 
+| **40m   Full PWR Adjust    ** (O06) | :soon:                                                  | 
+| **30m   Full PWR Adjust    ** (O07) | :soon:                                                  | 
+| **20m   Full PWR Adjust    ** (O08) | :soon:                                                  | 
+| **17m   Full PWR Adjust    ** (O09) | :soon:                                                  | 
+| **15m   Full PWR Adjust    ** (O10) | :soon:                                                  | 
+| **12m   Full PWR Adjust    ** (O11) | :soon:                                                  | 
+| **10m   Full PWR Adjust    ** (O12) | :soon:                                                  | 
+| **6m    Full PWR Adjust    ** (O13) | :soon:                                                  | 
+| **4m    Full PWR Adjust    ** (O14) | :soon:                                                  | 
+| **2m    Full PWR Adjust    ** (O15) | :soon:                                                  | 
+| **70cm  Full PWR Adjust    ** (O16) | :soon:                                                  | 
+| **23cm  Full PWR Adjust    ** (O17) | :soon:                                                  | 
+| **2200m Coupling Adj.      ** (C01) | :soon:                                                  | 
+| **630m Coupling Adj.       ** (C02) | :soon:                                                  | 
+| **160m Coupling Adj.       ** (C03) | :soon:                                                  | 
+| **80m  Coupling Adj.       ** (C04) | :soon:                                                  | 
+| **40m  Coupling Adj.       ** (C05) | :soon:                                                  | 
+| **20m  Coupling Adj.       ** (C06) | :soon:                                                  | 
+| **15m  Coupling Adj.       ** (C07) | :soon:                                                  | 
+| **6m   Coupling Adj.       ** (C08) | :soon:                                                  | 
+| **2m   Coupling Adj.       ** (C09) | :soon:                                                  | 
+| **70cm Coupling Adj.       ** (C10) | :soon:                                                  | 
+| **23cm Coupling Adj.       ** (C11) | :soon:                                                  | 
+
+
+## System Info (INF, `MENU_SYSINFO`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **Display                  ** (I01) | :soon:                                                  | 
+| **Disp. Controller         ** (I02) | :soon:                                                  | 
+| **SI570                    ** (I02) | :soon:                                                  | 
+| **EEPROM                   ** (I03) | :soon:                                                  | 
+| **Touchscreen              ** (I04) | :soon:                                                  | 
+| **CPU                      ** (I07) | :soon:                                                  | 
+| **Flash Size (kB)          ** (I07) | :soon:                                                  | 
+| **RAM Size (kB)            ** (I08) | :soon:                                                  | 
+| **Firmware                 ** (I08) | :soon:                                                  | 
+| **Build                    ** (I08) | :soon:                                                  | 
+| **Bootloader               ** (I08) | :soon:                                                  | 
+| **RF Bands Mod             ** (I05) | :soon:                                                  | 
+| **V/UHF Mod                ** (I06) | :soon:                                                  | 
+
+
+## Debug/Exper. Settings (INF, `MENU_DEBUG`)
+
+| LABEL                         ( ID) | DESCRIPTION                                             | 
+| ----------------------------------- | ------------------------------------------------------- | 
+| **TX Audio via USB         ** (028) | :soon:                                                  | 
+
+
+[//]: # ( EOFILE                                                                       )
 
  
