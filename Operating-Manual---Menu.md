@@ -271,3 +271,4 @@ We will improve the generation process for the documentation below so that it wi
 [//]: # ( EOFILE                                                                       )
 
  
+![](https://raw.githubusercontent.com/df8oe/mchf-github/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
