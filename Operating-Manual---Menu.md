@@ -24,6 +24,8 @@ In general the entries will cover the newest version of the software, comments w
 # Menu Overview (Automatically Generated)
 We will improve the generation process for the documentation below so that it will become the reference documentation for the menu entries straight from code! Do not comment or change anything below in the Wiki itself. 
 
+Here you'll find the most recent [menu item overview for the last daily build](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
+
 
 [//]: # (                                                                              )
 [//]: # ( WARNING: generated data!  DO NOT EDIT MANUALLY ! ! !                         )
