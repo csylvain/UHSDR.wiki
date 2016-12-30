@@ -255,5 +255,5 @@ Here you'll find the most recent [menu item overview for the last daily build](h
 
 [//]: # ( EOFILE                                                                       )
 
- 
+ ![Testeintrag](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
 ![](https://raw.githubusercontent.com/df8oe/mchf-github/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
