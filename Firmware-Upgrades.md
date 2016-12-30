@@ -18,7 +18,7 @@ Currently there are three methods of getting the firmware onto the radio
 
 1. Q: Do I have to reenter my settings after a firmware upgrade?
    
-   A: In general the answer is no. Currently only when going from  0.219.26.15 or older to any newer version, all settings have to be reentered (once). Remember to save the changed settings.
+   A: In general the answer is no. Currently only when going from  0.219.26.x or older to any newer version, all settings have to be reentered (once). Remember to save the changed settings.
 
 
 
