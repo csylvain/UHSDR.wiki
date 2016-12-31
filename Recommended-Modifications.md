@@ -171,7 +171,7 @@ R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28
 - connect R31/R34 to LCD pin 17 (SDI)
 - connect R32/R35 to LCD pin 13 (SCK)
 
-[Schematic](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+![Schematic UI-04-021](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
 
 
 ##### UI 0.4 HY28A
@@ -196,7 +196,7 @@ It is very important to remove the resistors R30..R32
 - connect R32/R35 to LCD TP_SCK
 - connect PA9 MCU to LCD TP_CS
 
-[Schematic](http://www.amateurfunk-sulingen.de/data/uploads/ui-04-026.png)
+![Schematic UI-04-026](http://www.amateurfunk-sulingen.de/data/uploads/ui-04-026.png)
 
 Please note, that the RED wires are only necessary to use SPI with LCD (see UI-04-N-025)
 
