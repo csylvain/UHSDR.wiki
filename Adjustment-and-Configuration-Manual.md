@@ -4,7 +4,7 @@ Once you finished the assembly and loading the firmware, you should run through 
 1. Frequency Calibration
 1. Touchscreen Orientation
 1. SWR Meter Reverse/Forward Orientation
-1. TX PA Calibration
+1. [TX PA Calibration](#pa-power-calibration)
 1. TX/RX IQ Balance Calibration
 1. Voltmeter Calibration
 1. Power Meter Calibration
