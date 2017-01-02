@@ -69,19 +69,20 @@ Please, keep in mind that transmitting FM or digital modes means there is a cont
 ## IQ Calibration
 Since in the real world certain influence affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees. In the software domain we can use calibration to reduce/correct this problem.
 This requires careful adjustment of IQ phase and gain balance both for the RX and TX signal path.
+The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjusments in case of CW transmission (and all other untranslated transmission, which is not recommended). 
 
 ### TX IQ Adjustments [Valid from 1.5.2]
 You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this frequency range. 
-
+The instructions are given for a frequency translation of -12khz. If you want to use a different translation frequency, it is recommended to run the procedure at in the desired translation mode. While the overall approach is the same, frequencies will change, so if in doubt, we recommend to stick to -12kHz translation.
 
 ##### Preparation
-1. Get the frequency translation to -12khz (after calibration you may set any value you want)
+1. Set the frequency translation to -12khz 
 1. Set power to 0.5W
 1. Connect dummy load or attenuator, if nothing else is available, use an antenna.
 1. The mcHF is always used to **transmit** the signal **in USB mode**!
 1. The second receiver is always used to **receive** the signal **in LSB mode**!
  
-##### 80m calibration
+##### TX 80m calibration (translated mode)
 1. Switch mcHF to 80m band.
 1. Switch to **USB** mode. To switch use a long press on the Mode button.
 1. Set the mcHF frequency to 3.624.000 Hz.
@@ -93,8 +94,18 @@ You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this f
 1. Once you found the minimum using the "TX IQ Phase (80m)", and you still here something, use the "TX IQ Balance (80m)" setting to further reduce the tone.
 1. You may vary both settings alternatively slightly to find the best setting. 
 
-##### 10m calibration
+##### TX 10m calibration (translated mode)
 You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.124.000 Mhz, the second receiver's LSB (!!) frequency is 28.100.000 khz. A spectrum analyzer or IQ receiver will show the weak signal around 28.099.250 Hz.
+
+##### CW TX 10m/80m calibration 
+1. Set USB mode. (Yes!)
+1. Set Frequency Translation to OFF
+1. You simply repeat all steps for the translated mode. The frequencies are: 80m: dial frequency 3624.00 kHz, tune dignal 3624.75 kHz, mirror signal 3623.25 kHz. 10m 80m: dial frequency 28.124.00 kHz, tune dignal 28.124.75 kHz, mirror signal 28.123.25 kHz.
+1. Restore original Frequency Translation Mode.
+
+Why not use CW: No problem, it is just a little more complex. You have various modes how the dial frequency is related to the CW carrier frequency. In SSB the relation is always the same, signal is dial frequency +/- sidetone frequency.   
+In CW the to be suppressed signal is just 2 times sidetone frequency below the CW carrier transmission frequency if CW-USB is selected, or 2 times up if CW-LSB is selected. That means if you transmit on 3624.00 kHz with the default sidetone frequency of 750Hz, you will see the mirror at 3622.50 kHz. Make sure you know your CW transmission frequency. Simply verify with the second receiver if in doubt.  
+ 
 
 ### RX IQ Adjustments [Valid from 1.5.2]
 You will need a signal generator for 80m and 10m.  You may use a 1. If you use a normal transmitter with a tune signal, use **USB** mode on that transmitter. Make sure you receive the strong main signal on the original RX frequency before searching the weak signal on the secondary frequency!  
