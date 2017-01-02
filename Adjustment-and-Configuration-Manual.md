@@ -97,7 +97,7 @@ The instructions are given for a frequency translation of -12khz. If you want to
 ##### TX 10m calibration (translated mode)
 You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.124.000 Mhz, the second receiver's LSB (!!) frequency is 28.100.000 khz. A spectrum analyzer or IQ receiver will show the weak signal around 28.099.250 Hz.
 
-##### CW TX 10m/80m calibration 
+##### CW TX 10m/80m calibration [from version 1.5.7]
 1. Set USB mode. (Yes!)
 1. Set Frequency Translation to OFF
 1. You simply repeat all steps for the translated mode. The frequencies are: 80m: dial frequency 3624.00 kHz, tune dignal 3624.75 kHz, mirror signal 3623.25 kHz. 10m 80m: dial frequency 28.124.00 kHz, tune dignal 28.124.75 kHz, mirror signal 28.123.25 kHz.
