@@ -127,10 +127,12 @@ The primary side needs 5 turns CuL 0.3mm, the secondary side 4 turns CuL with 0.
 Please check also the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download). I cannot confirm improvements with modified output transformers compared to original solution.
 
 #### RF-04-N-016 Replace RFC5 and RFC6
-Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm ti increase the TX power
+Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm to increase the TX power
 
 #### UI-04-N-017 5V on USB to use USB for firmware updates
-Firmware updates can be done via USB. The USB connector  must be deliver 5V:
+OBSOLETE. DF8OE bootloader 2.0.x now uses the large USB connector which by default is powered. This modification is kept for reference only.
+
+Firmware updates can be done via USB. The Mini-USB connector must be deliver 5V:
 - Connect the 5V side of R45 through a Schottky-Diode with the 5V PIN of the USB-OTG connector
 - For safety reasons is is recommended to install a  fuse (or polyfuse) within this connection
 - Connect a 100uF/6V tantalum capacitor from the 5V pin of the USB connector to the ground
