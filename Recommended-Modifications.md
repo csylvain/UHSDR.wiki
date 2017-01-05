@@ -26,7 +26,7 @@ The phasing of the I/Q-audio signals is changed by a series circuit of capacitor
 #### UI-04-N-006 Display Dimming Interference Reduction
 The harmonics of the display PWM dimming schemes can cause interference. To minimize this, the electrolytic capacitor C74a is replaced with a tantalum capacitor of equal value. (better use no dimming at all cause it also adds noise to receiving signal sometimes)
 
-#### RF-04-N-007 RX Sensitivty Improvement
+#### RF-04-N-007 RX Sensitivity Improvement
 The PIN diodes for switching the antenna switch is not a low enough through, thereby the sensitivity of the receiver is reduced. As a remedy, is replaced by 220R and R54 22K by 3.9K R53 1K. (another mod is in development where the switching diodes will be replaced with a relay contact)
 
 #### UI-04-N-008 Better Power Supply Filtering
@@ -92,7 +92,7 @@ Using EEPROM 24LC1026:
   5. Connect pin 5 to R22 and pin 6 to R21. >>>
   6. Connect + pole of C17 and pin 8.
 
-[EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
+![EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
 [EEPROM pinouts](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1940952521#zax/1940952521)
  
 #### RF-04-N-011 Reduce standby current
