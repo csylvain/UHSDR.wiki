@@ -92,7 +92,7 @@ Using EEPROM 24LC1026:
   5. Connect pin 5 to R22 and pin 6 to R21. >>>
   6. Connect + pole of C17 and pin 8.
 
-![EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
+[EEPROM on UI Board Rev. 03](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1869784561#zax/1869784561)
 [EEPROM pinouts](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/photos/photomatic/1848518614/lightbox/1940952521#zax/1940952521)
  
 #### RF-04-N-011 Reduce standby current
