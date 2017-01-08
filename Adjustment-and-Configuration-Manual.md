@@ -1,13 +1,13 @@
 # Essential Calibration and Setup Steps
 Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but the ones listed here should be done initially. And in most cases, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
 
-1. Frequency Calibration
 1. Touchscreen Orientation
 1. [SWR Meter Reverse/Forward Orientation](#swrpower-meter-reverseforward-orientation)
 1. [TX PA Calibration](#pa-power-calibration)
 1. [TX/RX IQ Balance Calibration](#iq-calibration)
 1. [SWR/Power Meter Calibration](#swrpower-meter-calibration)
 1. Voltmeter Calibration
+1. Frequency Calibration
 
 ## SWR/Power Meter Reverse/Forward Orientation
 If you finished the PA and you can measure HF output coming out of the mcHF if in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
