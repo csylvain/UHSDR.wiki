@@ -1,13 +1,24 @@
 # Essential Calibration and Setup Steps
 Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but the ones listed here should be done initially. And in most cases, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
 
-1. Touchscreen Orientation
+1. [Touchscreen Setup]()
 1. [SWR Meter Reverse/Forward Orientation](#swrpower-meter-reverseforward-orientation)
 1. [TX PA Calibration](#pa-power-calibration)
 1. [TX/RX IQ Balance Calibration](#iq-calibration)
 1. [SWR/Power Meter Calibration](#swrpower-meter-calibration)
 1. Voltmeter Calibration
 1. Frequency Calibration
+
+## Touchscreen Setup
+If you added touchscreen connections, check if the touchscreen is working correctly using the following procedure
+You may need to reverse the touchscreen orientation if you use other than the default HY28A/B displays such as the DF8OE 3.2" displays.
+
+Skip this if you don't have the touchscreen connections fitted. 
+
+1. Verify touchscreen is working: Start mcHF and keep the power key pressed until you see the blue key test screen.
+1. Verify that the lower left corner gives you small x and y values when pressed and the upper right high values.
+1. Switch off (or reboot if you have the DF8OE bootloader).
+1. If the screen coordinates are the wron way, go to "Configuration" menu and switch "Reverse Touchscreen" to "On". Touchscreen should now work correctly. Verify using procedure given above.
 
 ## SWR/Power Meter Reverse/Forward Orientation
 If you finished the PA and you can measure HF output coming out of the mcHF if in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
