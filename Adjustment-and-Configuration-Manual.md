@@ -1,7 +1,7 @@
 # Essential Calibration and Setup Steps
 Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but the ones listed here should be done initially. And in most cases, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
 
-1. [Touchscreen Setup]()
+1. [Touchscreen Setup](#touchscreen-setup)
 1. [SWR Meter Reverse/Forward Orientation](#swrpower-meter-reverseforward-orientation)
 1. [TX PA Calibration](#pa-power-calibration)
 1. [TX/RX IQ Balance Calibration](#iq-calibration)
