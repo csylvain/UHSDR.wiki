@@ -7,7 +7,7 @@ Once you finished the assembly and loading the firmware, you should run through 
 1. [TX PA Calibration](#pa-power-calibration)
 1. [TX/RX IQ Balance Calibration](#iq-calibration)
 1. Voltmeter Calibration
-1. Power Meter Calibration
+1. [SWR/Power Meter Calibration](#swrpower-meter-calibration)
 
 ## SWR/Power Meter Reverse/Forward Orientation
 If you finished the PA and you can measure HF output coming out of the mcHF if in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
