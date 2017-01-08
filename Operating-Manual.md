@@ -44,9 +44,9 @@ Based on the current active-devel firmware
 |BAND+         |      | Next Higher Band| - ||
 |M1            |      |Select Encoder 1 Value| - |   |
 |M2            | No Menu      |Select Encoder 2 Value| (De)activate Noise Blanker ||
-|M2            | Menu Mode      |Select Menu Item| (De)activate Noise Blanker |  |
+|M2            | Menu Mode      |Select Encoder 2 Value (no change via Encoder 2 possible)| (De)activate Noise Blanker |  |
 |M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | See below for explaination of line in channel labels |
-|M3            | Menu Mode      |Select Menu Item Value| Switch Line In Channel | |
+|M3            | Menu Mode      |Select Encoder 3 Value (no change via Encoder 3 possible)| Switch Line In Channel | |
 |G1            |                |Changes (De)Modulation Mode|Switches to alternate mode, see below||
 |G2            |                |Changes DSP Modes| DSP Off||
 |G3            |                |Switches Power Levels| -||
