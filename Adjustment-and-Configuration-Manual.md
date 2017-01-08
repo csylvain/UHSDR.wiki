@@ -9,7 +9,7 @@ Once you finished the assembly and loading the firmware, you should run through 
 1. Voltmeter Calibration
 1. Power Meter Calibration
 
-## SWR Meter Reverse/Forward Orientation
+## SWR/Power Meter Reverse/Forward Orientation
 If you finished the PA and you can measure HF output coming out of the mcHF if in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
 
 ## PA Power Calibration
@@ -133,3 +133,32 @@ You will need a signal generator for 80m and 10m.  You may use a 1. If you use a
 
 ##### 10m calibration
 You simply repeat all steps for the 80m band. Only this time in the 10m band and using the RX IQ Balance/Phase 10m settings. The initial RX frequency should be 28.100.000 Mhz, **USB**, signal generator set to 28.101.000 Hz (TRX: 28.100.000, USB, Tune Mode). The secondary RX frequency for the mcHF is then 28.124.000 khz **LSB** (!!).
+
+
+## SWR/Power Meter Calibration
+In order to have the SWR/Power meter to be more accurate, you may want to run the calibrations below. Default values are often good enough to start with but the mcHF can be fairly accurate if calibrated properly.
+
+### Calibrate Zero Power Offset
+Preparation:  You have to make the resistor-change modification to the SWR hardware circuitry. If you haven't done so, the mcHF will show a message in the boot screen. 
+
+1. You should have done at least the PA BIAS calibration.
+1. Connect dummy load. Better safe than sorry.
+1. In Configuration Menu set "" to "ON"
+1. Set Input to DIG, with no USB cable connected
+1. Set mode to USB or LSB
+1. In Configuration menu enable "Pwr. Display mW".
+1. Key the transmitter by pressing PTT
+1. Adjust in Configuration menu the setting "Pwr. Det. Null" so that the displayed mW power values are flickering between 0 and 2 max. Do not go lower than necessary to achieve that.
+1. In Configuration menu disable "Pwr. Display mW". It will be disabled on next boot in any case.
+
+### Calibrate Power Coupling
+You will need a good power meter or oscilloscope in order to measure the true power emitted by the mcHF.
+1. You should have done at least the PA BIAS calibration.
+1. Connect dummy load which can handle at least 5W.
+1. Set TX power to 5W. 
+1. In Configuration menu enable "Pwr. Display mW".
+1. Set mode to USB or LSB
+1. Select lowest band you want to transmit in (80m).
+1. Go to the PA Calibration menu to the "80m  Coupling Adj." setting.
+1. Press Tune. Align as closely as possible the displayed mW value for forward power and measured power by changing the setting.
+1. Repeat this for 40m (60m), 20m (30m), 15m (10m, 12m, 17m). Bands in parentheses are using the same coupling factor.
