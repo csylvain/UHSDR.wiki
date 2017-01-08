@@ -88,6 +88,8 @@ The actively controlled value is typically indicated using a yellow box backgrou
 
 M2 is used to select the following settings/values with a short press. Change these values using Encoder 2.
 The actively controlled value is typically indicated using a yellow box background.
+
+In Menu mode Encoder 2 is used to select items or sub menus. Use Encoder 3 to change or hide/show sub menus. M2 keeps its original function.
  
 |Label|Name|When|Comment|
 |---|---|---|---|
@@ -103,7 +105,9 @@ The actively controlled value is typically indicated using a yellow box backgrou
 
 M3 is used to select the following settings/values with a short press. Change these values using Encoder 3.
 The actively controlled value is typically indicated using a yellow box background.
- 
+
+In Menu mode Encoder 3 is used to show/hide sub menus and to change menu item values. M3 keeps its original function. 
+
 |Label|Name|When|Comment|
 |---|---|---|---|
 |RIT |RIT |RX| RX frequency deviation (20Hz steps) |
