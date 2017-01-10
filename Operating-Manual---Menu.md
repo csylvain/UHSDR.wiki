@@ -4,6 +4,10 @@ Can't see the menu entry you are looking for? Document it for your fellow mcHF u
 
 In general the entries will cover the newest version of the software, comments will make sure if there are important differences to older version.
 
+# How to Operate The Menu
+
+The menu items typically change settings of the mcHF. To store changes permanently, press and hold the "Menu" button until the message "Saving ..." appears. Settings are also stored if you turn off the machine by press and hold of "Power Off". To prevent saving changes at power off you can turn off by press and hold of "Power Off" and "Band-" together (or you simply cut the power). See (Operating Manual)[Operating-Manual]
+
 # Menu Overview (Automatically Generated)
 We will improve the generation process for the documentation below so that it will become the reference documentation for the menu entries straight from code! Do not comment or change anything below in the Wiki itself. 
 
