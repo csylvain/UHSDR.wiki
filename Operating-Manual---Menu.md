@@ -6,7 +6,11 @@ In general the entries will cover the newest version of the software, comments w
 
 # How to Operate The Menu
 
+To select the item to change or a sub menu, use Encoder 2. To change a value or fold/unfold a sub menu, use Encoder 3. There is no "OK" etc. to confirm a setting, it takes effect immediately unless documented otherwise in the menu item help. See below for the link to the item help.
+
 The menu items typically change settings of the mcHF. To store changes permanently, press and hold the "Menu" button until the message "Saving ..." appears. Settings are also stored if you turn off the machine by press and hold of "Power Off". To prevent saving changes at power off you can turn off by press and hold of "Power Off" and "Band-" together (or you simply cut the power). See [Operating Manual](Operating-Manual)
+
+
 
 # Menu Overview (Automatically Generated)
 We will improve the generation process for the documentation below so that it will become the reference documentation for the menu entries straight from code! Do not comment or change anything below in the Wiki itself. 
