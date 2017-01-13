@@ -41,7 +41,12 @@ The two pins of P6 be extended wire with a few centimeters and mounted in the ho
 #### UI-04-H-021
 is replaced by UI-04-N-025. Those who had already performed this mod, remove the wires, please.
 
-#### RF-04-N-023 SWR Meter Operation Improvment
+#### UI-04/05-H-029
+PIN diode switching often produces spurious TX signals and distorted TX signals. It is only present at some frequencies and not at all TX power levels (so difficult to identify). We have not found any modification an PIN diode switching stage except removing it and replace it by an "old school relay switching. Remove RFC2, RFC3, R54, C79, D3 and D4. Apply the following parts:
+![Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
+If you are in RX mode Antenna is connected by relais directly to RX input. If you are transmitting, contact opens and antenna now disconnects from RX preamp. It is also a good idea to fir two antiparallel diodes (like 1N4148) at position of D4 to prevent preamp input from overvoltage.
+
+#### RF-04-N-023 SWR Meter Operation Improvement
 In the SWR measuring bridge is a design error. The end of the many windings of T3, which now goes to the RF side of the final stage, has to be pulled from his pad again. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and solder the drawn end of the wire there again. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
 
 #### AG-xx-N-024 Recommendation for connector placement on RF/UI Board
@@ -68,9 +73,9 @@ The following changes are necessary:
 
 Here the needed pictures
 
-![A](http://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png)
+![A](https://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png)
 
-![B](http://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png)
+![B](https://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png)
 
 #### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
 If you have old UI board (rev. 03 and older), and want that new features according newer FWs works fluently, you have to add additional EEPROM on it. EEPROM should be located just above C73  (see attached link). You can use two EEPROMs, both 1Mb, 24LC1025 or newer 24LC1026. Because they are minor different inside, please follow instructions below:
@@ -173,7 +178,7 @@ R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28
 - connect R31/R34 to LCD pin 17 (SDI)
 - connect R32/R35 to LCD pin 13 (SCK)
 
-![Schematic UI-04-021](http://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
+![Schematic UI-04-021](https://www.amateurfunk-sulingen.de/data/uploads/modifikationen_ui-04-021.png)
 
 
 ##### UI 0.4 HY28A
@@ -198,7 +203,7 @@ It is very important to remove the resistors R30..R32
 - connect R32/R35 to LCD TP_SCK
 - connect PA9 MCU to LCD TP_CS
 
-![Schematic UI-04-026](http://www.amateurfunk-sulingen.de/data/uploads/ui-04-026.png)
+![Schematic UI-04-026](https://www.amateurfunk-sulingen.de/data/uploads/ui-04-026.png)
 
 Please note, that the RED wires are only necessary to use SPI with LCD (see UI-04-N-025)
 
