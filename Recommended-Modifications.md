@@ -218,3 +218,38 @@ Touchscreen implementation on board 0.5 is done incomplete and at some place not
 - put a wire between R33(side to LCD) and R47d (side to MCU)
 - put a wire between R34(side to LCD) and R47b (side to MCU)
 
+
+#### UI-04/05-N-0XX Enable STM32 Real Time Clock
+This modification allows to use the integrated real time clock as clock which runs even if the mcHF is powered off.
+It is a simple modification which requires serious soldering skills and tools.
+Prerequisites: Your mcHF *MUST* use SPI display mode, since we utilizes 2 GPIOs from the parallel data lines of the display (which are unused in SPI mode). All HY28B are capable of the SPI mode, see above. HY28A and other displays may not support parallel to SPI switching. 
+The change will make your hardware incompatible with older firmwares (reversible!) since 2 buttons will be connected to the above mentioned display GPIOs. For the moment you need a firmware compiled with a special flage (USE_RTC_LSE), otherwise RTC will not be detected. This will change in future and the RTC mod should be detected and handled with the standard firmware.
+
+This modification requires some extra hardware:
+1. A 32768 Hz crystal including capacitive loads (recommended Microcrystal MS3V-T1R 32.768 kHz, 12.5pF load)
+1. A 3V battery (e.g. CR2032) with a battery holder or with solder tabs)
+
+Part 1: Battery support for backup data and clock. 
+1. Remove C82
+1. Cut 3.3V trace going underneath C82 to the C82+ solder pad. Make sure to cut only this trace!
+1. Test continuity between 3.3V and C82+ pad. There should be none.
+1. Solder 2 wires to the pads and to the battery tabs or holder. Check polarity!!!
+
+Part 2: Button rewiring
+1. cut the traces coming from pins PC14 and PC15 so that there is enough trace towards the STM32 to solder the two tiny legs of the crystal. PC14 is connected to M1 and PC15 to F3. Test continuty before and after cutting to make sure you cut the right traces. The traces run directly beside C82. One is directly under one of the C82 solder mask lines, the other directly beside this one.
+1. Scratch off solder mask of the traces on the STM32 side of the just cut so that you will be able to solder the crystal legs to these. Do not solder the crystal yet! See image below.
+1. Use two wires to connect the M1 and F3 buttons to D0 and D1 of the LCD, see image below.
+1. Upload the firmware if not done before.
+1. Start mcHF and test function of M1 and F3.
+
+Part 3: Cyrstal goes in
+1. Take the crystal and bend the legs so that these have same distances as the two traces.
+1. Solder crystal to traces. The cyrstal body faces downwards, see image below.
+1. Carefully scratch off some solder mask of the ground plane right at the end of the crystal body. Put some solder on it and solder crystal body to the ground plane. Be carefull to not putting too much stress on the tiny legs in order to keep the traces sticking to the PCB. Once the body is soldered using enough solder, this connecting will prevent mechanical stress on the legs.
+
+Part 4: Booting.
+Booting for the next time with the crystal soldered in, you will not see a difference. Booting for a second time should present you a nice ticking clock on the display. Changing the time is currently located in the Debug Menu and will only be visible if the mcHF detected battery support for the real time clock.
+
+Image will follow!   
+ 
+
