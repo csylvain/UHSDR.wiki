@@ -256,6 +256,6 @@ Booting for the next time with the crystal soldered in, you should see the clock
 ##### Undoing the modification
 If you remove the battery, the firmware will automatically assume that your hardware is unmodified. You need to reconnect M1 and F3 to PC14 and PC15. There is no need to remove the crystal, it will not harm. If you remove it, you can use solder bridges to reconnect, otherwise simply use wires.  
 
-Image will follow!   
+![mchf RTC Mod](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui-0405-N-0XXmod.JPG)   
  
 
