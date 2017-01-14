@@ -44,6 +44,7 @@ is replaced by UI-04-N-025. Those who had already performed this mod, remove the
 #### UI-04/05-H-029
 PIN diode switching often produces spurious TX signals and distorted TX signals. They are only present at some frequencies and not at all TX power levels (so difficult to identify). We have not found any modification an PIN diode switching stage except removing it and replace it by an "old school relay switching. Remove RFC2, RFC3, R54, C79, D3 and D4. Apply the following parts:
 ![Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
+[bigger Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
 If you are in RX mode Antenna is connected by relais directly to RX input. If you are transmitting, contact opens and antenna now disconnects from RX preamp. It is also a good idea to fit two antiparallel diodes (like 1N4148) at position of D4 to prevent preamp input from overvoltage. There are some discussions about IM3 problems using antiparallel diodes. Problems can only occur if antenna signal increases above ~0.5Vss. These are very rare and strange RX antenna levels and do not exist under most circumstances. But we do have more than a few destroyed BFR93A in our German Project group at mcHFs where antiparallel diodes are left out. Check and decide by yourself.
 
 #### RF-04-N-023 SWR Meter Operation Improvement
@@ -74,8 +75,10 @@ The following changes are necessary:
 Here the needed pictures
 
 ![A](https://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png)
+[bigger A](https://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png)
 
 ![B](https://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png)
+[bigger B](https://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png)
 
 #### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
 If you have old UI board (rev. 03 and older), and want that new features according newer FWs works fluently, you have to add additional EEPROM on it. EEPROM should be located just above C73  (see attached link). You can use two EEPROMs, both 1Mb, 24LC1025 or newer 24LC1026. Because they are minor different inside, please follow instructions below:
