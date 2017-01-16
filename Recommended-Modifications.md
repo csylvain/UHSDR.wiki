@@ -258,4 +258,4 @@ If you remove the battery, the firmware will automatically assume that your hard
 
 ![mchf RTC Mod](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui-0405-N-0XXmod.JPG)   
  
-
+[bigger picture of mchf RTC Mod](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui-0405-N-0XXmod.JPG)   
