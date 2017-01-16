@@ -219,7 +219,7 @@ Touchscreen implementation on board 0.5 is done incomplete and at some place not
 - put a wire between R34(side to LCD) and R47b (side to MCU)
 
 
-#### UI-04/05-N-0XX Enable STM32 Real Time Clock
+#### UI-04/05-N-031 Enable STM32 Real Time Clock
 This modification allows to use the integrated real time clock as clock which runs even if the mcHF is powered off.
 It is a simple modification which requires serious soldering skills and tools.
 Prerequisites: Your mcHF *MUST* use SPI display mode, since we utilizes 2 GPIOs from the parallel data lines of the display (which are unused in SPI mode). All HY28B are capable of the SPI mode, see above. HY28A and other displays may not support parallel to SPI switching. 
