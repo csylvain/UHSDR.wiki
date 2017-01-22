@@ -231,18 +231,18 @@ This modification requires some extra hardware:
 1. A 3V battery (e.g. CR2032) with a battery holder or with solder tabs)
 
 ##### Part 1: Battery support for backup data and clock. 
+1. Upload the newest daily build firmware if not done before. Make sure it boots.
 1. Remove C82
 1. Cut 3.3V trace going underneath C82 to the C82+ solder pad. Make sure to cut only this trace!
 1. Test continuity between 3.3V and C82+ pad. There should be none.
 1. Solder 2 wires to the pads and to the battery tabs or holder. Check polarity!!!
-
+1. Now turn on the mcHF twice (!) and go to System Info Menu. It should show "Backup RAM Battery" as "Yes" and "Real Time Clock" as "N/A". If not, check the wiring. Do not proceed until this works.
+ 
 ##### Part 2: Button rewiring
 1. cut the traces coming from pins PC14 and PC15 so that there is enough trace towards the STM32 to solder the two tiny legs of the crystal. PC14 is connected to M1 and PC15 to F3. Test continuty before and after cutting to make sure you cut the right traces. The traces run directly beside C82. One is directly under one of the C82 solder mask lines, the other directly beside this one.
 1. Scratch off solder mask of the traces on the STM32 side of the just cut so that you will be able to solder the crystal legs to these. Do not solder the crystal yet! See image below.
 1. Use two wires to connect the M1 and F3 buttons to D0 and D1 of the LCD, see image below.
-1. Upload the firmware if not done before.
-1. Start mcHF one time. You should see the blue key test screen with "Initial 300" in the top line.
-1. Boot a second time, now the mcHF will boot normally. Test function of M1 and F3.
+1. Start mcHF and verify the buttons are NOT working anymore. That is good. These buttons will get back to life once your mcHF clock is running.
 
 ##### Part 3: Cyrstal goes in
 
@@ -250,8 +250,12 @@ This modification requires some extra hardware:
 1. Solder crystal to traces. The cyrstal body faces downwards, see image below.
 1. Carefully scratch off some solder mask of the ground plane right at the end of the crystal body. Put some solder on it and solder crystal body to the ground plane. Be carefull to not putting too much stress on the tiny legs in order to keep the traces sticking to the PCB. Once the body is soldered using enough solder, this connecting will prevent mechanical stress on the legs.
 
-##### Part 4: Booting.
-Booting for the next time with the crystal soldered in, you should see the clock ticking. Menu items to change the time are currently located in the Debug Menu and will only be visible if the mcHF detected battery support for the real time clock. If your crystal is not correctly connected, the time will not progress. Changing it is possible but of course does not help much.
+##### Part 4: Enabling RTC.
+1. Boot with the crystal soldered in.
+1. Go to "Expert/Debug Menu" 
+1. Select "RTC Start". Your mcHF will reboot.
+1. If the mcHF after reboot will not work anymore (Green LED, but black screen only), the quartz is not working. Remove battery and power. Next start will get you back into the initial mode, buttons M1 and F3 will not work but the rest should be fine. Figure out what goes wrong and try again.
+1. If the RTC was successfully enabled, you will see the clock on screen. Menu items to change the time are currently located in the Debug Menu and will only be visible if the mcHF detected battery support for the real time clock.
 
 ##### Undoing the modification
 If you remove the battery, the firmware will automatically assume that your hardware is unmodified. You need to reconnect M1 and F3 to PC14 and PC15. There is no need to remove the crystal, it will not harm. If you remove it, you can use solder bridges to reconnect, otherwise simply use wires.  
