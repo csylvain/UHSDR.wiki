@@ -128,14 +128,13 @@ Which SSB bands are in the "short press" list depends on the setting of USB/LSB 
 
 A long press toggles to the alternative mode for the currently selected mode (Mode1 -> Mode2 and Mode2 -> Mode1):
 
-|Mode1|Mode2|
-|-----|-----|
-|LSB|USB|
-|AM|SAM|
-|CW-L|CW-U|
-|DI-L|DI-U|
-
-FM does not have an alternative mode, a long press doesn't do anything.
-
+|Mode1|Mode2|Mode3|Mode4|
+|-----|-----|-----|-----|
+|LSB|USB| - | - |
+|AM|SAM|SAM-L|SAM-U|
+|SAM|SAM-L|SAM-U|AM|
+|CW-L|CW-U| - | - |
+|DI-L|DI-U| - | - |
+|FM-W|FM-N| - | - |
  
     
