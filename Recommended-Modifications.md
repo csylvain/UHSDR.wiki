@@ -170,6 +170,8 @@ This modification is about using the displays in SPI mode. Be aware that both sc
 ##### HY28B Display SPI Mode Settings
 Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are closed, IM2 is open  
 
+![HY28B SPI Mode](https://developer.mbed.org/media/components/pinouts/xHY28B_bottom.jpg.pagespeed.ic.9ceqBCdRDv.jpg)
+
 ##### HY28A Display SPI Mode Settings
 The HY28A display are fixed to be either SPI or parallel.
 
