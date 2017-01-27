@@ -6,7 +6,7 @@ The provided USB CAT functions (Computer Aided Tuning) in combination with the i
   * Transmitting audio from the PC via USB to the mcHF. Use with any soundcard compatible HAM software or audio tools.
   * Use the mcHF as SDR RF frontend for SDR software such as HDSDR, SDR# and others accepting sound card in- and output. That means you not only can receive IQ data but also transmit (e.g. with HDSDR). Bandwitdh is limited by the A/D conversion and sample rate in the mcHF (which is 48khz/16bits per sample).
 
-All of this requires just a single USB cable.
+All of this requires just a single USB cable which is plugged into the Mini-USB port of the mcHF.
 
 ## Enabling/Disabling USB CAT/AUDIO.
   * In the Configuration menu is entry 220 CAT-MODE (Configuration->CAT Mode). You have to set this to ON. This setting is stored permanently in the configuration. You only have to enabled it once, store the configurations e.g. by normal power-off. 
