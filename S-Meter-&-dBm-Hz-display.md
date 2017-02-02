@@ -10,15 +10,15 @@ A second flaw is the following: consider a noise signal of a constant level. If 
 These two points also apply to the S-Meter of the mcHF.
 
 So, how can we give other hams an indication on signal power level without having to use an unreliable S-meter and without having to state the filter bandwidth, in which this level occurs?
-I have implemented a measurement of the signal power level in the filter passband of the mcHF, which measures the total signal power inside the filter passband and divides that by the filter bandwidth (in dBHz). That ratio is a signal power level that is independent of the chosen filter bandwidth and it is given in dBm/Hz. 
+The mcHF (only if S-meter is set to dBm in the menu) has a measurement of the signal power level in the filter passband. All signals outside the filter bandwidth do not contribute to this measurement. Additionaly the mcHF can measure PSD (power spectral density, only if S-meter is set to dBm/Hz in the menu) which measures the total signal power inside the filter passband and divides that by the filter bandwidth (measured in dBm/Hz). That ratio is the power spectral density, which is independent of the chosen filter bandwidth and it is given in dBm/Hz. 
 This display is given in a blue box below the S-Meter. 
 Please be aware of certain characteristics of this display, which you may find strange in the first place, if you are used to a conventional and unreliable S-Meter in your old transceiver:
 -	If you are listening to a noise signal (a noise signal generator or your antenna on a free frequency), the display will/should be totally independent of your chosen filter bandwidth
--	If you tune into an AM station (with ist very powerful carrier signal) and you decrease the filter bandwidth, the signal display in dBm/Hz will increase!
--	The signal strength is given in dBm/Hz, not in S-units
+-	If you tune into an AM station (with its very powerful carrier signal) and you decrease the filter bandwidth, the signal display in dBm/Hz will increase!
+-	The power spectral density is given in dBm/Hz, not in S-units
 -	The dBm/Hz display is comparable between different antennas/setups/receivers
-Please be also aware that I did not change anything in the old S-Meter display of the mcHF. The S-Meter is still the same as always! However, it is not usable as an accurate absolute signal power level indicator! But it may still have a lot of use for your purposes!
-Whether the dBm/Hz display is usable as an accurate absolute signal power level indicator, has still to be proven, however ;-) Please test!
+Please be also aware that I did not change anything in the old school S-Meter display of the mcHF. The S-Meter is still the same as always! However, it is not usable as an accurate absolute signal power level indicator! But it may still have a lot of use for your purposes!
+If you want to measure signal power level (dBm) or power spectral density (dBm/Hz), please change the setting of the basis of the S-Meter in the menu.
 
 What can you do with this display?
 -	Measure your antenna noise and compare it with other antennas
