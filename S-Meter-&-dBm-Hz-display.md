@@ -32,13 +32,13 @@ You now have the possibility to choose between the dBm/Hz display, a dBm display
 You can now also use the oldschool S-Meter of the mcHF or switch the S-Meter to be based on the dBm (calibrated to -73dBm with S9) or dBm/Hz. These are all the options available in the display menu:
 
 S-Meter:
-- old school style
-- based on dBm
-- based on dBm/Hz
+- old school style (with the feel of old school analog transceivers, but cannot measure signal strength accurately)
+- based on dBm (measures signal power)
+- based on dBm/Hz (measures power spectral density)
 
 dBm display:
 - OFF
-- dBm
-- dBm/Hz
+- dBm (measures signal power)
+- dBm/Hz (measures power spectral density)
 
 User choice is now stored in EEPROM. 
