@@ -41,7 +41,7 @@ The two pins of P6 be extended wire with a few centimeters and mounted in the ho
 #### UI-04-H-021
 is replaced by UI-04-N-025. Those who had already performed this mod, remove the wires, please.
 
-#### UI-04/05-H-029
+#### RF-04/05-H-029
 PIN diode switching often produces spurious TX signals and distorted TX signals. They are only present at some frequencies and not at all TX power levels (so difficult to identify). We have not found any modification an PIN diode switching stage except removing it and replace it by an "old school relay switching. Remove RFC2, RFC3, R54, C79, D3 and D4. Apply the following parts:
 ![Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
 [bigger Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
