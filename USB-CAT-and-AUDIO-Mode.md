@@ -32,6 +32,14 @@ You will need to set the transmit source to "DIGITAL" in menu 060 TX AUDIO Sourc
   * QSSTV (Linux)
   * Multipsk (Windows)
 
+### Programs used to receive/transmit CW
+Recent firmware got a special support for PC based CW operation if CW mode is selected on mcHF. Use FT-817 CAT for reading and setting frequencies,in CW modes you may also use the DTR signal of the CAT serial port (same port!) to send CW from the PC via mcHF (PTT has to be handled via CAT protocol). DTR Line = High will key the mcHF. You can use your keyer as well if the PC is not sending CW in the specified mode (Straight, Iambic A or B, Ultimate).
+
+Most programs will be able to send CW using the SSB audio mode. In this case "manual" keying with a keyer connected to the mcHF is not possible. All CW needs to be generated as audio signal and send to the mcHF via USB.
+ 
+  * UCXLog: CW-Mode keying via DTR works (tested) 
+  * FLDigi: SSB only. QSK keying via audio right channel not supported.
+
 ### SDR Programs for use with IQ Data
 You can configure the mcHF to stream IQ data  to the PC instead of processed audio (default) using the DIG IQ setting in menu 060 TX AUDIO Source. This will also automatically switch the stream from PC to mcHF to use I/Q Data. Technical parameters of the delivered/accepted IQ stream is 48khz sample rate, left channel I, right channel Q. Data is 16 bits. 
 You may want to play with configuration menu 400 which allows you to define the communicated mcHF frequency. This  is either center frequency (default setting), i.e. LO frequency.  Or it is the TUNE frequency, the frequency you see in the mcHF display, this typically 6 or 12 khz off center. Some software needs the lo to be sent via cat but most software use the tune (example all logging software, cluster spotting)
