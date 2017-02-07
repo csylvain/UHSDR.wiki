@@ -83,7 +83,7 @@ Please, keep in mind that transmitting FM or digital modes means there is a cont
 Since in the real world certain hardware-related influences affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees and/or the amplitudes may not be exactly equal. In the software domain we can use calibration to reduce/correct this problem.
 This requires careful adjustment of IQ phase and gain balance both for the RX and TX signal path.
 The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjusments in case of CW transmission (and all other untranslated transmission, which is not recommended). 
-For receive only, there is now the possibility for an automatically adjusted IQ phase and amplitude imbalance correction (see point RX IQ adjustments).
+For receive only, there is now [Valid from 1.5.8] the possibility for an automatically adjusted IQ phase and amplitude imbalance correction (see point RX IQ adjustments).
 
 ### TX IQ Adjustments [Valid from 1.5.2]
 You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this frequency range. 
@@ -123,7 +123,9 @@ In CW the to be suppressed signal is just 2 times sidetone frequency below the C
 
 ### RX IQ Adjustments [Valid from 1.5.2]
 There are two ways to adjust for IQ phase and amplitude imbalances in RX:
-1. Automatic IQ correction: Just go into the Configuration Menu and switch "RX IQ AUTO CORRECTION" to ON. Ready to go! No more adjustments required. Theoretically, this can achieve up to 65dB of mirror rejection. If you want to be a little better, you will have to do the manual IQ phase and amplitude imbalance adjustment: 
+
+1. Automatic IQ correction [Valid from 1.5.8]: Just go into the Configuration Menu and switch "RX IQ AUTO CORRECTION" to ON. Ready to go! No more adjustments required. Theoretically, this can achieve up to 65dB of mirror rejection. If you want to be a little better, you will have to do the manual IQ phase and amplitude imbalance adjustment: 
+
 2. Manual IQ correction: You will need a signal generator for 80m and 10m.  You may use a 1. If you use a normal transmitter with a tune signal, use **USB** mode on that transmitter. Make sure you receive the strong main signal on the original RX frequency before searching the weak signal on the secondary frequency!  
 
 ##### Preparation RX Manual IQ correction
