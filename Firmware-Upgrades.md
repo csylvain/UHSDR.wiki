@@ -63,4 +63,4 @@ A flashing backlight indicates ERROR state. Mostly causes are:
 
 **The USB stick bootloader does not support programming firmware via mcHF-manager and is NOT recognized by PC**!
 
-Bootloader has some features the old bootloader doesn't have (e.g. "restarting mcHF" does not work with old bootloader - mcHF powers down when this function is called in firmware) and there are some bugfixes regarding stack handling which may improve stability of older firmware.
+Bootloader has some features Chris' bootloader doesn't have (e.g. "restarting mcHF" does not work with old bootloader - mcHF powers down when this function is called in firmware) and there are some bugfixes regarding stack handling which may improve stability of older firmware.
