@@ -179,13 +179,13 @@ You will need a good power meter or oscilloscope in order to measure the true po
 1. Press Tune. Align as closely as possible the displayed mW value for forward power and measured power by changing the setting.
 1. Repeat this for 40m (60m), 20m (30m), 15m (10m, 12m, 17m). Bands in parentheses are using the same coupling factor.
 
-## Frequency Calibration [from firmware 1.5.8]
+## Frequency Calibration
 The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz and almost 300Hz at 28Mhz. The mcHF firmware permits to finetune the calibration. 
 Equipment needed: Either an as exact and as high as possible reference frequency signal (single carrier, no modulated signal) (RX calibration approach) OR a precise frequency counter (TX calibration approach).
  
 Preparation: Bring the mcHF upto the normal operating temperatur of the TCXO.
 
-### TX calibration approach
+### TX calibration approach  [from firmware 1.5.8]
 1. Set an "CW" mode (CW-U or CW-L)
 1. Set in CW Menu "CW Freq. Offset" to "TX" 
 1. Connect frequency counter to mcHF Antenna port (via attenuator)
