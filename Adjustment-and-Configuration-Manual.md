@@ -80,9 +80,10 @@ The RF Power Meter should be calibrated to show proper values. Calibration needs
 Please, keep in mind that transmitting FM or digital modes means there is a continuous carrier of a chosen power present at the RF output. It is highly advisable to have an adequate cooling of PA stage.  
 
 ## IQ Calibration
-Since in the real world certain influence affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees. In the software domain we can use calibration to reduce/correct this problem.
+Since in the real world certain hardware-related influences affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees and/or the amplitudes may not be exactly equal. In the software domain we can use calibration to reduce/correct this problem.
 This requires careful adjustment of IQ phase and gain balance both for the RX and TX signal path.
 The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjusments in case of CW transmission (and all other untranslated transmission, which is not recommended). 
+For receive only, there is now the possibility for an automatically adjusted IQ phase and amplitude imbalance correction (see point RX IQ adjustments).
 
 ### TX IQ Adjustments [Valid from 1.5.2]
 You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this frequency range. 
@@ -121,15 +122,17 @@ In CW the to be suppressed signal is just 2 times sidetone frequency below the C
  
 
 ### RX IQ Adjustments [Valid from 1.5.2]
-You will need a signal generator for 80m and 10m.  You may use a 1. If you use a normal transmitter with a tune signal, use **USB** mode on that transmitter. Make sure you receive the strong main signal on the original RX frequency before searching the weak signal on the secondary frequency!  
+There are two ways to adjust for IQ phase and amplitude imbalances in RX:
+1. Automatic IQ correction: Just go into the Configuration Menu and switch "RX IQ AUTO CORRECTION" to ON. Ready to go! No more adjustments required. Theoretically, this can achieve up to 65dB of mirror rejection. If you want to be a little better, you will have to do the manual IQ phase and amplitude imbalance adjustment: 
+2. Manual IQ correction: You will need a signal generator for 80m and 10m.  You may use a 1. If you use a normal transmitter with a tune signal, use **USB** mode on that transmitter. Make sure you receive the strong main signal on the original RX frequency before searching the weak signal on the secondary frequency!  
 
-##### Preparation
+##### Preparation RX Manual IQ correction
 1. Get the frequency translation to -12khz (after calibration you may set any value you want)
 1. Connect signal generator to mcHF (maybe via attenuator regarding output of signal generator) or make sure you can receive your transmitter with sufficient but not too high signal level.
 1. The mcHF is used to receive the **original signal in USB mode**, the **secondary signal in LSB mode**  !
 1. The signal generator is always used to **transmit** the signal carrier **at the given frequency**! 
 
-##### 80m calibration
+#####  RX Manual IQ correction: 80m calibration
 1. Set the signal generator to 3.601.000 Hz in the 80m band (If using a second TRX: 3.600.000 Hz in USB mode, activate Tune mode).
 1. Switch mcHF to 80m band at 3.600.000 Hz.
 1. Switch to **USB** mode. To switch use a long press on the Mode button.
@@ -142,7 +145,7 @@ You will need a signal generator for 80m and 10m.  You may use a 1. If you use a
 1. Once you found the minimum using the "RX IQ Phase (80m)", and you still here something, use the "RX IQ Balance (80m)" setting to further reduce the tone.
 1. You may vary both settings alternatively slightly to find the best setting. 
 
-##### 10m calibration
+#####  RX Manual IQ correction: 10m calibration
 You simply repeat all steps for the 80m band. Only this time in the 10m band and using the RX IQ Balance/Phase 10m settings. The initial RX frequency should be 28.100.000 Mhz, **USB**, signal generator set to 28.101.000 Hz (TRX: 28.100.000, USB, Tune Mode). The secondary RX frequency for the mcHF is then 28.124.000 khz **LSB** (!!).
 
 
