@@ -124,9 +124,9 @@ In CW the to be suppressed signal is just 2 times sidetone frequency below the C
 ### RX IQ Adjustments [Valid from 1.5.2]
 There are two ways to adjust for IQ phase and amplitude imbalances in RX:
 
-1. Automatic IQ correction [Valid from 1.5.8]: Just go into the Configuration Menu and switch "RX IQ AUTO CORRECTION" to ON. Ready to go! No more adjustments required. Theoretically, this can achieve up to 65dB of mirror rejection. If you want to be a little better, you will have to do the manual IQ phase and amplitude imbalance adjustment: 
+1. Automatic IQ correction [Valid from 1.5.8]: Just go into the Configuration Menu and switch "RX IQ AUTO CORRECTION" to ON. Ready to go! No more adjustments required. This can achieve up to 65dB of mirror rejection, thanks, Yves for doing a measurement! If you believe you can do it better than 65dB with your hands on the mcHF, you will have to do the manual IQ phase and amplitude imbalance adjustment: 
 
-2. Manual IQ correction: You will need a signal generator for 80m and 10m.  You may use a 1. If you use a normal transmitter with a tune signal, use **USB** mode on that transmitter. Make sure you receive the strong main signal on the original RX frequency before searching the weak signal on the secondary frequency!  
+2. Manual IQ correction: You will need a signal generator for 80m and 10m. If you use a normal transmitter with a tune signal, use **USB** mode on that transmitter. Make sure you receive the strong main signal on the original RX frequency before searching the weak signal on the secondary frequency!  
 
 ##### Preparation RX Manual IQ correction
 1. Get the frequency translation to -12khz (after calibration you may set any value you want)
