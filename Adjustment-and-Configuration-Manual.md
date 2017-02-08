@@ -186,8 +186,8 @@ Equipment needed: Either an as exact and as high as possible reference frequency
 Preparation: Bring the mcHF upto the normal operating temperatur of the TCXO.
 
 ### TX calibration approach  [from firmware 1.5.8]
-1. Set an "CW" mode (CW-U or CW-L)
-1. Set in CW Menu "CW Freq. Offset" to "TX" 
+1. Set a "FM" mode (FM-N or FM-W)
+1. Set input to DIG, do not connect USB cable. Alternatively you may also use any other input mode, be sure to have no input signal. 
 1. Connect frequency counter to mcHF Antenna port (via attenuator)
 1. Start "Tune"
 1. Go into the configuration, item "Frequency Calib.". Now change the PPM value so that frequency counter displays frequency shown on mcHF display.
