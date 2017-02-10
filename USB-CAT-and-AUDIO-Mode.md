@@ -105,11 +105,12 @@ That is a consequence of the used FT817 CAT protocol emulation. The FT817 CAT pr
 
 ### WSJT-X sound does not work with Ubuntu/Xenial 16.04, - (fldigi works well)
 
-Add the following two lines into /etc/pulse/default.pa and reboot:
-load-module module-alsa-source device=plughw:2,1
-load-module module-alsa-sink device=plughw:2,0
-(Here the mcHF is my soundcard number #2)
+Add the following two lines into /etc/pulse/default.pa and reboot:  
 
-Then in wsjtx, select:
-Input:  alsa_input.plughw_2_1  (Left)
-Output: alsa_output.plughw_2_0 (Both)
+load-module module-alsa-source device=plughw:2,1   
+load-module module-alsa-sink device=plughw:2,0   
+(Here the mcHF is my soundcard number #2)  
+
+Then in wsjtx, select:    
+Input:  alsa_input.plughw_2_1  (Left)   
+Output: alsa_output.plughw_2_0 (Both)   
