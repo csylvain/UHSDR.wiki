@@ -2,9 +2,11 @@ mcHF AGC settings explained – DD4WH 2017-02-12
 
 The mcHF has two AGCs:
 
-# Standard AGC: this AGC has been built by Clint KA7OEI a few years ago and it works very well.
+### Standard AGC: 
+this AGC has been built by Clint KA7OEI a few years ago and it works very well.
 
-# WDSP AGC: this AGC has been built by Warren Pratt and is part of the WDSP library. It was implemented for the mcHF because it has some more features that might potentially be useful in very specific RX situations.
+### WDSP AGC:
+this AGC has been built by Warren Pratt and is part of the WDSP library. It was implemented for the mcHF because it has some more features that might potentially be useful in very specific RX situations.
 You can choose between the two AGCs with the menu entry AGC.
 
 The Standard AGC is very easy to use and adjust and does a real good job. If you are satisfied with this AGC in most situations, just use this AGC and do not expect a much better result with the WDSP AGC unless you are willing to spend quite a bit of time for adjustment and use of the WDSP AGC. The standard AGC lacks double AGC detectors and a hang AGC.
