@@ -30,14 +30,6 @@ choose between predefined parameter sets for the AGC. Decay means the time const
 
 ![AGC modes and settings](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/AGC%20mode%20table.png)
 
-AGC   WDSP mode	  Attack	  Decay	  Hang time	  Hang enable
-
-Fast	1ms	50ms	100ms	
-Med	1ms	250ms	250ms	
-Slow	1ms	500ms	1000ms	
-Long	1ms	2000ms	2000ms	
-Very Long	1ms	4000ms	3000ms	
-
 ### AGC WDSP Slope 
 Indicates the output signal level difference between very low input signals and very high input signals. If set to 0dB, every signal has the same volume and the RX sounds flat. A good sounding effect can be adjusted with settings between 3 and 10dB, but that is very dependent on the hearing habits of the user. Experiment with this, until you achieve a pleasant and non-tiring result. 
 
