@@ -28,7 +28,8 @@ choose between “Standard AGC” and “WDSP AGC”: please note that the S-Met
 ### AGC WDSP Mode 
 choose between predefined parameter sets for the AGC. Decay means the time constant until the AGC recovers from a strong signal to achieve higher gain for a low signal.
 
-AGC WDSP mode	Attack	Decay	Hang time	Hang enable
+AGC   WDSP mode	  Attack	  Decay	  Hang time	  Hang enable
+
 Fast	1ms	50ms	100ms	
 Med	1ms	250ms	250ms	
 Slow	1ms	500ms	1000ms	
