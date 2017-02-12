@@ -12,7 +12,7 @@ You can choose between the two AGCs with the menu entry AGC.
 The Standard AGC is very easy to use and adjust and does a real good job. If you are satisfied with this AGC in most situations, just use this AGC and do not expect a much better result with the WDSP AGC unless you are willing to spend quite a bit of time for adjustment and use of the WDSP AGC. The standard AGC lacks double AGC detectors and a hang AGC.
 The WDSP AGC is much more complex to use and adjust and should only be used if the user is ready to spend some time and patience to search for the best adjustment parameters and continues to learn and test this AGC with different parameter settings. This AGC has double AGC detectors (one with short and one with long time constants, thus potentially better for a suppression of short noise impulses) and a hang AGC with adjustable hang time. 
 
- 
+![AGC explained](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/AGC_graphic.png)
 Figure 1: Relationship between input and output signal level WITH (A-->D-->F) and WITHOUT (A-->B-->C) an automatic gain control (AGC) with an indication of some of the WDSP AGC parameters that can be controlled by the user. Inspired by a paper by Phil Harman: “A discussion on the AGC requirements of the SDR1000” (I added the relevant AGC parameters for better understanding).
 
 If you want to use the WDSP AGC, please read this paper first and additionally use figure 1 above to understand how the AGC works:
@@ -27,7 +27,7 @@ choose between “Standard AGC” and “WDSP AGC”: please note that the S-Met
 
 ### AGC WDSP Mode – 
 choose between predefined parameter sets for the AGC. Decay means the time constant until the AGC recovers from a strong signal to achieve higher gain for a low signal.
-
+![AGC mode table](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/AGC%20mode%20table.emf)
 AGC WDSP mode	Attack	Decay	Hang time	Hang enable
 Fast	1ms	50ms	100ms	
 Med	1ms	250ms	250ms	
