@@ -36,10 +36,21 @@ Indicates the output signal level difference between very low input signals and 
 ### AGC Hang enable 
 Enable the Hang AGC which works like this: Hang is enabled when the signal level exceeds the AGC hang time threshold. When the level decreases (no more speech, for example), the hang counter is enabled and holds the AGC gain constant for the hang time, and after the hang time has expired, the gain increases quite fast. Nice for medium to strong SSB signals. 
 
-###Not yet implemented: AGC Hang time 
-adjust the hangtime (but this is predetermined at the moment by choosing the appropriate AGC WDSP mode, see table above)
+Hang AGC: hang threshold and hang time fully adjustable, but will not be saved.
 
-###Not yet implemented: AGC Hang threshold 
+    set AGC Hang enable to ON
+    set AGC Hang time to your prefered time period (in ms)
+    set AGC Hang threshold: while you are tuned to the desired signal, decrease the AGC hang threshold in the menu, until the AGC box changes its color to ORANGE, decrease a little little bit further --> ready!
+
+AGC-box in a nut-shell:
+
+    AGC-box is blue without text: AGC has nothing to do (the input signal is smaller than the AGC threshold)
+    AGC box is blue with text "AGC": AGC is working on the signal (the input signal is larger than the AGC threshold)
+    AGC box is orange with text "AGC": AGC is working, HANG AGC is enabled and the input signal is larger than the AGC threshold AND larger than the AGC HANG threshold.
+
+If HANG AGC is not enabled, the box will always be blue.
+
+###AGC Hang threshold 
 for signals exceeding this level, the hang AGC is activated. For lower signals, nothing happens 
 
 ###AGC threshold 
