@@ -184,7 +184,8 @@ The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz
 Equipment needed: Either an as exact and as high as possible reference frequency signal (single carrier, no modulated signal) (RX calibration approach) OR a precise frequency counter (TX calibration approach).
  
 Preparation: Bring the mcHF upto the normal operating temperatur of the TCXO.
-Frequency calibration can be done either in TX or in RX mode. The calibration -once done and saved- is valid for both: RX AND TX.
+
+Frequency calibration can be done either in TX or in RX mode and has only to be done in one of the modes, not both! The calibration -once done and saved- is then valid for both: RX AND TX.
 
 ### TX calibration approach  [from firmware 1.5.8]
 1. Set a "FM" mode (FM-N or FM-W)
@@ -194,8 +195,8 @@ Frequency calibration can be done either in TX or in RX mode. The calibration -o
 1. Go into the configuration, item "Frequency Calib.". Now change the PPM value so that frequency counter displays frequency shown on mcHF display.
 1. Save configuration by long press on "MENU" or "EXIT" button (F1)
 
-### RX calibration approach
-1. Set to "SAM" mode
+### RX calibration approach [from firmware 1.5.8]
+1. Set demodulation mode to "SAM"
 1. Tune into China Radio International on the 16m or 19m band (do this at daytime). You can take any other broadcast station, but China Radio International/Radio Romania Intl are well known for being exactly on the accurate frequency. Many broadcast stations are NOT on the accurate frequency, e.g. Voice of Turkey, Voice of Iran, most (if not all) Brazilian radio stations etc.  
 1. Wait until the SAM demodulator has catched the carrier and the carrier frequency is displayed in the small frequency display and the small frequency display is stable 
 1. Go into Configuration menu to "Frequency Calib." Adjust the PPM value until the small frequency display shows exactly xxxxxx.000 Hz
