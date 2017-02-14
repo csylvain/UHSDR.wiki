@@ -181,9 +181,11 @@ You will need a good power meter or oscilloscope in order to measure the true po
 
 ## Frequency Calibration
 The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz and almost 300Hz at 28Mhz. The mcHF firmware permits to finetune the calibration. 
-Equipment needed: Either an as exact and as high as possible reference frequency signal (single carrier, no modulated signal) (RX calibration approach) OR a precise frequency counter (TX calibration approach).
+Equipment needed: 
+- Either an as exact and as high as possible reference frequency signal (single carrier, no modulated signal OR a strong broadcast station) (RX calibration approach)
+- OR a precise frequency counter (TX calibration approach).
  
-Preparation: Bring the mcHF upto the normal operating temperatur of the TCXO.
+Preparation: Bring the mcHF upto the normal operating temperatur of the TCXO (can take up to 15 minutes).
 
 Frequency calibration can be done either in TX or in RX mode and has only to be done in one of the modes, not both! The calibration -once done and saved- is then valid for both: RX AND TX.
 
@@ -197,7 +199,7 @@ Frequency calibration can be done either in TX or in RX mode and has only to be 
 
 ### RX calibration approach [from firmware 1.5.8]
 1. Set demodulation mode to "SAM"
-1. Tune into China Radio International on the 16m or 19m band (do this at daytime). You can take any other broadcast station, but China Radio International/Radio Romania Intl are well known for being exactly on the accurate frequency. Many broadcast stations are NOT on the accurate frequency, e.g. Voice of Turkey, Voice of Iran, most (if not all) Brazilian radio stations etc.  
+1. Tune into China Radio International on the 16m or 19m band (do this at daytime). You can take any other broadcast station, but China Radio International/Radio Romania Intl are well known for being exactly on the accurate frequency. Many broadcast stations are NOT on the accurate frequency, e.g. Voice of Turkey, Voice of Iran, most (if not all) Brazilian radio stations etc. Alternatively use a well-calibrated signal generator with a frequency as high as possible (28MHz). 
 1. Wait until the SAM demodulator has catched the carrier and the carrier frequency is displayed in the small frequency display and the small frequency display is stable 
 1. Go into Configuration menu to "Frequency Calib." Adjust the PPM value until the small frequency display shows exactly xxxxxx.000 Hz
 1. Save configuration by long press on "MENU" or "EXIT" button (F1)
