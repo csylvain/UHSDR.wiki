@@ -43,7 +43,15 @@ adjust the hangtime (but this is predetermined at the moment by choosing the app
 for signals exceeding this level, the hang AGC is activated. For lower signals, nothing happens 
 
 ###AGC threshold 
-this is the most important WDSP AGC parameter. It determines the input signal level where the AGC knee is situated (see figure 1). AGC action takes place for input signal levels exceeding this level. It is given in dB above the internal noise level [has to be properly calibrated!]. If this threshold is too low, AGC action takes place with band noise leading to annoying hiss for RX! If it is set too high, AGC action starts only with very large signals and can potentially lead to distortion in the ADC. For the mcHF, start with a setting of 60dB. 
+this is the most important WDSP AGC parameter. It determines the input signal level where the AGC knee is situated (see figure 1). AGC action takes place for input signal levels exceeding this level. It is given in dB above the internal noise level [has to be properly calibrated!]. If this threshold is too low, AGC action takes place with band noise leading to annoying hiss for RX! If it is set too high, AGC action starts only with very large signals and can potentially lead to distortion in the ADC. There is an AGC indicator, a blue box right of the load indicator. If it says "AGC" the input signal level has exceeded the AGC threshold. So it is very easy to adjust the AGC threshold:
+
+- Set AGC WDSP to FAST (for faster reaction of the AGC indicator box)
+
+- Set mcHF to a frequency without a signal (only band noise)
+
+- Adjust AGC threshold to the point where the blue AGC box display changes between ON/OFF
+
+- Set AGC WDSP to FAST/MED/SLOW/LONG/very LONG again after your preference 
 
 ###Fixed gain 
 if the AGC WDSP Mode is “OFF”, the user-adjusted figure for “AGC threshold” is taken as the “Fixed gain” in dB. For the mcHF, start with a setting of 40dB. Be very careful, with large signals without AGC, it can be very very loud!
