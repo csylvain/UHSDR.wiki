@@ -30,6 +30,17 @@ choose between predefined parameter sets for the AGC. Decay means the time const
 
 ![AGC modes and settings](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/AGC%20mode%20table.png)
 
+###AGC threshold 
+this is the most important WDSP AGC parameter. It determines the input signal level where the AGC knee is situated (see figure 1). AGC action takes place for input signal levels exceeding this level. It is given as a gain figure in dB. If this threshold is too low, AGC action takes place with band noise leading to annoying hiss for RX. If it is set too high, AGC action starts only with very large signals and this can potentially lead to distortion in the ADC with large signals. There is an AGC indicator, a blue box right of the load indicator. If it says "AGC" the input signal level has exceeded the AGC threshold, which means AGC action is taking place. So it is very easy to adjust the AGC threshold:
+
+- Set AGC WDSP to FAST (for faster reaction of the AGC indicator box)
+
+- Set mcHF to a frequency without a signal (only band noise)
+
+- Adjust AGC threshold to the point where the blue AGC box display changes between ON/OFF or a little bit lower
+
+- Set AGC WDSP to FAST/MED/SLOW/LONG/very LONG again after your preference 
+
 ### AGC WDSP Slope 
 Indicates the output signal level difference between very low input signals and very high input signals. If set to 0dB, every signal has the same volume and the RX sounds flat. A good sounding effect can be adjusted with settings between 3 and 10dB, but that is very dependent on the hearing habits of the user. Experiment with this, until you achieve a pleasant and non-tiring result. 
 
@@ -38,11 +49,11 @@ Enable the Hang AGC which works like this: Hang is enabled when the signal level
 
 Hang AGC: hang threshold and hang time fully adjustable, but will not be saved.
 
-  set AGC Hang enable to ON
-  set AGC Hang time to your prefered time period (in ms)
-  set AGC Hang threshold: while you are tuned to the desired signal,
-  decrease the AGC hang threshold, until the AGC box changes its color to ORANGE, 
-  decrease a little little bit further --> ready!
+  - set AGC Hang enable to ON
+
+  - set AGC Hang time to your prefered time period (in ms)
+
+  - set AGC Hang threshold: while you are tuned to the desired signal, decrease the AGC hang threshold, until the AGC box changes its color to ORANGE, decrease a little little bit further --> ready!
 
 AGC-box in a nut-shell:
 
@@ -58,16 +69,6 @@ If HANG AGC is not enabled, the box will always be blue.
 ###AGC Hang threshold 
 for signals exceeding this level, the hang AGC is activated. For lower signals, nothing happens 
 
-###AGC threshold 
-this is the most important WDSP AGC parameter. It determines the input signal level where the AGC knee is situated (see figure 1). AGC action takes place for input signal levels exceeding this level. It is given as a gain figure in dB. If this threshold is too low, AGC action takes place with band noise leading to annoying hiss for RX. If it is set too high, AGC action starts only with very large signals and this can potentially lead to distortion in the ADC with large signals. There is an AGC indicator, a blue box right of the load indicator. If it says "AGC" the input signal level has exceeded the AGC threshold, which means AGC action is taking place. So it is very easy to adjust the AGC threshold:
-
-- Set AGC WDSP to FAST (for faster reaction of the AGC indicator box)
-
-- Set mcHF to a frequency without a signal (only band noise)
-
-- Adjust AGC threshold to the point where the blue AGC box display changes between ON/OFF or a little bit lower
-
-- Set AGC WDSP to FAST/MED/SLOW/LONG/very LONG again after your preference 
 
 ###Fixed gain 
 if the AGC WDSP Mode is “OFF”, the user-adjusted figure for “AGC threshold” is taken as the “Fixed gain” in dB. Be very careful, with large signals without AGC, it can be very very loud!
