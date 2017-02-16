@@ -53,7 +53,7 @@ Hang AGC: hang threshold and hang time fully adjustable, but will not be saved.
 
   - set AGC Hang time to your prefered time period (in ms)
 
-  - set AGC Hang threshold: while you are tuned to the desired signal, decrease the AGC hang threshold, until the AGC box changes its color to ORANGE, decrease a little little bit further --> ready!
+  - set AGC Hang threshold: while you are tuned to the desired signal, decrease the AGC hang threshold, until the AGC box changes its color to WHITE, decrease a little little bit further --> ready!
 
 AGC-box in a nut-shell:
 
@@ -61,7 +61,7 @@ AGC-box in a nut-shell:
   (input signal is lower than AGC threshold)                               
   - AGC box is blue with text "AGC": AGC is working on the signal               
   (input signal is higher than AGC threshold)                              
-  - AGC box is orange with text "AGC": AGC is working, HANG AGC is enabled               
+  - AGC box is white with text "AGC": AGC is working, HANG AGC is enabled               
   (input signal is larger than AGC threshold AND larger than AGC HANG threshold.  
 
 If HANG AGC is not enabled, the box will always be blue.
