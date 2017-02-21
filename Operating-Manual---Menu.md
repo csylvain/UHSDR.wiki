@@ -17,4 +17,4 @@ Not automatically saving changes permanently makes it easy to try out changes or
 Since Xmas 2016 there is an automatic generated manual regarding menu items. Because of it may change recently please follow this link:
 [Here you'll find the most recent menu item overview for the last daily build](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
 
-You can download this page as PDF [here](https://gitprint.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
+You can download the automated generated document as PDF [here](https://gitprint.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui/menu/ui_menu_structure_mdtable.md)
