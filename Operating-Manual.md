@@ -1,3 +1,7 @@
+There is another project which provides operating manual on gitbook started by Marc, EA3HZZ. You can [access this project here](https://www.gitbook.com/book/ea3hzz/mchf-manual/details). Contributors / colaborators are welcome as in github, too :)
+
+***
+
 If not mentioned otherwise, the information below applies to the newest daily build. So sometimes there may be some differences if you use older firmware releases.
 
 
