@@ -9,7 +9,7 @@ Please note, that in mcHF related context are also sometimes other names being u
 
 ### mcHF Basic Screen Layout
 
-![new LCD layout](http://www.amateurfunk-sulingen.de/forum/attachments/mcHF_Layout_Changes.png)
+![new LCD layout](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_Layout_Changes.png)
 
 ### LCD Touchscreen Functions
 
