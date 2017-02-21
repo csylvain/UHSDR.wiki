@@ -137,4 +137,4 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 |DI-L|DI-U| - | - |
 |FM-W|FM-N| - | - |
  
-    
+You can download this page as PDF [here](https://gitprint.com/df8oe/mchf-github/wiki/Operating-Manual.md)
