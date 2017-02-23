@@ -17,11 +17,17 @@ QUICK USER GUIDE WDSP AGC:
 1. With button M2 toggle focus of encoder 2 to next box
 1. Adjust AGC mode after your preferences:
   OFF = AGC off
+
   FAS = fast
+
   MED = medium
+
   SLO = slow
+
   LON = long
+
   vLO = very long
+
 the figure is the time constant = AGC WDSP DECAY for the AGC (given in ms*10, that is the time the AGC needs to increase up to maximum sensitivity again: 100 means 1 second). This is predefined for the different AGC modes, but can be fine-tuned in the menu --> AGC WDSP DECAY
 1. Ready with adjusting the AGC
 
