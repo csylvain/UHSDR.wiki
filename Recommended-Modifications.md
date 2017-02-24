@@ -224,9 +224,10 @@ Touchscreen implementation on board 0.5 is done incomplete and at some place not
 #### UI-04/05-N-031 Enable STM32 Real Time Clock
 This modification allows to use the integrated real time clock as clock which runs even if the mcHF is powered off.
 It is a simple modification which requires serious soldering skills and tools.
+
 Prerequisites: Your mcHF *MUST* use SPI display mode, since we utilizes 2 GPIOs from the parallel data lines of the display (which are unused in SPI mode). All HY28B are capable of the SPI mode, see above. HY28A and other displays may not support parallel to SPI switching. 
-The change will make your hardware incompatible with older firmwares (reversible!) since 2 buttons will be connected to the above mentioned display GPIOs. The modification is automatically detected by newer firmware (1.5.8 or newer).
-Older firmware will give you the blue key test screen with 300 as initial keys if you run it with the completed modifications.
+
+The change will make your hardware incompatible with older firmwares (reversible!) since 2 buttons will be connected to the above mentioned display GPIOs. The modification is semi-automatically detected by newer firmware (1.5.8 or newer). Older firmware will give you the blue key test screen with 300 as initial keys if you run it with the completed modifications.
 
 This modification requires some extra hardware:
 
