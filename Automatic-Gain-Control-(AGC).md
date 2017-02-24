@@ -95,4 +95,8 @@ for signals exceeding this level, the hang AGC is activated. For lower signals, 
 ###Fixed gain 
 if the AGC WDSP Mode is “OFF”, the user-adjusted figure for “AGC threshold” is taken as the “Fixed gain” in dB. Be very careful, with large signals without AGC, it can be very very loud!
 
+###AGC Attack
+This cannot be adjusted by the user and is a constant of 1 millisecond. This is desirable, because when a large signal appears, it is nice to have the AGC react very fast (1ms) in reducing the gain in order to save your ears from damage. 
+
+
 
