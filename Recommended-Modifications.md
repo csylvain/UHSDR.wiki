@@ -229,6 +229,7 @@ The change will make your hardware incompatible with older firmwares (reversible
 Older firmware will give you the blue key test screen with 300 as initial keys if you run it with the completed modifications.
 
 This modification requires some extra hardware:
+
 1. A 32768 Hz crystal including capacitive loads (recommended Microcrystal MS3V-T1R 32.768 kHz, 12.5pF load)
 1. A 3V battery (e.g. CR2032) with a battery holder or with solder tabs)
 
@@ -253,6 +254,7 @@ This modification requires some extra hardware:
 1. Carefully scratch off some solder mask of the ground plane right at the end of the crystal body. Put some solder on it and solder crystal body to the ground plane. Be carefull to not putting too much stress on the tiny legs in order to keep the traces sticking to the PCB. Once the body is soldered using enough solder, this connecting will prevent mechanical stress on the legs.
 
 ##### Part 4: Enabling RTC.
+
 1. Boot with the crystal soldered in.
 1. Go to "Expert/Debug Menu" 
 1. Select "RTC Start". Your mcHF will reboot.
