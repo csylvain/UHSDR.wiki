@@ -1,4 +1,4 @@
-## mcHF AGC settings explained – DD4WH 2017-02-23
+## mcHF AGC settings explained – DD4WH 2017-02-24
 
 The mcHF has two AGCs:
 
