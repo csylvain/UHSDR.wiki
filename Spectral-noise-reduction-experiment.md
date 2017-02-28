@@ -38,7 +38,7 @@ Romanin, M., E. Marchetto & F. Avanzini (2009): A spectral subtraction rule for 
 
 Schmitt, S., M. Sandrock & J. Cronemeyer (2002): Single channel noise reduction for hands free operation in automotive environments. - AES 112th Convention, Munich 2002 May 11-14. - HERE
 
-Sohn, J. & W. Sung(): A voice activity detector employing soft decision based noise spectrum adaptation. - HERE
+**Sohn, J. & W. Sung**(): A voice activity detector employing soft decision based noise spectrum adaptation. - HERE
 
  
 
