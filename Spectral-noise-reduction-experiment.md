@@ -13,7 +13,17 @@ Inventing a new noise reduction is far from our capabilities. So we should look 
  
 1. Use an algorithm in the frequency domain rather than in the time domain (the LMS algorithm works in the time domain). See for example Schmitt et al. (2002).
 1. Use the algorithm by Ephraim & Malah (1984, 1985) or (much better) some modified less CPU-demanding version of that algorithm for the estimation of the noise amplitude in each frequency bin
-1. Use an algorithm that has explicitly been designed for low CPU load AND suppression of the musical tones often associated with Spectral Weighting, e.g. the low CPU load rule by .
+1. Use an algorithm that has explicitly been designed for low CPU load AND suppression of the musical tones often associated with Spectral Weighting, e.g. the low CPU load rule by Romanin et al. (2009).
+1. Use a VAD (voice activity detector) to decide which bins should be weighted by the algorithm.
+1. Use relatively small sizes for the FFT-iFFT chain in order to restrict the memory needs, i.e. 256-point FFT/iFFTs.
+1. Use the algorithm in the decimated path, eg. in 12ksps (= 48ksps & decimate-by-4). 
+1. Think hard whether the latency introduced by this implementation is small enough to be negligible even for CW freaks with QSK etc. and potentially new applications like VOX. Is a latency of 21.333ms (256 * 4 / 48000) acceptable??? 
 
-1. The Ephraim/Malah
+The following diagram is the basis for our discussion on how to implement the noise reduction:
+
+
+The implementation 
+
+
+ 
 
