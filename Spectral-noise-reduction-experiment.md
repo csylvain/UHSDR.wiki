@@ -58,7 +58,9 @@ We need a fast weighting function Hk (taken from Romanin et al. 2009):
 1. set time constant beta for exponential averager for noise power estimation to 0.85
 1. estimate the noise power spectrum in each bin by applying an exponential averager with beta = 0.85: Nest(n, bin[i]) = beta * Nest(n-1, bin[i]) + X(n, bin[i]) * (1 - beta) (eq. 5 of Schmitt et al. 2002, eq. 12 of Romanin et al. 2009)
 1. calculate SNRpost (n, bin[i]) = (X(n, bin[i])^2 / Nest(n, bin[i])^2) - 1 (eq. 13 of Schmitt et al. 2002)
-1. calculate SNRprio (n, bin[i]) = (1 - alpha) * Q(SNRpost(n, bin[i]) + alpha * () (eq. 14 of Schmitt et al. 2002, eq. 13 of Romanin et al. 2009)
+1. calculate SNRprio (n, bin[i]) = (1 - alpha) * Q(SNRpost(n, bin[i]) + alpha * (Hk(n - 1, bin[i]) * X(n - 1, bin[i])^2 / Nest(n, bin[i])^2 (eq. 14 of Schmitt et al. 2002, eq. 13 of Romanin et al. 2009)
+1. calculate vk =  (eq. 12 of Schmitt et al. 2002, eq. 9 of Romanin et al. 2009)
+1. finally calculate the weighting function for each bin: Hk(n, bin[i]) = 
 
 
 v = epsilonk / (1 + epsilonk) * gammak
@@ -68,6 +70,8 @@ Hk =   (eq. 26 in Romanin et al. 2009)
 
 Diagram B: Implementation blocks of the noise reduction
 
+
+**References**
 
 **Bhatnagar, M., Y. Hu & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
 
