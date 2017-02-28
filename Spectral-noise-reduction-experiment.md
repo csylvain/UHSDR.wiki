@@ -9,8 +9,11 @@ Thus, there is a longstanding wish to add a really good state-of-the-art noise r
 1. Signal quality should remain approximately the same without distortion or "musical tones".
 1. It should be "light" enough to run on our small STM32F4 processor.
 
-Inventing a new noise reduction is far from our capabilities. So we should look around how others have dealt with this problem and use existing approaches: 
-1. Use an algorithm in the frequency domain rather than in the time domain (like the LMS algorithm)
-1. 
-The Ephraim/Malah
+Inventing a new noise reduction is far from our capabilities. So we should look around how others have dealt with this problem and use existing approaches. By reading through some papers of the very very rich literature on this subject I drew these subjective conclusions:
+ 
+1. Use an algorithm in the frequency domain rather than in the time domain (the LMS algorithm works in the time domain). See for example Schmitt et al. (2002).
+1. Use the algorithm by Ephraim & Malah (1984, 1985) or (much better) some modified less CPU-demanding version of that algorithm for the estimation of the noise amplitude in each frequency bin
+1. Use an algorithm that has explicitly been designed for low CPU load AND suppression of the musical tones often associated with Spectral Weighting, e.g. the low CPU load rule by .
+
+1. The Ephraim/Malah
 
