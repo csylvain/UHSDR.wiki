@@ -48,7 +48,7 @@ After that the weighting function is multiplied with the bin spectrum X(n, bin[i
 ![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure1.png)
 Diagram A: General functioning blocks of the noise reduction
 
-
+Romanin et al. (2009) provide a promising scheme for the calculation of the 
 
 Diagram B: Implementation blocks of the noise reduction
 
