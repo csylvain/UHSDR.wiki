@@ -62,8 +62,9 @@ The weighting function estimates the signal-noise-ration SNR prior to the weight
 1. calculate vk = SNRprio(n, bin[i]) / (SNRprio(n, bin[i]) + 1) * SNRpost(n, bin[i]) (eq. 12 of Schmitt et al. 2002, eq. 9 of Romanin et al. 2009)
 1. finally calculate the weighting function for each bin: Hk(n, bin[i]) = 1 / SNRpost(n, [i]) * sqrtf(0.7212 * vk + vk * vk) (eq. 26 of Romanin et al. 2009)
 
-Although the algorithm is faster than the original Ephraim/Malah algorithm by a factor of 80 (!), it still consumes a lot of resources. Therefore we should update the noise spectrum estimation of Nest only in those frames n, where only noise is present (Romanin et al. 2009, p. 239). Those bins are detected by a voice activity detector VAD. The approach in Hu et al. (2001) is followed for this detector. The detector is a statistical model-based voice activity detection approach, which computes the likelihood ratio of speech being present or absent in the input frame n. The threshold of speech detection is determined by the variable 
+Although the algorithm is faster than the original Ephraim/Malah algorithm by a factor of 80 (!), it still consumes a lot of resources. Therefore we should update the noise spectrum estimation of Nest only in those frames n, where only noise is present (Romanin et al. 2009, p. 239). Those bins are detected by a voice activity detector VAD. The approach in Hu et al. (2001) is followed for this detector. The detector is a statistical model-based voice activity detection approach, which computes the likelihood ratio of speech being present or absent in the input frame n. The threshold of speech detection has to be determined: VAD_thresh
 
+1. I am afraid I do not understand how to calculate the likelihood ratio for the VAD . . .
 
 
 Diagram B: Implementation blocks of the noise reduction
@@ -71,7 +72,7 @@ Diagram B: Implementation blocks of the noise reduction
 
 **References**
 
-**Bhatnagar, M., Y. Hu & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
+**Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
 
 **Berouti, M., R. Schwartz & J. Makhoul** (1979): Enhancement of speech corrupted by acoustic noise. - Proc. IEEE Int Conf Acoust Speech Signal Proc, April 1979, pages 208-211. - [HERE](https://www.researchgate.net/profile/Richard_Schwartz3/publication/224738211_Enhancement_of_speech_corrupted_by_acoustic_noise/links/54fb22090cf2859b88579d56.pdf)
 
