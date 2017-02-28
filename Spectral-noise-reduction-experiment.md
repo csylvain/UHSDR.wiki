@@ -50,16 +50,20 @@ Diagram A: General functioning blocks of the noise reduction
 
 Romanin et al. (2009) and Schmitt et al. (2002) provide a promising scheme for this:
 
-We need an estimate of the noise power spectrum in each bin:
-
+We need an 
 1. 
 
 
 We need a fast weighting function Hk (taken from Romanin et al. 2009):
 
-b0 = 0.9182
-b1 = 4 / PI
-SNRprio = 
+1. set constant b0 = 0.9182 (eq. 25 of Romanin et al. 2009)
+1. set constant b1 = 4 / PI (eq. 20 of Romanin et al. 2009)
+1. estimate the noise power spectrum in each bin: (eq. 5 of Schmitt et al. 2002, eq. 12 of Romanin et al. 2009)
+
+
+
+SNRprio (n, bin[i]) = (eq. 8 of Schmitt et al. 2002, eq. )
+
 SNRpost = 
 
 v = epsilonk / (1 + epsilonk) * gammak
