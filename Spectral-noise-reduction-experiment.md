@@ -50,22 +50,14 @@ Diagram A: General functioning blocks of the noise reduction
 
 Romanin et al. (2009) and Schmitt et al. (2002) provide a promising scheme for this:
 
-We need an 
-1. 
-
-
 We need a fast weighting function Hk (taken from Romanin et al. 2009):
 
 1. set constant b0 = 0.9182 (eq. 25 of Romanin et al. 2009)
 1. set constant b1 = 4 / PI (eq. 20 of Romanin et al. 2009)
-1. estimate the noise power spectrum in each bin by applying an exponential averager with alpha = 0.85: Nest(n, bin[i]) = alpha * Nest(n-1, bin[i]) + X(n, bin[i]) * (1 - alpha) ((eq. 5 of Schmitt et al. 2002, eq. 12 of Romanin et al. 2009)
-1. 
+1. estimate the noise power spectrum in each bin by applying an exponential averager with alphaN = 0.85: Nest(n, bin[i]) = alphaN * Nest(n-1, bin[i]) + X(n, bin[i]) * (1 - alphaN) (eq. 5 of Schmitt et al. 2002, eq. 12 of Romanin et al. 2009)
+1. calculate SNRpost (n, bin[i]) =  (eq. 13 of Schmitt et al. 2002)
+1. calculate SNRprio (n, bin[i]) = (eq. 8 of Schmitt et al. 2002, eq. )
 
-
-
-SNRprio (n, bin[i]) = (eq. 8 of Schmitt et al. 2002, eq. )
-
-SNRpost = 
 
 v = epsilonk / (1 + epsilonk) * gammak
  
