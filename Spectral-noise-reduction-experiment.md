@@ -73,6 +73,7 @@ If VAD is smaller than VAD_thresh --> noise present!
 
 Only in the latter case we should estimate the noise spectrum in that frame!
 
+![](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20figure2.png)
 Diagram B: Implementation blocks of the noise reduction
 
 
