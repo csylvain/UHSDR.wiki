@@ -29,8 +29,26 @@ x(k) = s(k) + n(k)  (eq. 1)
 
 Have a look at figure 1: Spectral Noise Reduction transforms the time domain signal into the frequency domain. This is done for "frames", ie. blocks of samples one at a time. The frame number is n. When we transform into the frequency domain, we get a spectrum of the signal with a number of frequency bins bin[i].
 
-The principle of 
+The principle of Spectral noise reduction is to estimate the noise in each bin (Nest) and multiply the bin amplitude with (1 - Nest) in order to eliminate the noise.
+
+Y(n, bin[i]) = X(n, bin[i]) * (1 - (Nest(n,bin[i] / X(n, bin[i])))  (eq. 2)
+
+which is equivalent to:
+
+Y(n, bin[i]) = X(n, bin[i]) * H(n, bin[i])  (eq. 3)
+
+So we need two core elements for the noise reduction:
+
+1. the noise estimator Nest to estimate the noise in each bin
+1. the algorithm/function H to calculate the weight to be applied to each bin
+
+After that the weighting function is multiplied with the bin spectrum X(n, bin[i]) and that is transformed to the time domain again. Ready!
+
  
+
+
+
+  
 
  
 
