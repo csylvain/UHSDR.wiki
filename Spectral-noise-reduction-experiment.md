@@ -1,4 +1,4 @@
-# This page is a platform for the discussion on how to potentially implement a good noise reduction for the mchF
+# This page is meant to be a platform for the discussion on how to potentially implement a really good noise reduction for the mchF
 
 Noise reduction is a pretty complex task. The mcHF already has a working noise reduction (based on the least mean squares algorithm LMS, also called a Wiener filter), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the mcHF, but a general feature of ALL implementations of this kind of noise reduction).
 
@@ -9,7 +9,7 @@ Thus, there is a longstanding wish to add a really good state-of-the-art noise r
 1. Signal quality should remain approximately the same without distortion or "musical tones".
 1. It should be "light" enough to run on our small STM32F4 processor.
 
-Inventing a new noise reduction is far from our capabilities. So we should look around how others have dealt with this problem and use existing approaches. By reading through some papers of the very very rich literature on this subject I drew these subjective conclusions:
+Inventing a new noise reduction is far from our capabilities. So we should look around how others have dealt with this problem and use existing approaches. By reading through some papers of the very very rich literature (that´s awesome and awful at the same time ;-)) on this subject I drew these subjective conclusions:
  
 1. Use an algorithm in the frequency domain rather than in the time domain (the LMS algorithm works in the time domain). See for example Schmitt et al. (2002).
 1. Use the algorithm by Ephraim & Malah (1984, 1985) or (much better) some modified less CPU-demanding version of that algorithm for the estimation of the noise amplitude in each frequency bin
@@ -19,10 +19,12 @@ Inventing a new noise reduction is far from our capabilities. So we should look 
 1. Use the algorithm in the decimated path, eg. in 12ksps (= 48ksps & decimate-by-4). 
 1. Think hard whether the latency introduced by this implementation is small enough to be negligible even for CW freaks with QSK etc. and potentially new applications like VOX. Is a latency of 21.333ms (256 * 4 / 48000) acceptable??? 
 
-The following diagram is the basis for our discussion on how to implement the noise reduction:
+I will now provide two starting points for a discussion:
 
+Diagram A: Functioning blocks of the noise reduction
 
-The implementation 
+Diagram B: Implementation blocks of the noise reduction
+
 
 
  
