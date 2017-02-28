@@ -28,7 +28,7 @@ Diagram B: Implementation blocks of the noise reduction
 
 **Bhatnagar, M., Y. Hu & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - HERE
 
-**Berouti, M., R. Schwartz & J. Makhoul** (1979): Enhancement of speech corrupted by acoustic noise. - Proc. IEEE Int Conf Acoust Speech Signal Proc, April 1979, pages 208-211. - HERE
+**Berouti, M., R. Schwartz & J. Makhoul** (1979): Enhancement of speech corrupted by acoustic noise. - Proc. IEEE Int Conf Acoust Speech Signal Proc, April 1979, pages 208-211. - 
 
 **Ephraim, Y. & D. Malah** (1984): Speech enhancement using a minimum mean-square error log-spectral amplitude estimator. - IEEE Trans Acoust Speech Signal Proc ASSP-32 (6), Dec 1984, pages 1109-1121. - HERE
 
