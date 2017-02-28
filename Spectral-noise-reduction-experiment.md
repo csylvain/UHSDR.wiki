@@ -26,6 +26,15 @@ Diagram A: Functioning blocks of the noise reduction
 Diagram B: Implementation blocks of the noise reduction
 
 
+Bhatnagar, M., Y. Hu & P. Loizou (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - HERE
+
+Berouti, M., R. Schwartz & J. Makhoul (1979): Enhancement of speech corrupted by acoustic noise. - Proc. IEEE Int Conf Acoust Speech Signal Proc, April 1979, pages 208-211. - HERE
+
+Romanin, M., E. Marchetto & F. Avanzini (2009): A spectral substraction rule for real-time DSP immplementation of noise reduction in speech signals. - Proc. 12th Conf. DAFx-09, pages 235-239. - HERE
+
+Schmitt, S., M. Sandrock & J. Cronemeyer (2002): Single channel noise reduction for hands free operation in automotve environments. - AES 112th Convention, Munich 2002 May 11-14. - HERE
+
+ 
 
  
 
