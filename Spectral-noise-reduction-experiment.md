@@ -22,7 +22,7 @@ Inventing a new noise reduction is far from our capabilities. So we should look 
 1. Think hard whether the latency introduced by this implementation is small enough to be negligible even for CW freaks with QSK etc. and potentially new applications like VOX. Is a latency of 21.333ms (256 * 4 / 48000) acceptable??? 
 
 I will now provide two starting points for a discussion:
-![](https://github.com/df8oe/mchf-github/commit/eb6bb0b5c59457780b1443f43d54cac40375a261#diff-42a6ba15e9f86897eb5d71d34cab7892)
+![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure1.png)
 Diagram A: Functioning blocks of the noise reduction
 
 Diagram B: Implementation blocks of the noise reduction
