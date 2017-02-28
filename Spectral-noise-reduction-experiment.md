@@ -54,9 +54,11 @@ We need a fast weighting function Hk (taken from Romanin et al. 2009):
 
 1. set constant b0 = 0.9182 (eq. 25 of Romanin et al. 2009)
 1. set constant b1 = 4 / PI (eq. 20 of Romanin et al. 2009)
-1. estimate the noise power spectrum in each bin by applying an exponential averager with alphaN = 0.85: Nest(n, bin[i]) = alphaN * Nest(n-1, bin[i]) + X(n, bin[i]) * (1 - alphaN) (eq. 5 of Schmitt et al. 2002, eq. 12 of Romanin et al. 2009)
+1. set time constant alpha for estimation of apriori SNR
+1. set time constant beta for exponential averager for noise power estimation to 0.85
+1. estimate the noise power spectrum in each bin by applying an exponential averager with beta = 0.85: Nest(n, bin[i]) = beta * Nest(n-1, bin[i]) + X(n, bin[i]) * (1 - beta) (eq. 5 of Schmitt et al. 2002, eq. 12 of Romanin et al. 2009)
 1. calculate SNRpost (n, bin[i]) = (X(n, bin[i])^2 / Nest(n, bin[i])^2) - 1 (eq. 13 of Schmitt et al. 2002)
-1. calculate SNRprio (n, bin[i]) = (eq. 8 of Schmitt et al. 2002, eq. )
+1. calculate SNRprio (n, bin[i]) = (1 - alpha) * Q(SNRpost(n, bin[i]) + alpha * () (eq. 14 of Schmitt et al. 2002, eq. 13 of Romanin et al. 2009)
 
 
 v = epsilonk / (1 + epsilonk) * gammak
