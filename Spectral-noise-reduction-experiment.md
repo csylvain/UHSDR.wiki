@@ -54,6 +54,19 @@ We need an estimate of the noise power spectrum in each bin:
 
 1. 
 
+
+We need a fast weighting function Hk (taken from Romanin et al. 2009):
+
+b0 = 0.9182
+b1 = 4 / PI
+SNRprio = 
+SNRpost = 
+
+v = epsilonk / (1 + epsilonk) * gammak
+ 
+
+Hk =   (eq. 26 in Romanin et al. 2009)
+
 Diagram B: Implementation blocks of the noise reduction
 
 
