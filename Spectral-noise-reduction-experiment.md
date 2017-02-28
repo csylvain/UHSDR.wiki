@@ -64,8 +64,14 @@ The weighting function estimates the signal-noise-ration SNR prior to the weight
 
 Although the algorithm is faster than the original Ephraim/Malah algorithm by a factor of 80 (!), it still consumes a lot of resources. Therefore we should update the noise spectrum estimation of Nest only in those frames n, where only noise is present (Romanin et al. 2009, p. 239). Those bins are detected by a voice activity detector VAD. The approach in Hu et al. (2001) is followed for this detector. The detector is a statistical model-based voice activity detection approach, which computes the likelihood ratio of speech being present or absent in the input frame n. The threshold of speech detection has to be determined: VAD_thresh
 
-1. I am afraid I do not understand how to calculate the likelihood ratio for the VAD . . .
+1. We have to calculate (eq. 10) from Hu et al.() for one frame n:
 
+VAD = 1/frame_size * sum of i = 0 to frame_size -1 of (X(n, bin[i])^2 / Nest(n, bin[i]^2) - logf (X(n, bin[i])^2 / Nest(n, bin[i]^2)) - 1)
+
+If VAD is larger than VAD_thresh --> speech present!
+If VAD is smaller than VAD_thresh --> noise present!
+
+Only in the latter case we should estimate the noise spectrum in that frame!
 
 Diagram B: Implementation blocks of the noise reduction
 
