@@ -7,4 +7,10 @@ Thus, there is a longstanding wish to add a really good state-of-the-art noise r
 1. Noise reduction should improve the Signal-to-Noise-Ratio of a signal by taking some of the noise out and leaving the speech signal inside the signal.
 1. A noise reduction cannot improve a signal with a very low SNR. Thus applying noise reduction to a very low quality signal does not improve the signal.
 1. Signal quality should remain approximately the same without distortion or "musical tones".
+1. It should be "light" enough to run on our small STM32F4 processor.
+
+Inventing a new noise reduction is far from our capabilities. So we should look around how others have dealt with this problem and use existing approaches: 
+1. Use an algorithm in the frequency domain rather than in the time domain (like the LMS algorithm)
+1. 
+The Ephraim/Malah
 
