@@ -46,7 +46,7 @@ After that the weighting function is multiplied with the bin spectrum X(n, bin[i
 
 
 ![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure1.png)
-Diagram A: General functioning blocks of the noise reduction
+Diagram A: General functioning blocks of the noise reduction (modified from Schmitt et al. 2002).
 
 Romanin et al. (2009) and Schmitt et al. (2002) provide a promising scheme for this:
 
@@ -74,7 +74,7 @@ If VAD is smaller than VAD_thresh --> noise present!
 Only in the latter case we should estimate the noise spectrum in that frame!
 
 ![](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20figure2.png)
-Diagram B: Implementation blocks of the noise reduction
+Diagram B: Implementation blocks of the noise reduction (modified from Romanin et al. 2009).
 
 
 **References**
