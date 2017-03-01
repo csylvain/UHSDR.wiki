@@ -21,7 +21,7 @@ Inventing a new noise reduction is far from our capabilities. So we should look 
 1. Use the algorithm in the decimated path, eg. in 12ksps (= 48ksps & decimate-by-4). 
 1. Think hard whether the latency introduced by this implementation is small enough to be negligible even for CW freaks with QSK etc. and potentially new applications like VOX. Is a latency of 21.333ms (256 * 4 / 48000) acceptable??? 
 
-I will now provide two starting points for a discussion:
+I will now provide the starting point for a discussion:
 
 Our time domain signal is x(k) which consists of the pure speech signal s(k) and noise n(k)
 
