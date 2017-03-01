@@ -1,5 +1,5 @@
 # This page is meant to be a platform for the discussion on how to potentially implement a really good noise reduction for the mchF 
-###Text and figures (c) DD4WH, under GPLv3
+###Text and figures (c) DD4WH, under GNU GPLv3
 [Additionally, this page is meant as a documentation of this part of the firmware. We do want other people to be able to understand the firmware and the underlying theoretical considerations. We see that this is a real challenge and a major flaw in many other software projects]
 
 _**Noise reduction**_ is a pretty complex task. The mcHF already has a working noise reduction (based on the least mean squares algorithm LMS, also called a Wiener filter), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the mcHF, but a general feature of ALL implementations of this kind of noise reduction).
