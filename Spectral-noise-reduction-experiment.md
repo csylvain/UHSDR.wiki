@@ -79,13 +79,13 @@ Diagram B: Implementation blocks of the noise reduction (modified from Romanin e
 
 **References**
 
-**Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
-
 **Berouti, M., R. Schwartz & J. Makhoul** (1979): Enhancement of speech corrupted by acoustic noise. - Proc. IEEE Int Conf Acoust Speech Signal Proc, April 1979, pages 208-211. - [HERE](https://www.researchgate.net/profile/Richard_Schwartz3/publication/224738211_Enhancement_of_speech_corrupted_by_acoustic_noise/links/54fb22090cf2859b88579d56.pdf)
 
 **Ephraim, Y. & D. Malah** (1984): Speech enhancement using a minimum mean-square error log-spectral amplitude estimator. - IEEE Trans Acoust Speech Signal Proc ASSP-32 (6), Dec 1984, pages 1109-1121. - HERE
 
 **Ephraim, Y. & D. Malah** (1985): Speech enhancement using a minimum mean-square error short-time spectral amplitude estimator. - IEEE Trans Acoust Speech Signal ASSP-33 (2), April 1985, pages 443-445. - HERE
+
+**Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
 
 **Romanin, M., E. Marchetto & F. Avanzini** (2009): A spectral subtraction rule for real-time DSP implementation of noise reduction in speech signals. - Proc. 12th Conf. DAFx-09, pages 235-239. - [HERE](http://dafx09.como.polimi.it/proceedings/papers/paper_49.pdf)
 
