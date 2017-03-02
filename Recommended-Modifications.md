@@ -265,6 +265,8 @@ This modification requires some extra hardware:
 ##### Undoing the modification
 If you remove the battery, the firmware will automatically assume that your hardware is unmodified. You need to reconnect M1 and F3 to PC14 and PC15. There is no need to remove the crystal, it will not harm. If you remove it, you can use solder bridges to reconnect, otherwise simply use wires.  
 
+You may also use the menu item "RTC Reset" to disable the RTC function and reset it to the default state. Rebooting the mcHF will start the process as if the battery has been installed for the first time.
+
 ![mchf RTC Mod](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/support/ui-0405-N-0XXmod.JPG)   
  
 [bigger picture of mchf RTC Mod](https://raw.githubusercontent.com/df8oe/mchf-github/active-devel/mchf-eclipse/support/ui-0405-N-0XXmod.JPG)   
