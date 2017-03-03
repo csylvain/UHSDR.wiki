@@ -82,7 +82,7 @@ Please, keep in mind that transmitting FM or digital modes means there is a cont
 ## IQ Calibration
 Since in the real world certain hardware-related influences affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees and/or the amplitudes may not be exactly equal. In the software domain we can use calibration to reduce/correct this problem.
 This requires careful adjustment of IQ phase and gain balance both for the RX and TX signal path.
-The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjusments in case of CW transmission (and all other untranslated transmission, which is not recommended). 
+The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjustments in case of CW transmission (and all other untranslated transmission, which is not recommended). First of all make the adjustments in USB mode. When complete, continue through the adjustments in CW mode. The CW mode does not use frequency translate, has different software parameters to USB, so follow the adjustments through to the end.
 For receive only, there is now [Valid from 1.5.8] the possibility for an automatically adjusted IQ phase and amplitude imbalance correction (see point RX IQ adjustments).
 
 ### TX IQ Adjustments [Valid from 1.5.2]
