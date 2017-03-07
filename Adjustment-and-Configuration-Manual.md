@@ -18,10 +18,10 @@ Skip this if you don't have the touchscreen connections fitted.
 1. Verify touchscreen is working: Start mcHF and keep the power key pressed until you see the blue key test screen.
 1. Verify that the lower left corner gives you small x and y values when pressed and the upper right high values.
 1. Switch off (or reboot if you have the DF8OE bootloader).
-1. If the screen coordinates are the wron way, go to "Configuration" menu and switch "Reverse Touchscreen" to "On". Touchscreen should now work correctly. Verify using procedure given above.
+1. If the screen coordinates are the wrong way, go to "Configuration" menu and switch "Reverse Touchscreen" to "On". Touchscreen should now work correctly. Verify using the procedure given above.
 
 ## SWR/Power Meter Reverse/Forward Orientation
-If you finished the PA and you can measure HF output coming out of the mcHF if in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
+If you finished the PA and you can measure HF output coming out of the mcHF in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely will have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
 
 ## PA Power Calibration
 ### Basic BIAS Adjustment
@@ -29,33 +29,33 @@ If you finished the PA and you can measure HF output coming out of the mcHF if i
 1. [Optional] Connect dummy load or antenna. Since no actual RF is being produced if everything goes right, the mcHF doesn't have to be connected to a dummy load or antenna. But to play safe, it doesn't hurt and is required for the next calibration steps anyway.
 1. Connect a microphone to your mchf. 
 1. Put an amperemeter in the positive power supply line (range 2A) and switch on mcHF
-1. Write down current which is drawn in RX mode.
+1. Write down the current (mA) which is drawn in RX mode.
 1. Enter "PA Configuration Menu", "PA Bias".
 1. Setting must be "0" (if not - correct it after pressing PTT).
 1. Press PTT without talking into microphone. It is important that *no RF is produced*.
-1. Now consumpted current is the "start mark"
+1. Now the indicated current is the "start mark"
 1. Now adjust bias so that current is 500mA higher than this start mark.
 
 ### TX: RF Power Adjustment  
-Before this step the PA Bias should be set 500mA, see previous step. 
+Before this step the PA Bias should be set 500mA, using the previous step. 
 It is mandatory to connect a dummy load or properly tuned antenna.
 You will need a way to measure the generated RF power. Best is to use an oscilloscope or proper RF power meter. The power meter of the mcHF can be used but since it is not calibrated initially, it is only a rough estimation tool.
 
-The standard mcHF supports 160m to 10m operation, although 160m transmit without additional between PA and antenna LPF is not recommended. Thus it is recommended to calibrate all bands from 160m to 10m.
+The standard mcHF supports 160m to 10m operation, although 160m transmit through antenna without additional LPF between PA and antenna is not recommended. It is recommended to calibrate all bands from 160m to 10m.
 
 #### 5W Power Adjustments
-The mcHF is able to produce in most bands more than 5W. However, best signal quality is achieved with 5W or less.
+The mcHF is able to produce more than 5W on most bands. However, best signal quality is achieved with 5W or less.
 All power levels below 5W are derived from the 5W settings, thus it is important to calibrate the 5W setting properly.
 
 1. Choose mode LSB or USB. 
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
-1. Enter "PA Configuration Menu", "*xx*m Full PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
+1. Enter "PA Configuration Menu", "*xx*m 5W PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
 1. Set gain to achieve 5W of output power.
 1. Press F5 - "Tune" again.
 
 #### TX: Adjustment For Maximum RF Power
-Procedure to setup RF power in `Full Power` menu for each frequency band you intend to use, the standard mcHF supports 160m to 10m operation, although 160m transmit without additional between PA and antenna LPF is not recommended.
+Procedure to setup RF power in `Full Power` menu for each frequency band you intend to use, the standard mcHF supports 160m to 10m operation, although 160m transmit without additional LPF between PA and antenna is not recommended.
 
 1. Choose mode LSB or USB. 
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
@@ -64,7 +64,7 @@ Procedure to setup RF power in `Full Power` menu for each frequency band you int
 1. Set the gain up to the point, where RF power stays at maximum and only DC current increases  
 1. Reduce the gain back to get approximately 1dB less RF power (down-to 79%). To avoid possible instability of the PA a setting power back -1.5dB (down to 70%) is recommended.
 
-Using the integrated two tone signal generator, you can also adjust for nice looking two tone signal with an oscilloscope instead of using the above procedure. Except lower maximum output power settings when using this method, since it will keep you in the (more) linear range of the PA.  
+Using the integrated two tone signal generator, you can also adjust for nice looking two tone signal with an oscilloscope instead of using the above procedure. You will have lower maximum output power settings when using this method, since it will keep you in the (more) linear range of the PA.  
 
 #### TX: Adjustment RF Power Meter
 The RF Power Meter should be calibrated to show proper values. Calibration needs to be done for some but not all bands, the software calculates the values for other bands.
@@ -80,14 +80,14 @@ The RF Power Meter should be calibrated to show proper values. Calibration needs
 Please, keep in mind that transmitting FM or digital modes means there is a continuous carrier of a chosen power present at the RF output. It is highly advisable to have an adequate cooling of PA stage.  
 
 ## IQ Calibration
-Since in the real world certain hardware-related influences affect the analog IQ signal in the mcHF, it is not perfectly symmetrical and the phase may not be exactly 90 degrees and/or the amplitudes may not be exactly equal. In the software domain we can use calibration to reduce/correct this problem.
+In the real world certain hardware-related influences affect the analog IQ signal in the mcHF. It is not perfectly symmetrical and the phase may not be exactly 90 degrees and/or the amplitudes may not be exactly equal. In the software domain we can use calibration to reduce/correct this problem.
 This requires careful adjustment of IQ phase and gain balance both for the RX and TX signal path.
-The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjustments in case of CW transmission (and all other untranslated transmission, which is not recommended). First of all make the adjustments in USB mode. When complete, continue through the adjustments in CW mode. The CW mode does not use frequency translate, has different software parameters to USB, so follow the adjustments through to the end.
-For receive only, there is now [Valid from 1.5.8] the possibility for an automatically adjusted IQ phase and amplitude imbalance correction (see point RX IQ adjustments).
+The mcHF from version 1.5.7 provides 3 groups of adjustments. 2 groups are for receive and transmission in a given translation mode. The third group is for adjustments in case of CW transmission (and all other untranslated transmission, which is not recommended). First of all make the adjustments in USB and translate mode. When complete, continue through the adjustments for CW mode. The CW mode adjustments do not use frequency translate, these are different software parameters to USB translate mode, so follow the adjustments through to the end.
+For receive only, there is now [Valid from 1.5.8] the ability for an automatically adjusted IQ phase and amplitude imbalance correction (see point RX IQ adjustments).
 
 ### TX IQ Adjustments [Valid from 1.5.2]
 You will need a SSB receiver for 80m and 10m, or an spectrum analyzer for this frequency range. 
-The instructions are given for a frequency translation of -12khz. If you want to use a different translation frequency, it is recommended to run the procedure at in the desired translation mode. While the overall approach is the same, frequencies will change, so if in doubt, we recommend to stick to -12kHz translation.
+The instructions are given for a frequency translation of -12khz. If you want to use a different translation frequency, it is recommended to run the procedure in the desired translation mode. While the overall approach is the same, frequencies will change, so if in doubt, we recommend to stick to -12kHz translation.
 
 ##### Preparation
 1. Set the frequency translation to -12khz 
@@ -98,14 +98,14 @@ The instructions are given for a frequency translation of -12khz. If you want to
  
 ##### TX 80m calibration (translated mode)
 1. Switch mcHF to 80m band.
-1. Switch to **USB** mode. To switch use a long press on the Mode button.
+1. Switch to **USB** mode. To switch to USB from LSB use a long press on the Mode button.
 1. Set the mcHF frequency to 3.624.000 Hz.
 1. Start "Tune". You should now be able to listen to the generated signal on a second receiver. It should have a good strength (around S9). 
 1. Tune second receiver to 3.600.000 Hz, **LSB** (!!). 
 1. You should be able to hear a much weaker tone. Maybe you have to change the frequency of second receiver +/- 500 Hz for getting the tone in reasonable frequency. A spectrum analyzer or IQ receiver will show the weak signal around 3.599.250 Hz.
 1. Enter the "Configuration Menu", go to the "TX IQ Phase (80m)" setting. 
 1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
-1. Once you found the minimum using the "TX IQ Phase (80m)", and you still here something, use the "TX IQ Balance (80m)" setting to further reduce the tone.
+1. Once you found the minimum using the "TX IQ Phase (80m)", and you still hear something, use the "TX IQ Balance (80m)" setting to further reduce the tone.
 1. You may vary both settings alternatively slightly to find the best setting. 
 
 ##### TX 10m calibration (translated mode)
@@ -114,7 +114,7 @@ You simply repeat all steps for the 80m band. Only this time in the 10m band and
 ##### CW TX 10m/80m calibration [from version 1.5.7]
 1. Set USB mode. (Yes!)
 1. Set Frequency Translation to OFF
-1. You simply repeat all steps for the translated mode. The frequencies are: 80m: dial frequency 3624.00 kHz, tune dignal 3624.75 kHz, mirror signal 3623.25 kHz. 10m 80m: dial frequency 28.124.00 kHz, tune dignal 28.124.75 kHz, mirror signal 28.123.25 kHz.
+1. You simply repeat all steps for the translated mode. The frequencies are: 80m: dial frequency 3624.00 kHz, tune dignal 3624.75 kHz, mirror signal 3623.25 kHz. 10m 80m: dial frequency 28.124.00 kHz, tune signal 28.124.75 kHz, mirror signal 28.123.25 kHz.
 1. Restore original Frequency Translation Mode.
 
 Why not use CW: No problem, it is just a little more complex. You have various modes how the dial frequency is related to the CW carrier frequency. In SSB the relation is always the same, signal is dial frequency +/- sidetone frequency.   
@@ -144,7 +144,7 @@ There are two ways to adjust for IQ phase and amplitude imbalances in RX:
 1. You should be able to hear a much weaker tone.
 1. Enter the "Configuration Menu", go to the "RX IQ Phase (80m)" setting. 
 1. Now change the value so that the tone can no longer be heard or is minimal. The direction to change values depends on your mcHF, e.g. you may need to set a positive or a negative value.
-1. Once you found the minimum using the "RX IQ Phase (80m)", and you still here something, use the "RX IQ Balance (80m)" setting to further reduce the tone.
+1. Once you found the minimum using the "RX IQ Phase (80m)", and you may still hear something, use the "RX IQ Balance (80m)" setting to further reduce the tone.
 1. You may vary both settings alternatively slightly to find the best setting. 
 
 #####  RX Manual IQ correction: 10m calibration
@@ -180,12 +180,12 @@ You will need a good power meter or oscilloscope in order to measure the true po
 1. Repeat this for 40m (60m), 20m (30m), 15m (10m, 12m, 17m). Bands in parentheses are using the same coupling factor.
 
 ## Frequency Calibration
-The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz and almost 300Hz at 28Mhz. The mcHF firmware permits to finetune the calibration. 
+The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz and almost 300Hz at 28Mhz. The mcHF firmware permits to fine tune the calibration. 
 Equipment needed: 
 - Either an as exact and as high as possible reference frequency signal (single carrier, no modulated signal OR a strong broadcast station) (RX calibration approach)
 - OR a precise frequency counter (TX calibration approach).
  
-Preparation: Bring the mcHF upto the normal operating temperatur of the TCXO (can take up to 15 minutes).
+Preparation: Bring the mcHF upto the normal operating temperature of the TCXO (can take up to 15 minutes).
 
 Frequency calibration can be done either in TX or in RX mode and has only to be done in one of the modes, not both! The calibration -once done and saved- is then valid for both: RX AND TX.
 
@@ -200,7 +200,7 @@ Frequency calibration can be done either in TX or in RX mode and has only to be 
 ### RX calibration approach [from firmware 1.5.8]
 1. Set demodulation mode to "SAM"
 1. Tune into China Radio International on the 16m or 19m band (do this at daytime). You can take any other broadcast station, but China Radio International/Radio Romania Intl are well known for being exactly on the accurate frequency. Many broadcast stations are NOT on the accurate frequency, e.g. Voice of Turkey, Voice of Iran, most (if not all) Brazilian radio stations etc. Alternatively use a well-calibrated signal generator with a frequency as high as possible (28MHz). 
-1. Wait until the SAM demodulator has catched the carrier and the carrier frequency is displayed in the small frequency display and the small frequency display is stable 
+1. Wait until the SAM demodulator has captured the carrier and the carrier frequency is displayed in the small frequency display and the small frequency display is stable 
 1. Go into Configuration menu to "Frequency Calib." Adjust the PPM value until the small frequency display shows exactly xxxxxx.000 Hz
 1. Save configuration by long press on "MENU" or "EXIT" button (F1)
 
