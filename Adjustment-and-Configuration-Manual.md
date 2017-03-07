@@ -168,6 +168,7 @@ Preparation:  You have to make the resistor-change modification to the SWR hardw
 
 ### Calibrate Power Coupling
 You will need a good power meter or oscilloscope in order to measure the true power emitted by the mcHF.
+
 1. You should have done at least the PA BIAS calibration.
 1. Connect dummy load which can handle at least 5W.
 1. Set TX power to 5W. 
