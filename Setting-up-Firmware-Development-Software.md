@@ -97,7 +97,7 @@ Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarm
 
 Do not forget to install the packs for the STM32F4 processor. Detailled instructions for this step may appear here in future.
 
-#### CoIDE 
+#### CoIDE (no longer supported after switching to HAL based libraries at middle of March,2017)
 CoIDE is a all-in-one IDE for ARM processors on Windows. It is simpler to use than Eclipse but also less extensible. 
 
 The GitHub project contains a working [CoIDE](http://www1.coocox.org/index.html) 1.7.x project. Download [CoIDE 1.7.8](http://www.coocox.org/download/Tools/CoIDE-1.7.8.exe). In addition you will need only a GCC ARM Tool Chain. Follow the instructions given [above](#gcc-compiler-for-arm) to install one.
