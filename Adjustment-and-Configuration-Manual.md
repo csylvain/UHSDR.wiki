@@ -158,13 +158,13 @@ In order to have the SWR/Power meter to be more accurate, you may want to run th
 Preparation:  You have to make the resistor-change modification to the SWR hardware circuitry. If you haven't done so, the mcHF will show a message in the boot screen. 
 
 1. You should have done at least the PA BIAS calibration.
-1. Connect dummy load. Better safe than sorry.
-1. In Configuration Menu set "Pwr. Display mW" to "ON"
-1. Set Input to DIG, with no USB cable connected
-1. Set mode to USB or LSB
-1. Key the transmitter by pressing PTT
-1. Adjust in Configuration menu the setting "Pwr. Det. Null" so that the displayed mW power values are flickering between 0 and 2 max. Do not go lower than necessary to achieve that.
-1. In Configuration menu disable "Pwr. Display mW". It will be disabled on next boot in any case.
+2. Connect dummy load. Better safe than sorry.
+3. In Configuration Menu set "Pwr. Display mW" to "ON"
+4. Set Input to DIG, with no USB cable connected
+5. Set mode to USB or LSB
+6. Key the transmitter by pressing PTT
+7. Adjust in Configuration menu the setting "Pwr. Det. Null" so that the displayed mW power values are flickering between 0 and 2 max. Do not go lower than necessary to achieve that.
+8. In Configuration menu disable "Pwr. Display mW". It will be disabled on next boot in any case.
 
 ### Calibrate Power Coupling
 You will need a good power meter or oscilloscope in order to measure the true power emitted by the mcHF.
