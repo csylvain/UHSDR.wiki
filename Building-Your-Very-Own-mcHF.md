@@ -2,7 +2,7 @@
 
 ## Suggested tools, equipment and techniques ##
 
-Builders of the mcHF should have access to a quality soldering iron.  Good temperature control of the soldering station is essential to working with the small SMT based components which comprise the mcHF radio.  A good pair of ESD safe tweezers should also be available along with a jewelers loupe or desk mounted magnifier.
+Builders of the mcHF should have access to a quality soldering iron.  Good temperature control of the soldering station is essential to working with the small SMT based components which make up the mcHF radio.  A good pair of ESD safe tweezers should also be available along with a jewelers loupe or desk mounted magnifier.
 
 Soldering the main CPU and other multipin small form factor components can be accomplished using drag soldering techniques.  Chris has a great [video](https://www.youtube.com/watch?v=IlJGA8yfrwE) he put together specifically on soldering the STM32F407 to the mcHF.  Andreas DF8OE also has a [video](https://www.youtube.com/watch?v=6wA8F7sm8VI) - he shows a different method of soldering. The eevblog has an entire [series](https://www.youtube.com/watch?v=J5Sb21qbpEQ) on SMT soldering techniques with the drag solder technique covered in episode [#186](https://www.youtube.com/watch?v=b9FC9fAlfQE).
 
