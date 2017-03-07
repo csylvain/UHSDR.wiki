@@ -159,10 +159,9 @@ Preparation:  You have to make the resistor-change modification to the SWR hardw
 
 1. You should have done at least the PA BIAS calibration.
 1. Connect dummy load. Better safe than sorry.
-1. In Configuration Menu set "" to "ON"
+1. In Configuration Menu set "Pwr. Display mW" to "ON"
 1. Set Input to DIG, with no USB cable connected
 1. Set mode to USB or LSB
-1. In Configuration menu enable "Pwr. Display mW".
 1. Key the transmitter by pressing PTT
 1. Adjust in Configuration menu the setting "Pwr. Det. Null" so that the displayed mW power values are flickering between 0 and 2 max. Do not go lower than necessary to achieve that.
 1. In Configuration menu disable "Pwr. Display mW". It will be disabled on next boot in any case.
