@@ -1,6 +1,6 @@
 # Firmware Upgrades
 
-Most of the bits that make the mcHF a radio are performed in software using DSP techniques.  As such, keeping the firmware up to date is critical to getting the most from your radio.  The latest code will be found in the git repository started by DF8OE housing this wiki.  At serious states there releases of testing or stable versions are published. This is done when speed of development has decreased and a version is not changed much during some days. Of course the releases can contain issues - as this is natural behaviour of EVERY software or firmware... If you choose testing or stable releases, you can rest there for a while and send issue reports to this GitHub. If you want to test the newest features you can get daily snapshots which are build from every active-devel stage where functional changes have been made. Those familar with open source projects will be familiar with the mcHF development model.
+Most of the bits that make the mcHF a radio are performed in software using DSP techniques.  As such, keeping the firmware up to date is critical to getting the most from your radio.  The latest code will be found in the git repository started by DF8OE housing this wiki.  At optimal times the releases of testing or stable versions are published. This is done when speed of development has decreased and a version is not changed much for several days. Of course the releases can contain issues - this is natural behaviour of EVERY software or firmware... If you choose testing or stable releases, you can rest there for a while and send issue reports to this GitHub. If you want to test the newest features you can get daily snapshots which are built from every active-devel stage where functional changes have been made. Those familar with open source projects will be familiar with the mcHF development model.
 
 Currently there are three methods of getting the firmware onto the radio
 
@@ -24,7 +24,7 @@ Currently there are three methods of getting the firmware onto the radio
 
 ## Updating via USB Stick
 
-You can now easily do firmware upgrades using a simple USB flash memory / pen drive / flash drive ("USB stick"). The advantages are:
+You can now easily upgrade firmware using a simple USB flash memory / pen drive / flash drive ("USB stick"). The advantages are:
 * no need of a computer connection
 * no need to use closed source OS specific software
 
@@ -36,9 +36,9 @@ It is recommended to use the DF8OE bootloader version 2.x.x  or newer, which req
 You will need to buy or make a Female-Female adapter Mini-USB to USB to plug into the cable so the USB Key can be fitted. These are typically called "Mini-USB OTG Adapter". Make sure to get a Mini-USB, not a Micro-USB one (which are more common these days).
 
 #### Hardware Modification of UI 0.4 and older (only for bootloader version 1.0.0, , not for 2.x)
-As a first step you have to apply +5V to the small USB plug for this one is the one the USB stick must be connected to. 
+As a first step you have to apply +5V to the small USB plug. This plug is the one the USB stick must be connected to. 
 
-Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode and a polyfuse (or fuse) 0.5A to the +5V pin of the small USB connector. These two parts prevent externally applied 5V (via PC...) going into mcHF and prevents mcHF if +5V on USB connector is fed to GND. At last you place a capacitor (tantalum 47...220uF/6V) from uSB connector 5V to GND. Thats all you need to modify.
+Place a wire from +5V on UI board, in series a low-voltage-loss schottky diode and a polyfuse (or fuse) 0.5A to the +5V pin of the small USB connector. These two parts prevent externally applied 5V (via PC...) going into mcHF and prevents mcHF if +5V on USB connector is fed to GND. Lastly you place a capacitor (tantalum 47...220uF/6V) from USB connector 5V to GND. That is all you need to modify.
 
 ### Bootloader DF8OE Version 2.0.0 and newer
 Just to make sure: Since DF8OE Bootloader Version 2.0.0 the USB stick must be plugged in big USB-A plug directly. No modifications to the original hardware of 0.4/0.5 boards required. Modifications for DF8OE Bootloader Version 1.0.0 to the small Mini-USB plug can be removed or left in place, your choice.
@@ -53,10 +53,10 @@ As a second step you must program the USB stick capable bootloader to mcHF. You 
 1. Firmware you want to upload must be named mchf.bin and must reside in root directory of the stick
 1. Connect the stick via adapter cable to the SMALL USB connector if you use bootloader 1.0.0, see note above on the right cable. [Standard USB-USB cables have a male connector on the end. <vk3pe>] If you use bootloader 2.0.x or newer you connect the stick to the big USB plug (USB_A) without the need of an adapter.
 1. Press&hold BAND- Button (also known as BANDM or S4 on PCB).
-1. Switch on mcHF with power button. Backlight lights and after 1...3 seconds green LED lights, too. Now (!!) you can release BAND- button. During green LED is ON mcHF saves contents of flash from STM32F4 to USB stick to file "mchfold.bin". Green LED stays light and after a few seconds red LED lights, too. At this stage file contents of "mchf.bin" is programmed to flash of STM32F4. Again after a few seconds backlight goes dark and both LEDs remain ON. This is behaviour if everything succeeded.
+1. Switch on mcHF with power button. Backlight lights and after 1...3 seconds green LED lights, too. Now (!!) you can release BAND- button. During the update green LED is ON   mcHF saves contents of flash from STM32F4 to USB stick to file "mchfold.bin". Green LED stays lit and after a few seconds red LED lights, too. At this stage file contents of "mchf.bin" is programmed to flash of STM32F4. Again after a few seconds backlight goes dark and both LEDs remain ON. This is the correct sequence if everything succeeded.
 1. You can now: remove USB stick (mcHF restarts to normal operation) or push power button (mcHF powers down) or push BAND- button (mcHF restarts to normal operation).
 
-A flashing backlight indicates ERROR state. Mostly causes are:
+A flashing backlight indicates ERROR state. Most causes are:
 * incompatible USB stick (not uncommon, try older sticks, these tend to work better)
 * missing 5V connection on USB plug (only bootloader 1.0.0)
 * diode has too high voltage loss (only bootloader 1.0.0) (> 0.4V). Voltage with connected USB-Key must be >4.6V (only bootloader 1.0.0)
