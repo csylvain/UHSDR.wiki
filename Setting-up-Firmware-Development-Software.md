@@ -20,7 +20,7 @@ debugger to the CPU. While it is not impossible to wire it up,  TRY TO
 AVOID UI Board Rev. 0.5 if you plan to use the debugging capabilities at
 any later time.
 
-Normal use mcHF should not seriously suffer from this problem.
+Normal use of the mcHF should not seriously suffer from this problem.
 
 
 ## Requirements and Setup
@@ -95,7 +95,7 @@ After that it performs the same way as on Linux.
 #### GNU ARM Eclipse
 Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarmeclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
 
-Do not forget to install the packs for the STM32F4 processor. Detailled instructions for this step may appear here in future.
+Do not forget to install the packs for the STM32F4 processor. Detailed instructions for this step may appear here in future.
 
 #### CoIDE (no longer supported after switching to HAL based libraries at middle of March,2017)
 CoIDE is a all-in-one IDE for ARM processors on Windows. It is simpler to use than Eclipse but also less extensible. 
