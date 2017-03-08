@@ -8,48 +8,48 @@ All modifications are named according to a scheme. Generally, it is useful to fi
 
 #### RF-04-N-001 PA Overshoot
 
-The final stage tended to "dynamic overshoot". Means: depending on drive level the pa section could in addition to the desired signal emit own oscillations around 1MHz. Remedy brings a 10uF tantalum (!!) capacitor in parallel with C106.
+The final PA stage tended to "dynamically overshoot". This meant: depending on drive level, the pa section could in addition to the desired signal emit its own oscillations around 1MHz. Remedy is to install a 10uF tantalum (!!) capacitor in parallel with C106.
 
 #### RF-04-N-002 PA RX Quiescent Current Reduction
-The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting is C96 changed from 2.2uF to 100uF tantalum (!!).
+The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is to install a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting C96 is changed from 2.2uF to 100uF tantalum (!!).
 
-#### UI-04-N-003 Easily Removable/Replacable Display
-The screen is not soldered directly but put two female connectors. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
-To have the height of the display above the ui board not much bigger as it was before (when soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves about 3 ... 4mm cut off with scissors.
+#### UI-04-N-003 Easily Removable/Replaceable Display
+The screen should not be soldered directly. Install two female connectors on the PCB where the display should attach. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
+To have the height of the display above the ui board not much bigger as it was before (if soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves should be carefully cut down to about 3 ... 4mm using sharp cutters.
 
 #### UI-04-N-004 HY28A Display vs. HY28B Display Changes
-R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder otherwise the future use of the touch function of the display panel. If you have the old HY28A, one may only populate when operating the display in SPI mode, otherwise you disabled even there the touch function.
+R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder possible future use of the touch function of the display panel. If you have the old HY28A, one may only populate them when operating the display in SPI mode, otherwise you disable the touch function.
 
 #### RF-04-N-005 I/Q Signal Phase Improvement
-The phasing of the I/Q-audio signals is changed by a series circuit of capacitors. To minimize, the phase differences in both channels C71 and C73 are replaced by 0R resistors.
+The phasing of the I/Q-audio signals is changed by a series circuit of capacitors. To minimize, the phase differences in both channels, C71 and C73 are replaced by 0R resistors.
 
 #### UI-04-N-006 Display Dimming Interference Reduction
-The harmonics of the display PWM dimming schemes can cause interference. To minimize this, the electrolytic capacitor C74a is replaced with a tantalum capacitor of equal value. (better use no dimming at all cause it also adds noise to receiving signal sometimes)
+The harmonics of the display PWM dimming schemes can cause interference. To minimize this, the electrolytic capacitor C74a is replaced with a tantalum capacitor of equal value. (better is to not use dimming at all because it sometimes generates noise in the received signal)
 
 #### RF-04-N-007 RX Sensitivity Improvement
-The PIN diodes for switching the antenna switch is not a low enough through, thereby the sensitivity of the receiver is reduced. As a remedy, is replaced by 220R and R54 22K by 3.9K R53 1K. (another mod is in development where the switching diodes will be replaced with a relay contact)
+The PIN diodes for switching the antenna switch do not have a low enough throughput, thereby the sensitivity of the receiver is reduced. As a remedy, replace R54 with 3.9K, R53 with 220R. (another mod is in development where the switching diodes will be replaced with a relay contact)
 
 #### UI-04-N-008 Better Power Supply Filtering
 Chokes RFC1-RFC3 on the ui board be changed from 4,7uH to 47uH.
 
 #### RF-04-N-018 RX Sensitivity Improvement
-The transistor Q2 and the resistor R40 omitted. The entire receiver scheme is now "disappeared" in the firmware and the sound chip. An assembly of these two components would only weaken the sensitivity of the receiver.
+The transistor Q2 and the resistor R40 omitted. The entire receiver scheme has now "disappeared" in the firmware and the sound chip. An assembly of these two components would only weaken the sensitivity of the receiver.
 
 #### UI-04-N-020 Simplified Bootloader Reprogramming
-The two pins of P6 be extended wire with a few centimeters and mounted in the housing that later easily reprogram the bootloader is possible without having to disassemble half machine.
+The two pins of P6 could be extended with a few centimeters of wire and mounted in the housing so that later on you could easily reprogram the bootloader without having to disassemble half of the machine.
 
 #### UI-04-H-021
 is replaced by UI-04-N-025. Those who had already performed this mod, remove the wires, please.
 
 #### RF-04/05-H-029
-PIN diode switching often produces spurious TX signals and distorted TX signals. They are only present at some frequencies and not at all TX power levels (so difficult to identify). We have not found any modification an PIN diode switching stage except removing it and replace it by an "old school relay switching. Remove RFC2, RFC3, R54, C79, D3 and D4. Apply the following parts:
+PIN diode switching often produces spurious TX signals and distorted TX signals. They are only present at some frequencies and not at all TX power levels (so difficult to identify). We have not found any successful modification to the PIN diode switching stage except for removing it and replace it by an "old school" relay switching. Remove RFC2, RFC3, R54, C79, D3 and D4. Apply the following parts:
 ![Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
 [bigger Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
 
-If you are in RX mode Antenna is connected by relais directly to RX input. If you are transmitting, contact opens and antenna now disconnects from RX preamp. It is also a good idea to fit two antiparallel diodes (like 1N4148) at position of D4 to prevent preamp input from overvoltage. There are some discussions about IM3 problems using antiparallel diodes. Problems can only occur if antenna signal increases above ~0.5Vss. These are very rare and strange RX antenna levels and do not exist under most circumstances. But we do have more than a few destroyed BFR93A in our German Project group at mcHFs where antiparallel diodes are left out. Check and decide by yourself.
+If you are in RX mode the Antenna is connected by relays directly to the RX input. If you are transmitting, contacts open and the antenna now disconnects from RX preamp. It is also a good idea to fit two antiparallel diodes (like 1N4148) at position of D4 to prevent preamp input from overvoltage. There are some discussions about IM3 problems using antiparallel diodes. Problems can only occur if antenna signal increases above ~0.5Vss. These are very rare and strange RX antenna levels and do not exist under most circumstances. But we do have more than a few destroyed BFR93A in our German Project group at mcHFs where antiparallel diodes are left out. Check and decide by yourself.
 
 #### RF-04-N-023 SWR Meter Operation Improvement
-In the SWR measuring bridge is a design error. The end of the many windings of T3, which now goes to the RF side of the final stage, has to be pulled from his pad again. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and solder the drawn end of the wire there again. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
+There is a design error in the SWR measuring bridge. The end of the many windings of T3, which currently goes to the RF side of the final stage, has to be pulled from its solder pad. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and now solder the pulled end of the wire there. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
 
 #### AG-xx-N-024 Recommendation for connector placement on RF/UI Board
 To make it possible to exchange boards with other users, we should agree on a consistent use of the male and female connectors. We propose the use of the female connector (socket header) on the RF board and using the male connector (pin header) for the UI board. (that way you have no power pins but power in sockets ... and it is not easy to short them)
@@ -58,29 +58,29 @@ To make it possible to exchange boards with other users, we should agree on a co
 To prevent damaging the STM32F4 with static (dis)charges on the keyer lines and on the PTT line two zener diodes of 3.3v should be connected at those lines towards ground. These signal lines can be found on pin 12 and 13 on the ui board (and the diodes can be directly soldered to the board at those pins)
 
 #### RF-04-N-009 PA Self Oscillation Prevention
-The two gate resistors R81 and R82 were of 220R reduced to 100R (only if the amplifier has self oscillatiion at high output levels).
+The two gate resistors R81 and R82 were of 220R can be reduced to 100R (only if the amplifier has self oscillatiion at high output levels).
 
 #### RF-04-N-010 Reduce Ripple coming from NF PA
 At high speaker volume, the ripple of the 8V supply voltage coupled to the receiver mixer. Why is the NF-amplifier connected to the stabilized voltage? It can be connected directly to the 12V input voltage with a FET. Current change caused by higher volume levels now no longer influence the regulated voltage for the internal receiver stages. 
 
-Additionally, I have connected this switched 12V input to the 8V voltage regulator and the two voltage divider elements directly to the 12V. As a result, the quiescent current consumption in "off" mode is now fallen to less than 1uA. (THIS IS THE POWER OFF MOD!)
+Additionally, I have connected this switched 12V input to the 8V voltage regulator and the two voltage divider elements directly to the 12V. As a result, the quiescent current consumption in "off" mode has now fallen to less than 1uA. (THIS IS THE POWER OFF MOD!)
 
 The following changes are necessary:
 
-1. On the ui board is the line "PC13" from the processor to the power switch and the header below the LCD . The line has to be cut and a diode has to be added in this line (anode to the processor out)
-(now you know why not solder the screen direct to the board!! that mod is behind the display)
-2. On the rf board Pin4 from U3 is pulled out of the board as well as the sides of R9 and R13, which will go to 12V.
+1. On the ui board find the line "PC13" from the processor to the power switch and the header below the LCD . The line has to be cut and a diode has to be added in this line (anode to the processor out)
+(now you know why not to solder the screen direct to the board!! this mod is behind the display)
+2. On the rf board Pin4 from U3 pull out of the board the sides of R9 and R13, which will go to 12V.
 (solder the resistors vertical on the board so the second side stays free in the air) ... These three connectors are now merged with wire and attached to SW_12V of the new circuit.
-3. The rest will be seen from the unique labels of the new circuit is wired. On the right, the place can be seen where the additional diode is installed. The site is located on the ui board below the LCD. The cathode of the diode is then in the picture above and below the anode (for STM32F4 out).
+3. The rest will be seen from the unique labels of the new circuit diagram. On the right, you can see the place where the additional diode is installed. The site is located on the ui board below the LCD. The cathode of the diode is then seen in the picture in the above position, and the anode (for STM32F4 out) is seen in the lower position.
 
-Here the needed pictures
+Here are the required pictures
 
 ![A](https://www.amateurfunk-sulingen.de/data/uploads/mchf-powerreducing.png)
 
 ![B](https://www.amateurfunk-sulingen.de/data/uploads/rf-04-010.png)
 
 #### UI-03-N-001 Adding EEPROM on the old UI Board Rev. 03 
-If you have old UI board (rev. 03 and older), and want that new features according newer FWs works fluently, you have to add additional EEPROM on it. EEPROM should be located just above C73  (see attached link). You can use two EEPROMs, both 1Mb, 24LC1025 or newer 24LC1026. Because they are minor different inside, please follow instructions below:
+If you have old UI board (rev. 03 and older), and want that new features of recent FWs to works fluently, you have to add an additional EEPROM to it. EEPROM should be located just above C73  (see attached link). You can use two EEPROMs, both 1Mb, 24LC1025 or newer 24LC1026. Because they have minor differences inside, please follow instructions below:
 Be aware that this modification is suitable for UI Board Rev. 03 or older only!
 
 Using EEPROM 24LC1025:
@@ -104,7 +104,7 @@ Using EEPROM 24LC1026:
  
 #### RF-04-N-011 Reduce standby current
 The standby current is not switched by PTT and flows also when the mcHF is switched off.
-To switch the standby current with the PTT, following modification around Q3 and Q4 must be done:
+To switch the standby current with the PTT, the following modification around Q3 and Q4 must be done:
 - Change R74 and R76 from 470R to 2.2K
 - remove R73 and R75
 - solder R73 and R75 upright on the pad that is connected to the base
@@ -112,7 +112,7 @@ To switch the standby current with the PTT, following modification around Q3 and
 - connect the three upright parts (R73,R75,100nF) with U2, pin1 (PTT_5V)
  
 #### RF-04-N-012, RF-04-N-022 Correct unsymmetrical ADC in the SWR measurement
-Due to unsymmetrical ADC converter and the leak of firmware correction the SWR circuit needs some changes to work properly:
+Due to unsymmetrical ADC converter and the leak of firmware, correction of the SWR circuit needs some changes to work properly:
 - Replace R59 and R60 with 0R (former value 1K)
 - Change R58 and R62 from 100K to 2.2K
 - Change C82 and C83 from 100nF to 2.2uF
@@ -121,7 +121,7 @@ Please also have a look at RF-04-!-023
 
 #### AG-xx-N-013 Shield between the boards
 The clock signal on the UI board can interfere the RF board.
-To minimize is, an isolated  copper foil should be installed between the boards. The foil can be wrapped around the board.
+To minimize this, an isolated copper foil should be installed between the boards. The foil can be wrapped around the board.
 
 #### FW-xx-N-014 SI570 autodetect
 There are different SI570 versions available.
@@ -130,8 +130,8 @@ Check the firmware on the [github](http://df8oe.github.io/mchf-github/)
 
 #### RF-04-N-015 Replace T5
 To increase the TX power replace T5 with an self build transformer based on a BN43-2402 core.
-The primary side needs 5 turns CuL 0.3mm, the secondary side 4 turns CuL with 0.3mm with an middle connection.
-Please check also the document form IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download). I cannot confirm improvements with modified output transformers compared to original solution.
+The primary winding is 5 turns CuL 0.3mm, the secondary winding is 4 turns CuL 0.3mm with a centre tap connection.
+Please check also the document from IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download). I cannot confirm improvements with modified output transformers compared to original solution.
 
 #### RF-04-N-016 Replace RFC5 and RFC6
 Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm to increase the TX power
