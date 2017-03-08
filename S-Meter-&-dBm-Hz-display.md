@@ -1,13 +1,15 @@
 An S-Meter should be able to do two things:
+
 1.)	Accurately measure the absolute signal power level 
 2.)	Allow the relative comparison of two signal power levels.
-For these purposes, signal power level S9 is defined as an absolue level of -73dBm (a power level -73dB below 1 milliwatt) and one S-meter category is defined as 6dB, making an S8 signal 6dB stronger as a S7 signal.
+
+For these purposes, signal power level S9 is defined as an absolute level of -73dBm (a power level -73dB below 1 milliwatt) and one S-meter category is defined as 6dB, making an S8 signal 6dB stronger than a S7 signal.
 Although this S-Meter-System has been clearly defined as early as 1981 in a technical recommendation of the IARU, S-Meters of almost all commercial transceivers are mostly not usable, because they do not fulfill these two clearly defined criteria. This is indicated in the test results by WB9KMW:
 http://www.wb9kmw.com/WB9KMW/Research/articles/article_S_meter.pdf
 and W8WWV:
 http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm
 A second flaw is the following: consider a noise signal of a constant level. If you measure this signal in a bandwidth of 500Hz, you will measure for example a signal power level of -100dBm. Now what if you measure the same signal in a 1000Hz bandwidth? It will be twice the signal level, i.e. -97dBm. That means, a signal power level measurement is pretty useless if you do not state the bandwidth in which you have measured your signal. 
-These two points also apply to the S-Meter of the mcHF.
+These two points now apply to the S-Meter of the mcHF.
 
 So, how can we give other hams an indication on signal power level without having to use an unreliable S-meter and without having to state the filter bandwidth, in which this level occurs?
 The mcHF (only if S-meter is set to dBm in the menu) has a measurement of the signal power level in the filter passband. All signals outside the filter bandwidth do not contribute to this measurement. Additionaly the mcHF can measure PSD (power spectral density, only if S-meter is set to dBm/Hz in the menu) which measures the total signal power inside the filter passband and divides that by the filter bandwidth (measured in dBm/Hz). That ratio is the power spectral density, which is independent of the chosen filter bandwidth and it is given in dBm/Hz. 
