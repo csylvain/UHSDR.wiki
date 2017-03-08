@@ -8,7 +8,7 @@ All modifications are named according to a scheme. Generally, it is useful to fi
 
 #### RF-04-N-001 PA Overshoot
 
-The final PA stage tended to "dynamically overshoot". This meant: depending on drive level, the pa section could in addition to the desired signal emit its own oscillations around 1MHz. Remedy is to install a 10uF tantalum (!!) capacitor in parallel with C106.
+The final PA stage tended to "dynamically overshoot". This meant: depending on drive level, the PA section could in addition to the desired signal emit its own oscillations around 1MHz. Remedy is to install a 10uF tantalum (!!) capacitor in parallel with C106.
 
 #### RF-04-N-002 PA RX Quiescent Current Reduction
 The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is to install a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting C96 is changed from 2.2uF to 100uF tantalum (!!).
@@ -18,7 +18,7 @@ The screen should not be soldered directly. Install two female connectors on the
 To have the height of the display above the ui board not much bigger as it was before (if soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves should be carefully cut down to about 3 ... 4mm using sharp cutters.
 
 #### UI-04-N-004 HY28A Display vs. HY28B Display Changes
-R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder possible future use of the touch function of the display panel. If you have the old HY28A, one may only populate them when operating the display in SPI mode, otherwise you disable the touch function.
+R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder the possible future use of the touch function of the display panel. If you have the old HY28A, one may only populate the resistors when operating the display in SPI mode, otherwise you disable the touch function.
 
 #### RF-04-N-005 I/Q Signal Phase Improvement
 The phasing of the I/Q-audio signals is changed by a series circuit of capacitors. To minimize, the phase differences in both channels, C71 and C73 are replaced by 0R resistors.
@@ -69,7 +69,7 @@ The following changes are necessary:
 
 1. On the ui board find the line "PC13" from the processor to the power switch and the header below the LCD . The line has to be cut and a diode has to be added in this line (anode to the processor out)
 (now you know why not to solder the screen direct to the board!! this mod is behind the display)
-2. On the rf board Pin4 from U3 pull out of the board the sides of R9 and R13, which will go to 12V.
+2. On the rf board de-solder and pull up Pin4 from U3, and also pull out of the board the sides of R9 and R13, which will go to 12V.
 (solder the resistors vertical on the board so the second side stays free in the air) ... These three connectors are now merged with wire and attached to SW_12V of the new circuit.
 3. The rest will be seen from the unique labels of the new circuit diagram. On the right, you can see the place where the additional diode is installed. The site is located on the ui board below the LCD. The cathode of the diode is then seen in the picture in the above position, and the anode (for STM32F4 out) is seen in the lower position.
 
@@ -134,7 +134,7 @@ The primary winding is 5 turns CuL 0.3mm, the secondary winding is 4 turns CuL 0
 Please check also the document from IZ6MAF in the Yahoo group [IZ6MAF mcHF RF TX SWR notes](https://xa.yimg.com/df/M0NKA-mcHF/IZ6MAF+mcHF+RF+TX+-+SWR+notes.doc?token=GrNNpFevXaGkZeId9I1Kc7IcmcIgB6mJYp3Gqag96QoTNaHNTqG4wzbmBX5_DEwzWzu7aiyuFiOEz3b1RkCtVf3BVCAwGmVHEOjTDSnWOQGaYc5QxNhjsaeuytD3CcsSzfpwQexVzwZv3sF0jiVa44ddig&type=download). I cannot confirm improvements with modified output transformers compared to original solution.
 
 #### RF-04-N-016 Replace RFC5 and RFC6
-Replace the feeder reactor RFC5 and RFC6 BN43-2402 with 4 turns CuL 0.3mm to increase the TX power
+Replace the feeder inductors RFC5 and RFC6, using a BN43-2402 with 4 turns CuL 0.3mm to increase the TX power
 
 #### UI-04-N-017 5V on USB to use USB for firmware updates
 OBSOLETE. DF8OE bootloader 2.0.x now uses the large USB connector which by default is powered. This modification is kept for reference only.
@@ -157,7 +157,7 @@ can be be fitted to board without any additional changings
 
 Please note, that the EEPROM must be new or filled with 0xFF completely.
 
-It is better to install no eeprom, instead of the 24LC01 ... you can not squeeze an elephant in a shoe-box :-)
+It is better to install no eeprom, there is no 24LC01 ... you can not squeeze an elephant in a shoe-box :-)
 
 The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
 
@@ -176,7 +176,7 @@ Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are 
 The HY28A display are fixed to be either SPI or parallel.
 
 ##### UI 0.4 HY28B
-R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28A displays in SPI mode. You will get a white screen with the HY28B and these resistors fitted with any recent firmware. Very old firmwares may work since they do not use the SPI for touch screen.
+R30-R32 **MUST NOT** be fitted. Remove them if soldered, these are only for HY28A displays in SPI mode. You will get a white screen with the HY28B and these resistors fitted with any recent firmware. Very old firmware may work since they do not use the SPI for touch screen.
 
 - connect R30/R33 to LCD pin 16 (SDO)
 - connect R31/R34 to LCD pin 17 (SDI)
@@ -196,10 +196,10 @@ If the touchscreen SPI is enabled, i.e. R30 - R32 are fitted, it does not matter
 
 This will be used in future to get some more GPIO pins for further enhancements.
 There are big advancements in the speed of SPI mode in the last months.
-This change ist (not yet) necessary.
+This change is (not yet) necessary.
 
 #### UI-04-N-026 Activate touchscreen (recommended to use actual FW features)
-To use touchscreen five wires must be connected.
+To use the touchscreen five wires must be connected.
 It is very important to remove the resistors R30..R32
 - connect PA4 MCU to LCD TP_IRQ
 - connect R30/R33  to LCD TP_SDO
@@ -213,7 +213,7 @@ Please note, that the RED wires are only necessary to use SPI with LCD (see UI-0
 
 
 #### UI-05-N-026 Activate touchscreen (recommended to use actual FW features)
-Touchscreen implementation on board 0.5 is done incomplete and at some place not according to firmware. On board 0.5 you must modify on ui board:
+Touchscreen implementation on board 0.5 is incomplete and in some places not compatible with the firmware. On board 0.5 you must modify the ui board:
 - *fit* R30...R32
 - *remove* R33 and R34
 - *don't fit* R47b and R47d
@@ -222,12 +222,12 @@ Touchscreen implementation on board 0.5 is done incomplete and at some place not
 
 
 #### UI-04/05-N-031 Enable STM32 Real Time Clock
-This modification allows to use the integrated real time clock as clock which runs even if the mcHF is powered off.
+This modification allows the use of an integrated real time clock which runs even if the mcHF is powered off.
 It is a simple modification which requires serious soldering skills and tools.
 
-Prerequisites: Your mcHF *MUST* use SPI display mode, since we utilizes 2 GPIOs from the parallel data lines of the display (which are unused in SPI mode). All HY28B are capable of the SPI mode, see above. HY28A and other displays may not support parallel to SPI switching. 
+Prerequisites: Your mcHF *MUST* use SPI display mode, since we utilize 2 GPIOs from the parallel data lines of the display (which are unused in SPI mode). All HY28B are capable of the SPI mode, see above. HY28A and other displays may not support parallel to SPI switching. 
 
-The change will make your hardware incompatible with older firmwares (reversible!) since 2 buttons will be connected to the above mentioned display GPIOs. The modification is semi-automatically detected by newer firmware (1.5.8 or newer). Older firmware will give you the blue key test screen with 300 as initial keys if you run it with the completed modifications.
+The change will make your hardware incompatible with older firmware (reversible!) since 2 buttons will be connected to the above mentioned display GPIOs. The modification is semi-automatically detected by newer firmware (1.5.8 or newer). Older firmware will give you the blue key test screen with 300 as initial keys if you run it with the completed modifications.
 
 This modification requires some extra hardware:
 
@@ -243,27 +243,27 @@ This modification requires some extra hardware:
 1. Now turn on the mcHF twice (!) and go to System Info Menu. It should show "Backup RAM Battery" as "Yes" and "Real Time Clock" as "N/A". If not, check the wiring. Do not proceed until this works.
  
 ##### Part 2: Button rewiring
-1. cut the traces coming from pins PC14 and PC15 so that there is enough trace towards the STM32 to solder the two tiny legs of the crystal. PC14 is connected to M1 and PC15 to F3. Test continuty before and after cutting to make sure you cut the right traces. The traces run directly beside C82. One is directly under one of the C82 solder mask lines, the other directly beside this one.
-1. Scratch off solder mask of the traces on the STM32 side of the just cut so that you will be able to solder the crystal legs to these. Do not solder the crystal yet! See image below.
+1. cut the traces coming from pins PC14 and PC15 so that there is enough trace towards the STM32 to solder the two tiny legs of the crystal. PC14 is connected to M1 and PC15 to F3. Test continuity before and after cutting to make sure you cut the right traces. The traces run directly beside C82. One is directly under one of the C82 solder mask lines, the other directly beside this one.
+1. Scratch off solder mask from the traces on the STM32 side of the just cut made so that you will be able to solder the crystal legs to these. Do not solder the crystal yet! See image below.
 1. Use two wires to connect the M1 and F3 buttons to D0 and D1 of the LCD, see image below.
 1. Start mcHF and verify the buttons are NOT working anymore. That is good. These buttons will get back to life once your mcHF clock is running.
 
-##### Part 3: Cyrstal goes in
+##### Part 3: Crystal goes in
 
 1. Take the crystal and bend the legs so that these have same distances as the two traces.
-1. Solder crystal to traces. The cyrstal body faces downwards, see image below.
-1. Carefully scratch off some solder mask of the ground plane right at the end of the crystal body. Put some solder on it and solder crystal body to the ground plane. Be carefull to not putting too much stress on the tiny legs in order to keep the traces sticking to the PCB. Once the body is soldered using enough solder, this connecting will prevent mechanical stress on the legs.
+1. Solder crystal to traces. The crystal body faces downwards, see image below.
+1. Carefully scratch off some solder mask from the ground plane right at the end of the crystal body. Put some solder on it and solder crystal body to the ground plane. Be careful to not put too much stress on the tiny legs in order to keep the traces sticking to the PCB. Once the body is soldered using enough solder, this connection will prevent mechanical stress on the legs.
 
 ##### Part 4: Enabling RTC.
 
 1. Boot with the crystal soldered in.
 1. Go to "Expert/Debug Menu" 
 1. Select "RTC Start". Your mcHF will reboot.
-1. If the mcHF after reboot will not work anymore (Green LED, but black screen only), the quartz is not working. Remove battery and power. Next start will get you back into the initial mode, buttons M1 and F3 will not work but the rest should be fine. Figure out what goes wrong and try again.
+1. After reboot, if the mcHF will not work anymore (Green LED, but black screen only), the quartz is not working. Remove battery and power. Next start will get you back into the initial mode, buttons M1 and F3 will not work but the rest should be fine. Figure out what goes wrong and try again.
 1. If the RTC was successfully enabled, you will see the clock on screen. Menu items to change the time are currently located in the Debug Menu and will only be visible if the mcHF detected battery support for the real time clock.
 
 ##### Undoing the modification
-If you remove the battery, the firmware will automatically assume that your hardware is unmodified. You need to reconnect M1 and F3 to PC14 and PC15. There is no need to remove the crystal, it will not harm. If you remove it, you can use solder bridges to reconnect, otherwise simply use wires.  
+If you remove the battery, the firmware will automatically assume that your hardware is unmodified. You need to reconnect M1 and F3 to PC14 and PC15. There is no need to remove the crystal, it will not harm the radio. If you remove it, you can use solder bridges to reconnect it, otherwise simply use wires.  
 
 You may also use the menu item "RTC Reset" to disable the RTC function and reset it to the default state. Rebooting the mcHF will start the process as if the battery has been installed for the first time.
 
