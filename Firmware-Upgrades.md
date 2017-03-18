@@ -1,20 +1,20 @@
 # Firmware Upgrades
 
-Most of the bits that make the mcHF a radio are performed in software using DSP techniques.  As such, keeping the firmware up to date is critical to getting the most from your radio.  The latest code will be found in the git repository started by DF8OE housing this wiki.  At optimal times the releases of testing or stable versions are published. This is done when speed of development has decreased and a version is not changed much for several days. Of course the releases can contain issues - this is natural behaviour of EVERY software or firmware... If you choose testing or stable releases, you can rest there for a while and send issue reports to this GitHub. If you want to test the newest features you can get daily snapshots which are built from every active-devel stage where functional changes have been made. Those familar with open source projects will be familiar with the mcHF development model.
+Most of the bits that make the mcHF a radio, are performed in software using DSP techniques.  As such, keeping the firmware up to date is critical to getting the most from your radio.  The latest code will be found in the git repository started by DF8OE housing this wiki.  At optimal times the releases of testing or stable versions are published. This is done when speed of development has decreased and a version is not changed much for several days. Of course the releases can contain issues - this is natural behaviour for EVERY software or firmware... If you choose testing or stable releases, you can rest there for a while and send issue reports to this GitHub. If you want to test the newest features you can get daily snapshots which are built from every active-devel stage where functional changes have been made. Those familiar with open source projects will be familiar with the mcHF development model.
 
 Currently there are three methods of getting the firmware onto the radio
 
-1. Upgrading via USB Key or USB cable (described below). Requires DF8OE bootloader to be installed first. See below for instructions. Upgrade of bootloader (not only firmware) is possible with this method using a USB cable.
-1. Uploading using ST-Link Debugger. This expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. Requires a working bootloader to be installed first (which one does not matter). Upgrade of bootloader (not only firmware) is possible with this method.
+1. Upgrading via USB Key or USB cable (described below). This requires the DF8OE bootloader to be installed first. See below for instructions. Upgrade of the bootloader (not only firmware) is possible with this method using a USB cable.
+1. Uploading using ST-Link Debugger. This is for expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. It requires a working bootloader to be installed first (which one does not matter). Upgrade of the  bootloader (not only firmware) is possible with this method.
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519). Requires M0NKA bootloader 0.0.14 to be installed first. Bootloader update not possible with this method.
 
 
 
 ## FAQ
 
-1. Q: Is my hardware compatible with firmware relase x.y.z?
+1. Q: Is my hardware compatible with firmware release x.y.z?
 
-   A: If you have an unmodified 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. For 0.5 hardware the answer is more complex, but in general yes. Please see [FAQ 0.5](../wiki/FAQ-and-Errata-0.5-Boards). For 0.6 there are many different "0R-configuration possibilities" which may confuse but they cover all recommended modes (touchscreen, LCD in SPI or parallel e.g.).
+   A: If you have an unmodified Version 0.4 (or 0.3) the firmware should work. If you made the modifications as documented in this wiki, it should work. If you made other modifications, it may or may not work. For 0.5 hardware the answer is more complex, but in general yes. Please see [FAQ 0.5](../wiki/FAQ-and-Errata-0.5-Boards). For 0.6 there are many different "0R-configuration possibilities" which may confuse but they cover all recommended modes (touchscreen, LCD in SPI or parallel e.g.).
 
 1. Q: Do I have to reenter my settings after a firmware upgrade?
    
@@ -29,7 +29,7 @@ The DF8OE bootloader supports two different approaches for updating. The first a
 The drive approach has certain benefits and limitations:
 * no need of a computer connection
 * no need to use closed source OS specific software
-* you cannot update the bootloader with that method
+* you cannot update the bootloader with this method
 
 The cable approach has certain benefits:
 * no need to use closed source OS specific software
@@ -38,22 +38,22 @@ The cable approach has certain benefits:
 
 
 ## Using older bootloaders older than 2.2.3 
-This is no longer recommended. Older bootloaders have shown issues in detecting certain USB drives, and they don't have the bootloader update capabilities (or any ability to update via USB cable). However, if you have an older bootloader installed and it works fine for you, you can keep using it. But be aware that the development team does not test if these old bootloaders continue to work in future.
+This is no longer recommended. Older bootloaders have shown issues in detecting certain USB drives, and they don't have the bootloader update capabilities (or any ability to update via USB cable). However, if you have an older bootloader installed and it works fine for you, you can keep using it. Be aware that the development team does not test if these old bootloaders will continue to work in the future.
 
 ### Bootloader DF8OE Version 2.2.3 and newer
 
-Just to make sure: Since DF8OE Bootloader Version 2.0.0 the USB stick must be plugged in big USB-A plug directly. No modifications to the original hardware of mcHF boards required. 
+Just to make sure: Since DF8OE Bootloader Version 2.0.0 has been issued, the USB stick must be plugged in the big USB-A plug only. Modifications to the original hardware of mcHF boards is not required. 
 
 The USB cable (if being used) will go into the small Mini-USB plug of the mcHF. If you intend to use the drive approach, you don't need the cable but it won't harm. Vice versa, if you want to use the cable approach a connected drive will not harm.
 
 ### Initial Install of The DF8OE Bootloader 2.2.3 or Newer
-You must program the DF8OE bootloader to mcHF using a so called DFU update program. You can find the necessary bootloader.dfu file in every branch on this GitHub, its strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
+You must program the DF8OE bootloader to the mcHF using a so called DFU update program. You can find the necessary bootloader.dfu file in every branch on this GitHub, it is strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing the bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
 After programming this bootloader the mcHF is ready for getting firmware or bootloader updates via USB stick or USB cable. 
 
 ## Update Procedure
 
-[See this document](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) to get the instructions for the most recent bootloader. It is recommended to kept the instructions for the installed bootloader saved on your disk (of course you can access the instructions for older bootloaders also in the git history, but using the local copy may be faster).
+[See this document](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) to get the instructions for the most recent bootloader. It is recommended to keep the instructions for the installed bootloader saved to your computer disk (of course you can access the instructions for older bootloaders which are also in the git history, but using the local copy may be faster).
 
-A flashing backlight indicates an error state. Bootloaders from 2.2.3 on use a new, simpler error code indication method, please see instructions given above for the error codes. 
+A flashing backlight indicates an error state. Bootloaders from 2.2.3 onwards use a new, simpler error code indication method, please see instructions given above for the error codes. 
 
 **The USB stick bootloader does not support programming firmware via mcHF-manager**! You will need to use DfuSe (Windows) or dfu-util (Linux, MacOS X) to programm the mcHF via a USB cable. Please read the instructions in the document linked above for more information.
