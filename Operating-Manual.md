@@ -140,5 +140,18 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 |CW-L|CW-U| - | - |
 |DI-L|DI-U| - | - |
 |FM-W|FM-N| - | - |
+
+#### Frequency Display Explained
+The frequency display operates in two modes, normale mode and split mode.
+##### Color Codes of the Main Display 
+| Digit Color | Meaning|
+|-------------|-------------------------------------------|
+| White       | Normal operation, device tuned to frequency |
+| Yellow      | Outside specifications of the local oscillator chip Si570,  but still usable frequency |
+| Orange      | Non-tunable frequency, transmit disabled, LO operates at last valid frequency |
+| Red         | Communication to local oscillator not working, probably I2C issue or RF / Si570 board connection faulty|
+
+
+ 
  
 You can download this page as PDF [here](https://gitprint.com/df8oe/mchf-github/wiki/Operating-Manual)
