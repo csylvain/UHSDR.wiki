@@ -1,5 +1,3 @@
-(Described functionality is available in firmware releases 0.219.27.4 or newer, will become part of testing/master in near future)
-
 The provided USB CAT functions (Computer Aided Tuning) in combination with the integrated USB Audio Interface enable you to:
   * Use standard HAM software to control many aspects of the receiver (tuning, modes, PTT). This is enabled by an emulated serial COM port using the well-documented protocol of Yaseu FT-817 receivers.
   * Streaming of the mcHF audio to your PC by use of a virtual microphone interface via USB. You can use this with any audio recording software or HAM software accepting soundcard input.
@@ -8,8 +6,19 @@ The provided USB CAT functions (Computer Aided Tuning) in combination with the i
 
 All of this requires just a single USB cable which is plugged into the Mini-USB port of the mcHF.
 
+## Provided functionalities
+
+   * USB Audio In (RX, 48kHz sample rate, both channels have same signal), default signal except in DIQ (Digital IQ) mode on mcHF
+   * USB IQ In (RX, 48kHz sample rate, left channel is I, right is Q), DIQ (Digital IQ) mode on mcHF required
+   * USB Audio Out (TX, 48kHz sample rate, left channel is used), DIG  (Digital Audio) mode on mcHF required
+   * USB IQ Out (TX, 48kHz sample rate, left channel is I, right is Q), DIQ (Digital IQ) mode on mcHF required
+   * CAT control via FT-817 protocol using the virtual COM port, baud rate setting is ignored, any baud rate will work. 
+   * USB CW Key control via DTR of virtual COM Port (DTR == 0 -> no carrier, DTR == 1 -> CW carrier, requires use of PTT via CAT), can be used in parallel to a connected CW keyer
+  
+
 ## Enabling/Disabling USB CAT/AUDIO.
-  * In the Configuration menu is entry 220 CAT-MODE (Configuration->CAT Mode). You have to set this to ON. This setting is stored permanently in the configuration. You only have to enabled it once, store the configurations e.g. by normal power-off. 
+USB CAT and USB AUDIO is always enabled in current firmware (2.0.0 or newer). You just need to connect PC and mcHF.
+ 
   * Connect your PC to the mini-USB port.
   * Linux machines will now automatically detect both the virtual com port as /dev/ttyACM? and also the audio is automatically detected. Depending on the Linux sound package you are using, you may not see the capture device (sound in) in all programs. Pulse Audio does work, ALSA seems to have trouble seeing the capture interface. This may improve in future. Make sure that not programs like "modemmanager" access your device. See FAQ below.
 
@@ -37,7 +46,7 @@ Recent firmware got a special support for PC based CW operation if CW mode is se
 
 Most programs will be able to send CW using the SSB audio mode. In this case "manual" keying with a keyer connected to the mcHF is not possible. All CW needs to be generated as audio signal and send to the mcHF via USB.
  
-  * UCXLog: CW-Mode keying via DTR works (tested) 
+  * UCXLog: CW-Mode keying via DTR works (tested).  
   * FLDigi: SSB only. QSK keying via audio right channel not supported.
 
 ### SDR Programs for use with IQ Data
