@@ -91,7 +91,7 @@ $(RM) *~
 After that it performs the same way as on Linux.  
 
 ##### Bash on Ubuntu on Windows
-Since Windows 10 "Anniversary Update", Bash on Windows provides developers with a familiar Bash shell and Linux environment in which you can run most Linux command-line tools, directly on Windows, UNMODIFIED, without needing an entire Linux virtual machine. This is very similar to MinGW with the advantage of an access to the full Ubuntu compatible software library including PPA's.
+Since Windows 10 "Anniversary Update", Bash on Windows provides developers with a familiar Bash shell and Linux environment in which you can run most Linux command-line tools, directly on Windows, UNMODIFIED, without needing an entire Linux virtual machine. This is very similar to MinGW with the advantage of a full access to the Ubuntu software library including PPA's.
 
 First, install Bash on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide)
 
