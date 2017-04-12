@@ -93,9 +93,14 @@ After that it performs the same way as on Linux.
 ##### Bash on Ubuntu on Windows
 Since Windows 10 "Anniversary Update", Bash on Windows provides developers with a familiar Bash shell and Linux environment in which you can run most Linux command-line tools, directly on Windows, UNMODIFIED, without needing an entire Linux virtual machine. This is very similar to MinGW with the advantage of a full access to the Ubuntu software library including PPA's.
 
-First, install Bash on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide)
+First, install Bash on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide). Next install the development tools in Bash on Windows:
 
-The ARM development environnement installation is the same as on Ubuntu or Debian
+```
+   sudo apt-get update
+   sudo apt-get upgrade
+   sudo apt-get install build-essentials
+   sudo apt-get install gcc-arm-none-eabi
+...
 
 ### IDEs
 #### GNU ARM Eclipse
