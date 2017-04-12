@@ -100,6 +100,7 @@ Next, install the development tools:
    sudo apt-get update
    sudo apt-get upgrade
    sudo apt-get install build-essential
+   sudo apt-get install python-minimal
 ```
 On Creator Edition, install the cross compiler:
 ```
