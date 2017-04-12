@@ -95,13 +95,6 @@ Since Windows 10 "Anniversary Update", Bash on Windows provides developers with 
 
 First, install Bash on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide). Next install the development tools in Bash on Windows:
 
-```
-   sudo apt-get update
-   sudo apt-get upgrade
-   sudo apt-get install build-essentials
-   sudo apt-get install gcc-arm-none-eabi
-...
-
 ### IDEs
 #### GNU ARM Eclipse
 Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarmeclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
