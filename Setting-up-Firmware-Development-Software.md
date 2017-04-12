@@ -104,8 +104,9 @@ Next install the development tools:
 ```
 Get the source files and compile:
 ```
+   cd
    git clone https://github.com/df8oe/mchf-github.git
-   cd /mchf-github/mchf-eclipse
+   cd mchf-github/mchf-eclipse
    make all
 ```
 ### IDEs
