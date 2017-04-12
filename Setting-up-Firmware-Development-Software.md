@@ -53,7 +53,7 @@ Use the instructions given below for Debian Jessie, installing the backport work
 ```
 
 #### Windows
-On Windows you can follow two approaches. You may go for a IDE based environment or use a command line build approach. For command line builds, you will have to use a Unix emulation (MinGW). For IDE builds you will have to use the GCC Compiler for ARM.
+On Windows you can follow two approaches. You may go for a IDE based environment or use a command line build approach. For command line builds, you will have to use a Unix emulation (MinGW) or Bash on Ubuntu on Windows (WSL available on Windows 10). For IDE builds you will have to use the GCC Compiler for ARM.
 
 ##### GCC Compiler for ARM
 The [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded) provides installers for Windows and more.
@@ -90,6 +90,10 @@ $(RM) *~
 
 After that it performs the same way as on Linux.  
 
+##### Bash on Ubuntu on Windows
+Since Windows 10 Anniversary Edition Bash on Windows provides developers with a familiar Bash shell and Linux environment in which you can run most Linux command-line tools, directly on Windows, UNMODIFIED, without needing an entire Linux virtual machine. This is very similar to MinGW with the advantage of an access to the full Ubuntu compatible software library including PPA's.
+
+Installation is the same as on Ubuntu or Debian
 
 ### IDEs
 #### GNU ARM Eclipse
