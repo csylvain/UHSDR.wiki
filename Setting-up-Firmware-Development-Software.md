@@ -94,7 +94,12 @@ After that it performs the same way as on Linux.
 Since Windows 10 "Anniversary Update", Bash on Windows provides developers with a familiar Bash shell and Linux environment in which you can run most Linux command-line tools, directly on Windows, UNMODIFIED, without needing an entire Linux virtual machine. This is very similar to MinGW with the advantage of a full access to the Ubuntu software library including PPA's.
 
 First, install Bash on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide). Next install the development tools in Bash on Windows:
-
+```
+   sudo apt-get update
+   sudo apt-get upgrade
+   sudo apt-get install build-essentials
+   sudo apt-get install gcc-arm-none-eabi
+```
 ### IDEs
 #### GNU ARM Eclipse
 Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarmeclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
