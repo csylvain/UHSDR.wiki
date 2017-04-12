@@ -95,14 +95,19 @@ Since Windows 10 "Anniversary Update", Bash on Ubuntu on Windows provides develo
 
 First, install Bash on Ubuntu on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide). You will get Ubuntu 14.04 (trusty) on Windows 10 Anniversary Update (version 1607) or Ubuntu 16.04 (xenial) on Windows 10 Creator Edition (version 1703).
 
-Next install the development tools:
+Next, install the development tools:
 ```
    sudo apt-get update
    sudo apt-get upgrade
    sudo apt-get install build-essential
+```
+On Creator Edition, install the cross compiler:
+```
    sudo apt-get install gcc-arm-none-eabi
 ```
-Get the source files and compile:
+On Anniversary Update, install the cross compiler as on Debian Jessie above.
+
+Finally, get the source files and compile:
 ```
    cd
    git clone https://github.com/df8oe/mchf-github.git
