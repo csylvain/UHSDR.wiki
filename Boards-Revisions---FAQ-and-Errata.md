@@ -2,6 +2,8 @@
 
 ## Revison 0.6
 
+First read the change document provided by Chris, M0NKA: [Changes from 0.5 to 0.6](http://www.m0nka.co.uk/wp-content/uploads/2016/03/changes_0.6.pdf)
+
 #### EEPROM U7 Layout Change Breaks Compatbility With Most I2CEEPROMs
 
 Layout was changed to directly support 24LC1025 (which requires Vcc at pin 3). This unfortunately breaks compatibility with many I2C EEPROMS especially with the 24LC1026. 
