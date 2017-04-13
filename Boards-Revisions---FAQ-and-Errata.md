@@ -12,7 +12,7 @@ Workaround: Except for the 1025 do not solder pin 3 (A2) to the pad on the pcb, 
 
 ## Revision 0.5
 
-First read the change document provided by Chris, M0NKA: [Changes from 0.4 to 0.5](http://www.m0nka.co.uk/wp-content/uploads/2016/03/changes_0.5.pdf)
+First read the change document provided by Chris, M0NKA: [Changes from 0.4 to 0.5](http://www.m0nka.co.uk/wp-content/uploads/2016/03/changes_0_5.pdf)
 
 
 Has its own page for now: [FAQ-and-Errata-0.5-Boards](FAQ-and-Errata-0.5-Boards)
