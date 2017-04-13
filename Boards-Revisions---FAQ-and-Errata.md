@@ -1,0 +1,9 @@
+# Introduction
+
+## Revison 0.6
+
+#### EEPROM U7 Layout Change Breaks Compatbility With Most I2CEEPROMs
+
+Layout was changed to directly support 24LC1025 (which requires Vcc at pin 3). This unfortunately breaks compatibility with many I2C EEPROMS especially with the 24LC1026. 
+
+Workaround: Except for the 1025 do not solder pin 3 (A2) to the pad on the pcb, but to the neighbor pin 2 (which is GND).
