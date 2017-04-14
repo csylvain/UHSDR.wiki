@@ -93,7 +93,7 @@ After that it performs the same way as on Linux.
 ##### Bash on Ubuntu on Windows
 Since Windows 10 "Anniversary Update", Bash on Ubuntu on Windows provides developers with a familiar Bash shell and Linux environment in which you can run most Linux command-line tools, directly on Windows, UNMODIFIED, without needing an entire Linux virtual machine. This is very similar to MinGW with the advantage of a full access to the Ubuntu and Debian software library.
 
-First, install Bash on Ubuntu on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide). You will get Ubuntu 14.04 (trusty) on Windows 10 Anniversary Update (version 1607) or Ubuntu 16.04 (xenial) on Windows 10 Creator Edition (version 1703).
+First, install Bash on Ubuntu on Windows with the help of the [Installation Guide](https://msdn.microsoft.com/fr-fr/commandline/wsl/install_guide). You will get Ubuntu 14.04 (trusty) on Windows 10 Anniversary Update (version 1607) or Ubuntu 16.04 (xenial) on Windows 10 Creator Update(version 1703).
 
 Next, install the development tools:
 ```
@@ -102,7 +102,7 @@ Next, install the development tools:
    sudo apt-get install build-essential
    sudo apt-get install python-minimal
 ```
-On Creator Edition, install the cross compiler:
+On Creator Update, install the cross compiler:
 ```
    sudo apt-get install gcc-arm-none-eabi
 ```
