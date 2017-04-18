@@ -12,7 +12,8 @@ Some need modification, some are too small to be useful (memory size below 32kBy
  * 24LC1026 -> best choice for ver 0.4 and 0.5 boards, just solder in U7. 24LC1025 needs pin3 to be bent, solder wire to pin8 (Vcc).
 
 #### Q: Shall I fit an I2C EEPROM or not?
-#### A: It is not required to have an I2C EEPROM solder in. It is highly recommended, though. If not soldering an I2C EEPROM just should as quickly as possible migrate to latest 2.0.x firmware, since older firmwares wears out flash much more quickly due to a programming mistake. 
+#### A: It is not required to have an I2C EEPROM solder in. 
+It is highly recommended, though. If not soldering in an I2C EEPROM you should as quickly as possible migrate to latest 2.0.x firmware, since older firmwares wear out flash much more quickly due to a programming mistake. 
 
 
 
