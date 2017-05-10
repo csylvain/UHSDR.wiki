@@ -56,9 +56,8 @@ After passing the frequency translation, the I and Q signals are still I and Q, 
 
 What we have achieved up to now, is the downconversion of the RF signal into an audio signal, the sampling of the signal by the ADC, the conversion of the single signal into the phase-shifted I&Q, the correction of amplitude and phase of I & Q and the conversion to baseband. So we now have near to perfect I&Q audio signals in baseband with exactly equal amplitude and exactly 90 degree phase difference.
 
-### opposite side band suppression
-[2017_05_10, DD4WH]
-These are some thoughts on how to improve the suppression of the opposite sideband, which seems to be at 40dB at the moment [it would be nice to have 60dB]:
+### opposite side band suppression [2017_05_10, DD4WH]
+These are some thoughts on how to improve the suppression of the opposite sideband, which seems to be at 30dB at the moment [it would be nice to have 50-60dB]:
 
 Opposite sideband suppression is limited in an IQ-SDR like the mcHF by the need for accurate phase shifting AND amplitude match of the Hilbert transforms done in the I & Q paths. We need Hilbert transforms that differ exactly by 90 degrees between I and Q. This is easy to achieve in the digital domain. BUT: phase shift equality and amplitude match is not easy to obtain for the low audio frequencies [<500Hz]. That is the reason why we have imperfect sideband rejection. Another reason is the phase and amplitude error in I & Q produced by the hardware.
 Just to illustrate the accuracy needed: for 60dB sideband rejection we need a phase shift accuracy of at least 0.1 degrees AND an amplitude match of at least 0.02dB over the entire audio range. See this diagram:
@@ -89,7 +88,7 @@ I - Hilbert +0degrees - add/substract for USB/LSB
                                                     --> FIR lowpass - downsample-by-4 --> etc.     
 Q - Hilbert -90degrees - add/substract for USB/LSB
 
-So, that is the plan to achieve in the next weeks/months till June 2017 and we hope that after that the opposite sideband rejection of the mcHF will be much better (> 50dB is our target).
+So, that is the plan to achieve in the next weeks/months till June 2017 and we hope that after that the opposite sideband rejection of the mcHF will be much better (>> 50dB is our target).
  
 ### Audio Rx path
 This is the path, that the audio signal now has to go through:
