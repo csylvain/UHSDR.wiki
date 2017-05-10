@@ -58,8 +58,9 @@ What we have achieved up to now, is the downconversion of the RF signal into an 
 
 ### opposite side band suppression
 [2017_05_10, DD4WH]
-These are some thoughts on how to improve the suppression of the opposite sideband:
-Opposite sideband suppression is limited in an IQ-SDR like the mcHF by the need for accurate phase shifting AND amplitude match of the Hilbert transforms done in the I & Q paths. We need Hilbert transforms that differ exactly by 90 degrees between I and Q. This is easy to achieve in the digital domain. BUT: phase shift equality and amplitude match is not easy to obtain for the low audio frequencies [<500Hz]. That is the reason why we have imperfect sideband rejection.
+These are some thoughts on how to improve the suppression of the opposite sideband, which seems to be at 40dB at the moment [it would be nice to have 60dB]:
+
+Opposite sideband suppression is limited in an IQ-SDR like the mcHF by the need for accurate phase shifting AND amplitude match of the Hilbert transforms done in the I & Q paths. We need Hilbert transforms that differ exactly by 90 degrees between I and Q. This is easy to achieve in the digital domain. BUT: phase shift equality and amplitude match is not easy to obtain for the low audio frequencies [<500Hz]. That is the reason why we have imperfect sideband rejection. Another reason is the phase and amplitude error in I & Q produced by the hardware.
 Just to illustrate the accuracy needed: for 60dB sideband rejection we need a phase shift accuracy of at least 0.1 degrees AND an amplitude match of at least 0.02dB over the entire audio range. See this diagram:
 ![Relation between phase shift accuracy and amplitude match for the Hilbert Filtering in the SSB phasing demodulation method (figure by Stefan Scholl: panoradio-sdr.de)](http://www.panoradio-sdr.de/wp-content/uploads/2017/01/ssb_suppression-1024x614.png) 
 figure 1: Relation between phase shift accuracy and amplitude match for the Hilbert Filtering in the SSB phasing demodulation method (figure by Stefan Scholl: panoradio-sdr.de)
