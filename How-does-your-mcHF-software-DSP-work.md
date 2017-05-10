@@ -79,14 +79,19 @@ It differs, because it has 199 taps AND runs at 12ksps sample rate. Thus, it can
 This filter has to be used AFTER decimation however, because the original sample rate is 48ksps. So, in order to use it, we would have to alter the whole audio path for SSB/CW demodulation in the mcHF:
 
 I - FIR lowpass - downsample-by-4 - Hilbert +45degrees - add/substract for USB/LSB
-                                                                                    --> etc. 
+
+                                                                                    --> etc.
+ 
 Q - FIR lowpass - downsample-by-4 - Hilbert -45degrees - add/substract for USB/LSB
 
 The old audio path at the moment is:
 
 I - Hilbert +0degrees - add/substract for USB/LSB
-                                                    --> FIR lowpass - downsample-by-4 --> etc.     
+
+                                                    --> FIR lowpass - downsample-by-4 --> etc.
+     
 Q - Hilbert -90degrees - add/substract for USB/LSB
+
 
 So, that is the plan to achieve in the next weeks/months till June 2017 and we hope that after that the opposite sideband rejection of the mcHF will be much better (>> 50dB is our target).
  
