@@ -75,9 +75,22 @@ This filter was designed to obtain both: a nice low audio freq response AND a ni
 ![Hilbert Filter not yet implemented, but planned to be implemented in the mcHF for SSB demodulation. 199 taps, Bandwidth 3k6, running at 12ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20new.png)
 
 
-It differs, because it has 199 taps AND runs at 12ksps sample rate. Thus, it can theroretically achieve 4 times steeper slope because of the decimation and more than twice steeper slope because of the much higher number of taps. This filter has to be used AFTER decimation however, because the original sample rate is 48ksps. So, in order to use it, we would have to alter the audio path:
- 
+It differs, because it has 199 taps AND runs at 12ksps sample rate. Thus, it can theoretically achieve 4 times steeper slope because of the decimation and more than twice steeper slope because of the much higher number of taps. it should be able to provide both: good low frequency audio response (-6dB point is at 135Hz) AND good sideband suppression of at least 50dB (we hope it does ;-)). 
 
+This filter has to be used AFTER decimation however, because the original sample rate is 48ksps. So, in order to use it, we would have to alter the whole audio path for SSB/CW demodulation in the mcHF:
+
+I - FIR lowpass - downsample-by-4 - Hilbert +45degrees - add/substract for USB/LSB
+                                                                                    --> etc. 
+Q - FIR lowpass - downsample-by-4 - Hilbert -45degrees - add/substract for USB/LSB
+
+The old audio path at the moment is:
+
+I - Hilbert +0degrees - add/substract for USB/LSB
+                                                    --> FIR lowpass - downsample-by-4 --> etc.     
+Q - Hilbert -90degrees - add/substract for USB/LSB
+
+So, that is the plan to achieve in the next weeks/months till June 2017 and we hope that after that the opposite sideband rejection of the mcHF will be much better (> 50dB is our target).
+ 
 ### Audio Rx path
 This is the path, that the audio signal now has to go through:
 
