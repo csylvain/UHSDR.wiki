@@ -56,6 +56,13 @@ After passing the frequency translation, the I and Q signals are still I and Q, 
 
 What we have achieved up to now, is the downconversion of the RF signal into an audio signal, the sampling of the signal by the ADC, the conversion of the single signal into the phase-shifted I&Q, the correction of amplitude and phase of I & Q and the conversion to baseband. So we now have near to perfect I&Q audio signals in baseband with exactly equal amplitude and exactly 90 degree phase difference.
 
+### opposite side band suppression
+[2017_05_10, DD4WH]
+These are some thoughts on how to improve the suppression of the opposite sideband:
+Opposite sideband suppression is limited in an IQ-SDR like the mcHF by the accurate phase shifting AND amplitude match of the Hilbert transforms done in the I & Q paths. We need Hilbert transforms that differ exactly by 90 degrees between I and Q. This is easy to achieve in the digital domain. BUT: phase shift equality and amplitude match is not easy to obtain for the low audio frequencies [<500Hz]. That is the reason why we have imperfect sideband rejection.
+Just to illustrate the accuracy needed: for 60dB sideband rejection we need a phase shift accuracy of at least 0.1 degrees AND an amplitude match of at least 0.01dB over the entire audio range. See this diagram:
+  
+
 ### Audio Rx path
 This is the path, that the audio signal now has to go through:
 
