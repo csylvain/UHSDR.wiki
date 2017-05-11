@@ -56,8 +56,8 @@ After passing the frequency translation, the I and Q signals are still I and Q, 
 
 What we have achieved up to now, is the downconversion of the RF signal into an audio signal, the sampling of the signal by the ADC, the conversion of the single signal into the phase-shifted I&Q, the correction of amplitude and phase of I & Q and the conversion to baseband. So we now have near to perfect I&Q audio signals in baseband with exactly equal amplitude and exactly 90 degree phase difference.
 
-### opposite side band suppression [2017_05_10, DD4WH]
-These are some thoughts on how to improve the suppression of the opposite sideband, which seems to be at 30dB at the moment [it would be nice to have 50-60dB]:
+### opposite side band suppression [2017_05_11, DD4WH]
+These are some thoughts on how to improve the suppression of the opposite sideband, which used to be at 30dB [and it seems more like 50dB with the new filter -> measurement needed]:
 
 Opposite sideband suppression is limited in an IQ-SDR like the mcHF by the need for accurate phase shifting AND amplitude match of the Hilbert transforms done in the I & Q paths. We need Hilbert transforms that differ exactly by 90 degrees between I and Q. This is easy to achieve in the digital domain. BUT: phase shift equality and amplitude match is not easy to obtain for the low audio frequencies [<500Hz]. I suspect that the main reason for the inaccuracy of the Hilbert Transform Filters is the inaccuracy of the filter calculations being performed in single precision. In PC SDR programs you will have double precision! That is the reason (my hypothesis) why we have imperfect sideband rejection compared to a PC SDR program. Another reason is the phase and amplitude error in I & Q produced by the hardware (but this is nicely corrected by our automatic algorithm or by manual correction in software).
 Just to illustrate the accuracy needed: for 60dB sideband rejection we need a phase shift accuracy of at least 0.1 degrees AND an amplitude match of at least 0.02dB over the entire audio range. 
@@ -69,13 +69,13 @@ figure 1: Relation between phase shift accuracy and amplitude match for the Hilb
 
 We would like to obtain good sideband suppression and simultaneously have good low frequency audio response. That is only possible with steep Hilbert bandpass filters. Originally the filters in the mcHF were 89 tap Hibert filters running at 48ksps. These do not have very steep slopes and were designed to have good low frequency audio response, which you can see in this diagram showing the 3k6 Hilbert Filter that had been implemented in the mcHF since many months:
 
-![Hilbert Filter as implemented in the mcHF for SSB demodulation. 89 taps, Bandwidth 3k6, running at 48ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20old.png)
+![Hilbert Filter as implemented in the mcHF for SSB demodulation until May 2017. 89 taps, Bandwidth 3k6, running at 48ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20old.png)
 
 In reality, this filter has about 30dB - 35dB of opposite sideband suppression and superb low frequency audio response. This is probably due to the nice flat low freq audio passband which supports low freq audio, but also leads to a not so nice opposite sideband rejection.
 
-This filter was designed to obtain both: a nice low audio freq response AND a nice opposite low frequency audio response.
+This new filter was designed to obtain both: a nice low audio freq response AND a nice opposite low frequency audio response.
 
-![Hilbert Filter not yet implemented, but planned to be implemented in the mcHF for SSB demodulation. 199 taps, Bandwidth 3k6, running at 12ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20new.png)
+![Hilbert Filter implemented May 11th, 2017 in the mcHF for SSB demodulation. 199 taps, Bandwidth 3k6, running at 12ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20new.png)
 
 
 It differs, because it has 199 taps AND runs at 12ksps sample rate. Thus, it can theoretically achieve 4 times steeper slope because of the decimation and more than twice steeper slope because of the much higher number of taps. it should be able to provide both: good low frequency audio response (-6dB point is at 135Hz) AND good sideband suppression of at least 50dB (we hope it does ;-)). 
@@ -97,7 +97,7 @@ I -> Hilbert  +0degrees -> add/substract for USB/LSB
 Q -> Hilbert -90degrees -> add/substract for USB/LSB
 
 
-So, that is the plan to achieve in the next weeks/months till June 2017 and we hope that after that the opposite sideband rejection of the mcHF will be much better (>> 50dB is our target).
+So, that is the new filter implemented and we hope that the opposite sideband rejection of the mcHF will be much better (>> 50dB is our sophisticated guess, but would have to be validated by measurements).
  
 ### Audio Rx path
 This is the path, that the audio signal now has to go through:
