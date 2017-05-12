@@ -73,14 +73,14 @@ We would like to obtain good sideband suppression and simultaneously have good l
 
 In reality, this filter has about 30dB - 35dB of opposite sideband suppression and superb low frequency audio response. This is probably due to the nice flat low freq audio passband which supports low freq audio, but also leads to a not so nice opposite sideband rejection.
 
-This new filter was designed to obtain both: a nice low audio freq response AND a nice opposite low frequency audio response.
+This new filter was designed to obtain both: a nice low audio freq response AND a nice opposite sideband rejection.
 
-![Hilbert Filter implemented May 11th, 2017 in the mcHF for SSB demodulation. 199 taps, Bandwidth 3k6, running at 12ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20new.png)
+![Hilbert Filter implemented from May 11th, 2017 on in the mcHF for SSB demodulation. 199 taps, Bandwidth 3k6, running at 12ksps sample tate](https://github.com/DD4WH/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/Hilbert%203k6%20mcHF%20new.png)
 
 
-It differs, because it has 199 taps AND runs at 12ksps sample rate. Thus, it can theoretically achieve 4 times steeper slope because of the decimation and more than twice steeper slope because of the much higher number of taps. it should be able to provide both: good low frequency audio response (-6dB point is at 135Hz) AND good sideband suppression of at least 50dB (we hope it does ;-)). 
+It differs, because it has 199 taps AND runs at 12ksps sample rate. Thus, it can theoretically achieve 4 times steeper slope because of the decimation and additionally more than twice steeper slope because of the much higher number of taps --> more than 8 times steeper slopes. It should be able to provide both: good low frequency audio response (-6dB point is at 135Hz) AND good opposite sideband suppression of at least 50dB (we hope it does ;-)). 
 
-This filter has to be used AFTER decimation however, because the original sample rate is 48ksps. So, in order to use it, we would have to alter the whole audio path for SSB/CW demodulation in the mcHF:
+This filter has to be used AFTER decimation however, because the original sample rate is 48ksps. So, in order to use it, we altered the whole audio path for SSB/CW demodulation in the mcHF:
 
 I -> FIR lowpass -> downsample-by-4 -> Hilbert +45degrees -> add/substract for USB/LSB
 
@@ -88,7 +88,7 @@ I -> FIR lowpass -> downsample-by-4 -> Hilbert +45degrees -> add/substract for U
  
 Q -> FIR lowpass -> downsample-by-4 -> Hilbert -45degrees -> add/substract for USB/LSB
 
-The old audio path at the moment is:
+The old audio path was:
 
 I -> Hilbert  +0degrees -> add/substract for USB/LSB
 
@@ -97,7 +97,7 @@ I -> Hilbert  +0degrees -> add/substract for USB/LSB
 Q -> Hilbert -90degrees -> add/substract for USB/LSB
 
 
-So, that is the new filter implemented and we hope that the opposite sideband rejection of the mcHF will be much better (>> 50dB is our sophisticated guess, but would have to be validated by measurements).
+The new filter is now implemented (May 11th, 2017) and we hope that the opposite sideband rejection of the mcHF will be much better now (>> 50dB is our sophisticated guess, but would have to be validated by accurate measurements).
  
 ### Audio Rx path
 This is the path, that the audio signal now has to go through:
