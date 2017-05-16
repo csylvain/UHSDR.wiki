@@ -33,7 +33,7 @@ All HAMLIB based programs should be able to control the main aspects if the FT-8
  * HamRadioDeluxe 5.x using FT-817 protcol 
 
 ### Programs used to receive/transmit digital modes
-You will need to set the transmit source to "DIGITAL" in menu 060 TX AUDIO Source if you plan to transmit audio  from PC via USB.
+You will need to set the transmit source to "DIGITAL" in menu TX AUDIO Source (or switch TX Audio Source by long press on M3) if you plan to transmit audio  from PC via USB.
 
   * FLDigi (Linux/Windows): works as expected using HAMLIB FT-817 control
   * WSJT-X (Linux/Windows): works as expected using HAMLIB FT-817 control
