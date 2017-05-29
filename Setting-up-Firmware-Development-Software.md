@@ -36,7 +36,9 @@ If it is a gcc 4.9 or newer, you should be fine. To get the newest compiler, you
 If you happen to run a Raspberry Pi or similar ARM based linux machines, you could use the provided compiler, but this is not tested. 
 
 ##### Ubuntu
-###### Ubuntu 15.04 and newer:
+###### Ubuntu 17.04 and newer:
+Use `apt install gcc-arm-linux-gnueabihf` to get the newest available compiler release including all tools required to build the firmware.
+###### Ubuntu 15.04:
 Use of standard compiler and tools packages included works for Ubuntu 15.04 and newer. Use `apt-get install gcc-arm-linux-gnueabihf` to get the newest available compiler release including all tools required to build the firmware.
 Install `openocd` if you plan to run hardware assisted debugging. 
 
