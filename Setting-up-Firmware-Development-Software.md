@@ -123,9 +123,9 @@ Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarm
 
 Do not forget to install the packs for the STM32F4 processor. Detailed instructions for this step may appear here in future.
 
-#### Embitz IDE
+#### EmBitz IDE
 
-See the instructions in the embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
+See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
 
 #### CoIDE (no longer supported after switching to HAL based libraries at middle of March,2017)
 CoIDE is a all-in-one IDE for ARM processors on Windows. It is simpler to use than Eclipse but also less extensible. 
