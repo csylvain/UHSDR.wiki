@@ -178,15 +178,32 @@ make all
 ```
 
 ### With an IDE
-#### CoIDE
-  * Start IDE, open project using file `firmware.coproj`. 
-  * Run "Project->Build Project".
-  * Resulting firmware file is placed by default in firmware_target/Debug
   
 #### Eclipse
   * Import project using "File->Import->General->Existing Project".
+  * Make sure to be in the "C/C++" perspective. This is visible in the window title bar (you will see "C/C++" as part of the window title. If not, "Window"->"Perspective"->"Open Perspective"->"C/C++" oder ... "Other"->"C/C++" will get you there.
+   
+  * Select "DebugLib" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLib"
   * Run "Project->Build". Build uses make just like a  command line build.
-  * Resulting firmware file (mchf.bin) is in directory "Debug" (default) or "Release" depending on the used build configuration.
+
+  * Select "Debug" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLib"
+  * Run "Project->Build". Build uses make just like a  command line build.
+  * Resulting firmware file (mchf-eclipse.bin) is in directory "Debug".
+  
+  Now you can change the code and run "Project->Build".  
+
+  The bootloader can be build by selecting "DebugBoootloader" and can be found in "DebugBootloader".
+
+#### EmBitz
+
+See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
+
+
+#### CoIDE (No Longer Supported!)
+  * Start IDE, open project using file `firmware.coproj`. 
+  * Run "Project->Build Project".
+  * Resulting firmware file is placed by default in firmware_target/Debug
+
 
 ## Installing the binary
 There are different ways how to get the newly built binary on the mcHF. While the first two alternatives work, the third choice which uses a USB dongle, 
