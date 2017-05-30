@@ -182,10 +182,8 @@ make all
 #### Eclipse
   * Import project using "File->Import->General->Existing Project".
   * Make sure to be in the "C/C++" perspective. This is visible in the window title bar (you will see "C/C++" as part of the window title. If not, "Window"->"Perspective"->"Open Perspective"->"C/C++" oder ... "Other"->"C/C++" will get you there.
-   
   * Select "DebugLib" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLib"
   * Run "Project->Build". Build uses make just like a  command line build.
-
   * Select "Debug" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLib"
   * Run "Project->Build". Build uses make just like a  command line build.
   * Resulting firmware file (mchf-eclipse.bin) is in directory "Debug".
