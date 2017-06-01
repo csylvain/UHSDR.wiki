@@ -13,4 +13,16 @@ The noise blanker consists of two parts, the detection of noise impulses and the
 * calculate impulse threshold as 2.5 * sqrt(sigma2 * LPC_power)
 * search through all the 128 samples to detect impulses larger than the threshold
 
-Now we have detected samples containing impulse noise in our 128 samples and can start to   
+Now we have detected samples containing impulse noise in our 128 samples and can start to replace only those specific samples. They are replaced with a clever interpolation of the signal performed by the linear prediction.
+
+# Insert interpolated samples into detected impulses
+* if at left boundary of the sample frame, take some samples of the last frame (13 samples)  
+* calculate forward and backward transfer functions from LPCs by simply negating the coefficients
+* only do reconstruction for detected impulses (see above, stored in variable impulse_count)
+* for every detected impulse, calculate forward and backward predictions
+* weight those predictions for the impulse length (set to 7 at the moment)
+* add forward and backward predictions
+* finally replace original signal for the impulse length with the prediction
+* DONE !
+
+Michael has also built a test procedure artificially producing a nasty impulse which is nearly perfectly replaced by his implementation of the algorithm. Testing of the noise blanker under field conditions is under way at the moment. Comments on this are greatly appreciated.    
