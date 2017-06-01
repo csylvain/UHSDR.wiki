@@ -19,7 +19,7 @@ Now we have detected samples containing impulse noise in our 128 samples and can
 * if at left boundary of the sample frame, take some samples of the last frame (13 samples)  
 * calculate forward and backward transfer functions from LPCs by simply negating the coefficients
 * only do reconstruction for detected impulses (see above, stored in variable impulse_count)
-* for every detected impulse, calculate forward and backward predictions
+* for every detected impulse, calculate forward and backward predictions using the actual values of all the samples in the frame 
 * weight those predictions for the impulse length (set to 7 at the moment)
 * add forward and backward predictions
 * finally replace original signal for the impulse length with the prediction
