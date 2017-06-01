@@ -1,4 +1,4 @@
-A new noise blanker based on linear prediction analysis has been implemented. It was inspired by the noise blanker in the wdsp library by Warren Pratt, but was programmed from scratch by Michael []. 
+A new noise blanker based on linear prediction analysis has been implemented. It was inspired by the noise blanker in the wdsp library by Warren Pratt, but was programmed from scratch by Michael [DL2FW]. 
 
 The noise blanker consists of two parts, the detection of noise impulses and the interpolation of samples that have been detected as corrupted by noise impulses. These two parts are explained in more detail below (the theoretical background is explained in Vadeghi 2008):
 
@@ -26,3 +26,6 @@ Now we have detected samples containing impulse noise in our 128 samples and can
 * DONE !
 
 Michael has also built a test procedure artificially producing a nasty impulse which is nearly perfectly replaced by his implementation of the algorithm. Testing of the noise blanker under field conditions is under way at the moment. Comments on this are greatly appreciated.    
+
+Vadeghi, S.V.(2008): Advanced Digital Signal Processing and Noise Reduction. - Wiley & Sons.
+
