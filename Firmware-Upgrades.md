@@ -47,7 +47,7 @@ Just to make sure: Since DF8OE Bootloader Version 2.0.0 has been issued, the USB
 The USB cable (if being used) will go into the small Mini-USB plug of the mcHF. If you intend to use the drive approach, you don't need the cable but it won't harm. Vice versa, if you want to use the cable approach a connected drive will not harm.
 
 ### Initial Install of The DF8OE Bootloader 2.2.3 or Newer
-You must program the DF8OE bootloader to the mcHF using a so called DFU update program. You can find the necessary bootloader.dfu file in every branch on this GitHub, it is strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing the bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
+You must program the DF8OE bootloader to the mcHF using a so called DFU update program. You can find the necessary bootloader.dfu or bl-mchf.dfu (for newer builds) file in every branch on this GitHub, it is strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing the bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
 After programming this bootloader the mcHF is ready for getting firmware or bootloader updates via USB stick or USB cable. 
 
 ## Update Procedure
