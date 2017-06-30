@@ -13,7 +13,7 @@ The final PA stage tended to "dynamically overshoot". This meant: depending on d
 #### RF-04-N-002 PA RX Quiescent Current Reduction
 The quiescent current through the two final-stage FET is not shut down safely when the device is in RX mode. The reason is that at the output of the LM2931 a minimum load is required to safely reach the "0V". A solution is to install a resistor 1K-2,2K in parallel to C96. To minimize spurious noise that could spread to the transmission over the PA bias setting C96 is changed from 2.2uF to 100uF tantalum (!!).
 
-#### UI-04-N-003 Easily Removable/Replaceable Display
+#### UI-04/05/06-N-003 Easily Removable/Replaceable Display
 The screen should not be soldered directly. Install two female connectors on the PCB where the display should attach. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
 To have the height of the display above the ui board not much bigger as it was before (if soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves should be carefully cut down to about 3 ... 4mm using sharp cutters.
 
@@ -41,26 +41,26 @@ The two pins of P6 could be extended with a few centimeters of wire and mounted 
 #### UI-04-H-021
 is replaced by UI-04-N-025. Those who had already performed this mod, remove the wires, please.
 
-#### RF-04/05-H-029
+#### RF-04/05/06-H-029
 PIN diode switching often produces spurious TX signals and distorted TX signals. They are only present at some frequencies and not at all TX power levels (so difficult to identify). We have not found any successful modification to the PIN diode switching stage except for removing it and replace it by an "old school" relay switching. Remove RFC2, RFC3, R54, C79, D3 and D4. Apply the following parts:
 ![Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
 [bigger Schematics](https://www.amateurfunk-sulingen.de/data/uploads/pin-dioden-umschaltung_mit_relais.jpg)
 
 If you are in RX mode the Antenna is connected by relays directly to the RX input. If you are transmitting, contacts open and the antenna now disconnects from RX preamp. It is also a good idea to fit two antiparallel diodes (like 1N4148) at position of D4 to prevent preamp input from overvoltage. There are some discussions about IM3 problems using antiparallel diodes. Problems can only occur if antenna signal increases above ~0.5Vss. These are very rare and strange RX antenna levels and do not exist under most circumstances. But we do have more than a few destroyed BFR93A in our German Project group at mcHFs where antiparallel diodes are left out. Check and decide by yourself.
 
-#### RF-04-N-023 SWR Meter Operation Improvement
+#### RF-04/05/06-N-023 SWR Meter Operation Improvement
 There is a design error in the SWR measuring bridge. The end of the many windings of T3, which currently goes to the RF side of the final stage, has to be pulled from its solder pad. Next to it is the "correct" line: the MAIN PAGE of the bridge that goes to the BNC connector. You can scrape the conductor next to the toroids and now solder the pulled end of the wire there. This SWR measuring bridge is reliable throughout the operating range of the MCHF.
 
 #### AG-xx-N-024 Recommendation for connector placement on RF/UI Board
 To make it possible to exchange boards with other users, we should agree on a consistent use of the male and female connectors. We propose the use of the female connector (socket header) on the RF board and using the male connector (pin header) for the UI board. (that way you have no power pins but power in sockets ... and it is not easy to short them)
 
-#### UI-04-N-027 Keyer Input Line ESD Protection Improvement
+#### UI-04/05-N-027 Keyer Input Line ESD Protection Improvement
 To prevent damaging the STM32F4 with static (dis)charges on the keyer lines and on the PTT line two zener diodes of 3.3v should be connected at those lines towards ground. These signal lines can be found on pin 12 and 13 on the ui board (and the diodes can be directly soldered to the board at those pins)
 
-#### RF-04-N-009 PA Self Oscillation Prevention
+#### RF-04/05/06-N-009 PA Self Oscillation Prevention
 The two gate resistors R81 and R82 were of 220R can be reduced to 100R (only if the amplifier has self oscillatiion at high output levels).
 
-#### RF-04-N-010 Reduce Ripple coming from NF PA
+#### RF-04/05/06-N-010 Reduce Ripple coming from NF PA
 At high speaker volume, the ripple of the 8V supply voltage coupled to the receiver mixer. Why is the NF-amplifier connected to the stabilized voltage? It can be connected directly to the 12V input voltage with a FET. Current change caused by higher volume levels now no longer influence the regulated voltage for the internal receiver stages. 
 
 Additionally, I have connected this switched 12V input to the 8V voltage regulator and the two voltage divider elements directly to the 12V. As a result, the quiescent current consumption in "off" mode has now fallen to less than 1uA. (THIS IS THE POWER OFF MOD!)
@@ -148,11 +148,11 @@ Please note that the DF8OE bootloader must be installed to use the USB firmware 
 There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
 
 
-#### UI-04-N-019 Replace U7 EEProm
+#### UI-04/05-N-019 Replace U7 EEProm
 The U7 24LC01 eeprom is too small to store the configuration.
 There are different types you can install instead:
 - 24LC1025: You need to install a connection between pin3 and pin8
-- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): ll these
+- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): all these
 can be be fitted to board without any additional changings
 
 Please note, that the EEPROM must be new or filled with 0xFF completely.
@@ -162,6 +162,21 @@ It is better to install no eeprom, there is no 24LC01 ... you can not squeeze an
 The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
 
 If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
+
+#### UI-06-N-019 Replace U7 EEProm
+The U7 24LC01 eeprom is too small to store the configuration.
+There are different types you can install instead:
+- 24LC1025: can be be fitted to board without any additional changings
+- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): for all these you must desolder pin3 and leave it unconnected (or tie it to GND)
+
+Please note, that the EEPROM must be new or filled with 0xFF completely.
+
+It is better to install no eeprom, there is no 24LC01 ... you can not squeeze an elephant in a shoe-box :-)
+
+The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
+
+If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
+
 
 #### UI-04-N-025 / UI-05-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
 By default the mcHF software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
