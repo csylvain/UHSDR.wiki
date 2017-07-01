@@ -135,12 +135,14 @@ The GitHub project contains a working [CoIDE](http://www1.coocox.org/index.html)
 **DO NOT USE** CoIDE 2.0 or newer. Build fails on these. There are no plans to migrate the CoIDE project to 2.0, however, if you made a successful migration, let us know and we may be able to integrate that. Otherwise, stick to CoIDE 1.7.8.
 
 ### Hardware for Flashing and Debugging
+Please note: mcHF UI Board 0.5 does not provide the debug port on its P8 connector (although it has P8, it is bascially useless, check the schematic). mcHF UI Board 0.4 and 0.6 provide the signals on P8.
+
 #### ST-LINK V2
   * Get yourself a ST-LINK V2 compatible USB stick. These sell for 8-15USD/EUR/GBP on Amazon
   * Update to newest stick to newest ST LINK V2 firmware. This solves some issues. 
-  * Solder a 4 pin strip 90 degrees to connector P8
-  * Solder another pin from a  pin strip to a place where you can get a ground connection (or clip a wire to the casing of one of the USB sockets)
-  * Connect SWDIO and SWDCLK to the respective pins on P8: Pin 4 -> SWDCLK, Pin 3 -> SWDIO. Connect ground pin from stick to mcHF. 
+  * Solder a 4 or 5 pin strip 90 degrees to connector P8 (Rev 0.4: 4 Pin, Rev. 0.6 5 Pin)
+  * Rev 0.4 only: Solder another pin from a  pin strip to a place where you can get a ground connection (or clip a wire to the casing of one of the USB sockets)
+  * Connect SWDIO and SWDCLK to the respective pins on P8: Rev 0.4: Pin 4 -> SWDCLK, Pin 3 -> SWDIO, Rev 0.6: Pin 5 SWDCLK, Pin 4: SWDIO, Pin 1 GND. Rev. 0.4 only: Connect ground pin from stick to mcHF. 
   * To connect the original ST-LINK/V2 you have to connect pin 1 from 20 pin header from ST-LINK to UI_3V_MCU on UI board. E.g. you can use one of P6 pins. If you use a "clone" ST-LINK/V2 stick, you do not have to connect 3.3V
   * One of the verified configurations in ST-LINK Utility - Mode: Hot Plug, Reset Mode: Hardware Reset, Frequency: 1,8MHz
   * Use a *SHORT* cable to connect ST-LINK and mcHF. Less than 10cm is recommended. All sort of sporadic errors happen with longer cables. You have been warned. 
