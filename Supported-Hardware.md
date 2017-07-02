@@ -1,0 +1,29 @@
+The firmware in this repository is used in several hardware projects. Of course, most notably we have the (mcHF QRP Transceiver)[http://www.m0nka.co.uk/] by Chris, M0NKA, which is the starting point for this firmware development effort, but over time different hardware platforms have emerged to use the rich firmware. This page is supposed to list all known hardware which runs the firmware.
+
+If you have not listed hardware using the firmware, feel free to add this to this page following the template or let us one if we should do this. 
+
+Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR SCHEMATIC. Please respect the rules. Selling clones without an agreement with the copyright holder means breaking copyrights. Do not buy or support cloners!     
+
+## mcHF QRP Transceiver
+Designed by: Chris, M0NKA<br/>
+Design Goal: mega cheap High Frequency (mcHF) Standalone QRP SDR Transceiver<br/>
+More Information: http://www.m0nka.co.uk/<br/>
+Schematics: Published, see link above<br/>
+PCB: Copyrighted by M0NKA, can be bought from M0NKA only (!)<br/>
+Kits: Can be bought from M0NKA only (!)<br/>
+Complete Devices: No. M0NKA does not sell these. Some hams build a mcHF for you and will use the PCB / Kits from M0NKA. There are/have been clones with inferior quality sold on eBay or Amazon: Do not buy these, these are not licensed. 
+
+Not much needs to be said about the mcHF here!
+
+## MiniTRX
+Designed by: Helmut, OEHKC<br/>
+Design Goal: Small QRP SDR, compact and very low power consumption.<br/>
+More Information: https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=747<br/>
+Schematics: Published, see thread linked above<br/>
+PCB: Not for sale, please contact OEHKC<br/>
+Kits: No<br/>
+Complete Devies: No<br/>
+
+The MiniTRX is mostly software compatible with the mcHF but uses only 7.4V input voltage and consequently also a different PA stage with 3W PEP max. It has a different form factor including some interesting details like a speaker connected to the back of front PCB. 
+
+
