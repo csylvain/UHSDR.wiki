@@ -26,4 +26,5 @@ Complete Devies: No<br/>
 
 The MiniTRX is mostly software compatible with the mcHF but uses only 7.4V input voltage and consequently also a different PA stage with 3W PEP max. It has a different form factor including some interesting details like a speaker connected to the back of front PCB. 
 
+![MiniTRX Front Top](https://user-images.githubusercontent.com/17237769/27770636-7dc8adf4-5f42-11e7-90b0-3cc4281abe5c.JPG)
 
