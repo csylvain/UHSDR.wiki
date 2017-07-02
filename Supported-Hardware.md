@@ -16,11 +16,11 @@ Complete Devices: No. M0NKA does not sell these. Some hams build a mcHF for you 
 Not much needs to be said about the mcHF here!
 
 ## MiniTRX
-Designed by: Helmut, OEHKC<br/>
+Designed by: Helmut, OE3HKC<br/>
 Design Goal: Small QRP SDR, compact and very low power consumption.<br/>
 More Information: https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=747<br/>
 Schematics: Published, see thread linked above<br/>
-PCB: Not for sale, please contact OEHKC<br/>
+PCB: Not for sale, please contact OE3HKC<br/>
 Kits: No<br/>
 Complete Devies: No<br/>
 
