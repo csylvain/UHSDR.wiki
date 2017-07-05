@@ -20,7 +20,7 @@ Building your own mcHF is a lot of fun (and stress) and can be done by any motiv
 [Learn more](../wiki/Building-Your-Very-Own-mcHF)
 
 ### [Adjustment and Configuration](../wiki/Adjustment-and-Configuration-Manual)
-Before using the mcHF it is strongly recommended to run the appropriate adjustment procedures in order to have calibrated output, proper signals, etc. Don't skip over this [section](../wiki/Adjustment-and-Configuration-Manual).
+Before using the TRX it is strongly recommended to run the appropriate adjustment procedures in order to have calibrated output, proper signals, etc. Don't skip over this [section](../wiki/Adjustment-and-Configuration-Manual).
 
 ### [Recommended Modifications](../wiki/Recommended-Modifications)
 
@@ -39,7 +39,7 @@ Most of the bits that make a UHSDR hardware a radio are performed in software us
 *  Stable Releases: Newcomers and first time builders of the radio should use stable releases first. If the second part of the release version is an even number, it is a stable release.
 *  Development Releases: The newest features will be seen first in the active-devel branch. From time to time releases are made, either for preparation of new stable releases or in order to test new features with support of the community. If the second part of the release version is an odd number, it is a development release.
 *  Daily Builds: Bleeding edge code, this is where the contributors code is integrated. 
-*  Other Branches/Repositories: Individual developers may contain code under very active development and may not even compile properly on every system. Those familar with open source projects will be familiar with the mcHF development model. 
+*  Other Branches/Repositories: Individual developers may contain code under very active development and may not even compile properly on every system. Those familar with open source projects will be familiar with the UHSDR development model. 
 
 Prebuilt binaries including daily builds for the latest releases are available from (https://df8oe.github.com/UHSDR/). Older Releases are available using the "Releases" link in Github. Please make sure that the firmware your are trying to use, fits the hardware of your TRX.  Different variants will have different names. The UHSDR bootloader "knows" the right name of your firmware (from the filename) and will not load other firmware files. ATTENTION: If you rename a file to the expected name of the firmware, the bootloader will flash this file as firmware without further checks. 
  
