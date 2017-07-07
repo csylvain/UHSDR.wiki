@@ -184,15 +184,15 @@ make all
 #### Eclipse
   * Import project using "File->Import->General->Existing Project".
   * Make sure to be in the "C/C++" perspective. This is visible in the window title bar (you will see "C/C++" as part of the window title. If not, "Window"->"Perspective"->"Open Perspective"->"C/C++" oder ... "Other"->"C/C++" will get you there.
-  * Select "DebugLib" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLib"
+  * Select "DebugLibMCHF" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLibMCHF"
   * Run "Project->Build". Build uses make just like a  command line build.
-  * Select "Debug" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLib"
+  * Select "DebugMCHF" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLibMCHF"
   * Run "Project->Build". Build uses make just like a  command line build.
-  * Resulting firmware file (mchf-eclipse.bin) is in directory "Debug".
+  * Resulting firmware file (mchf-eclipse.bin) is in directory "DebugMCHF".
   
   Now you can change the code and run "Project->Build".  
 
-  The bootloader can be build by selecting "DebugBoootloader" and can be found in "DebugBootloader".
+  The bootloader can be build by selecting "DebugBoootloaderMCHF" and can be found in "DebugBootloaderMCHF".
 
 #### EmBitz
 
@@ -208,16 +208,12 @@ See the instructions in the mchf-embitz [project folder of the repository](../bl
 ## Installing the binary
 There are different ways how to get the newly built binary on the mcHF. While the first two alternatives work, the third choice which uses a USB dongle, 
 is the quickest way to do it and the only one which gives you also full debugging support in real-time.
+
  
 ### Flashing using an USB Pendrive - DF8OE Bootloader
-  * Make sure you have the DF8OE bootloader (the one which is built from the sources in this project) installed on your machine.
-  * Put the file `mchf.bin` on a supported USB stick, connect stick using OTG cable to mini-USB socket of mcHF
-  * Boot with the button BAND- pressed.
-
+See [wiki page for firmware updates](Firmware-Upgrades)
 ### Flashing using mcHF Manager - M0NKA Bootloader on Windows
-  * Make sure you have the M0NKA bootloader (the one which can be downloaded from [M0NKA mcHF pages]() installed on your machine.
-  * Boot with the button BAND- pressed. Red and green led should flash alternatively
-  * Now connect mcHF mini USB port with PC. Install mcHF Manager driver manually for the now appearing device.
+See [wiki page for firmware updates](Firmware-Upgrades)
 
 ### Flashing using the ST-Link V2 USB interface
   * Connect stick to PC, use either direct connection or good cables/hubs. Bad USB extension cables caused problems during flashing.
@@ -229,7 +225,7 @@ is the quickest way to do it and the only one which gives you also full debuggin
 	* Just press the "Run" button. This will start first the flashing then start the mcHF.
   * Command Line: 
     * Start openocd with `openocd -f support/MCHF.cfg` . This should produce some output and mention the successful connection to the target MCU.
-	* Start gdb with `gdb mchf.elf` . Yes, `mchf.elf` not `mchf.bin`
+	* Start gdb with `gdb fw-mchf.elf` . Yes, `fw-mchf.elf` not `fw-mchf.bin`
 	* TBD
 	
 ## Debugging
@@ -241,7 +237,7 @@ Similar functionality is available on the command line, with gdb and openocd.
 
 In a nutshell, if you can flash the mchf using Eclipse or gdb/openocd, you can also run debug using the same interface.
 
-#### How to Enable Debug Output
+#### How to Enable Debug Output (CURRENTLY NOT SUPPORTED, TEXT KEPT)
 By default the debug output via semihosting is disabled. Two reasons for that: It takes resources and even more importantly, if enabled, it produces binaries which do not work without the ST LINK debugger active! Only activate this in your local builds.
 
 In order to have semihosting working, you need to add two defines to your build system:
@@ -252,7 +248,7 @@ In order to have semihosting working, you need to add two defines to your build 
 In Eclipse, you can select the Build Configuration "DebugSemihosting", which has these defines set.
 
 ##### Profiling
-We added support for profiling the mcHF software (sort of). It helps you to count how often something happens and/or how long something takes at the granularity of single CPU clock cycle, which is 5,9nS (yes, nanoseconds).
+We added support for profiling the UHSDR software (sort of). It helps you to count how often something happens and/or how long something takes at the granularity of single CPU clock cycle, which is 5,9nS (yes, nanoseconds).
 
 You have to include "profiling.h" in the source file of interest, define a new profiling event in ProfiledEventNames (or reuse an existing one, if it is not in use, check carefully).
 
