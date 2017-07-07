@@ -18,16 +18,16 @@ connections from the P8 header to the Debug interface and repurpose the
 pins. For that reason it is going to be very difficult to connect the
 debugger to the CPU. While it is not impossible to wire it up,  TRY TO
 AVOID UI Board Rev. 0.5 if you plan to use the debugging capabilities at
-any later time.
+any later time. MCHF Rev 0.6 readds the headers AND adds the GND pin. Nice!
 
-Normal use of the mcHF should not seriously suffer from this problem.
+Normal use of the mcHF Rev 0.5 will not suffer from the missing Debug interface.
 
 
 ## Requirements and Setup
 ### Basic Software for Compilation
 The project uses gcc for compilation. Other compilers have not been tested and are not supported by the build environment. Feel free to add support for other compilers.
 
-Currently gcc versions 4.9 and 5.2 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
+We do not recommend to use compilers older than 5.4 because this is the one we are using right now for official builds since it supports both STM32F4 and STM32F7 processors. Currently gcc versions 4.9 to 6.3 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
 
 #### Linux
 On many newer distributions you can use the compiler environment provided as packages with the distribution.
@@ -113,15 +113,15 @@ On Anniversary Update, install the cross compiler as on Debian Jessie above.
 Finally, get the source files and compile:
 ```
    cd
-   git clone https://github.com/df8oe/mchf-github.git
-   cd mchf-github/mchf-eclipse
+   git clone https://github.com/df8oe/UHSDR.git
+   cd UHSDR/mchf-eclipse
    make all
 ```
 ### IDEs
 #### GNU ARM Eclipse
 Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarmeclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
 
-Do not forget to install the packs for the STM32F4 processor. Detailed instructions for this step may appear here in future.
+Do not forget to install the packs for the STM32F4 processor (or STM32F7 if you are using F7 based hardware). Detailed instructions for this step may appear here in future.
 
 #### EmBitz IDE
 
@@ -210,7 +210,7 @@ There are different ways how to get the newly built binary on the mcHF. While th
 is the quickest way to do it and the only one which gives you also full debugging support in real-time.
 
  
-### Flashing using an USB Pendrive - DF8OE Bootloader
+### Flashing using an USB Pendrive - UHSDR Bootloader
 See [wiki page for firmware updates](Firmware-Upgrades)
 ### Flashing using mcHF Manager - M0NKA Bootloader on Windows
 See [wiki page for firmware updates](Firmware-Upgrades)
@@ -229,13 +229,13 @@ See [wiki page for firmware updates](Firmware-Upgrades)
 	* TBD
 	
 ## Debugging
-### Life Debuggging
-The easiest way to debug the mcHF Software is to run the mcHF connected to a PC via ST LINK V2 USB Adapter and Eclipse installed as described before. This offers starting and stopping the mcHF, reading the memory, variables, setting breakpoints easily in the code editor and so on. 
+### Live Debuggging
+The easiest way to debug the UHSDR Software is to run the transceiver connected to a PC via ST LINK V2 USB Adapter and Eclipse installed as described before. This offers starting and stopping the processor, reading the memory, variables, setting breakpoints easily in the code editor and so on. 
 You can even use special calls (trace_printf/trace_write) which will insert debug output in the code. The output is shown on the PC (data is sent via the debug interface, no extra connection required).
 
 Similar functionality is available on the command line, with gdb and openocd.
 
-In a nutshell, if you can flash the mchf using Eclipse or gdb/openocd, you can also run debug using the same interface.
+In a nutshell, if you can flash the firmware using Eclipse or gdb/openocd, you can also run debug using the same interface.
 
 #### How to Enable Debug Output (CURRENTLY NOT SUPPORTED, TEXT KEPT)
 By default the debug output via semihosting is disabled. Two reasons for that: It takes resources and even more importantly, if enabled, it produces binaries which do not work without the ST LINK debugger active! Only activate this in your local builds.
