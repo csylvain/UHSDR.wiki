@@ -169,7 +169,7 @@ Layout on board is prepared for all EEPROM but 24LC105.
 : all these can be be fitted to board without changes on 0.4 and 0.5 boards
 - 24LC1025: You need to install a connection between pin3 and pin8 on rev 0.4 and 0.5. Pin 3 must not be connected to the solder pad for pin 3. 
 
-#### mcHF UI Revision 0.6
+##### mcHF UI Revision 0.6
 This is only valid for mcHF PCB rev 0.6
 
 - 24LC1025: can be be fitted to board without any additional changes
