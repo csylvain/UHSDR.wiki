@@ -159,23 +159,25 @@ The U7 24LC01 eeprom is too small to store the configuration.
 
 There are different types you can install instead:
 - 24LC1025
-- 24LC256 (64kb) 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb)
+- 24LC256 (32kb) 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb)
 
 ##### mcHF UI Revision 0.4 AND 0.5
 This is only valid for rev 0.4 and 0.5!
 
 Layout on board is prepared for all EEPROM but 24LC105. 
-- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): all these can be be fitted to board without changes on 0.4 and 0.5 boards
+- 24LC256 (32kb) 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb)
+: all these can be be fitted to board without changes on 0.4 and 0.5 boards
 - 24LC1025: You need to install a connection between pin3 and pin8 on rev 0.4 and 0.5. Pin 3 must not be connected to the solder pad for pin 3. 
 
 #### mcHF UI Revision 0.6
 This is only valid for mcHF PCB rev 0.6
 
 - 24LC1025: can be be fitted to board without any additional changes
-- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): for all these you must desolder pin3 and leave it unconnected (or tie it to GND)
+- 24LC256 (32kb) 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb)
+: for all these you must desolder pin3 and tie it to GND i.e. pin2 or pin4
 
 #### UI-04-N-025 / UI-05-N-025 / UI-06-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
-By default the mcHF software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
+By default the UHSDR software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
 
 This modification is about using the displays in SPI mode. Be aware that both schematics, 0.4 and 0.5 UI, show a HY28A, 0.6 shows a HY28B. The SPI connections of an HY28B are on different pins compared to the HY28A on the display (16 - SDO, 17 - SDI, 13 - SCK).
 
