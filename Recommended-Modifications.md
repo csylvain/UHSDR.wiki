@@ -148,22 +148,23 @@ Please note that the DF8OE bootloader must be installed to use the USB firmware 
 There are problems with some USB sticks. Best results are known with 2GB sticks [working stick](https://www.google.de/?gws_rd=ssl#q=san+disk+micro+cruzer+u3+2gb)
 
 
-#### UI-04/05-N-019 Replace U7 EEProm
+#### UI-04/05-N-019 Fit/Replace U7 EEPROM
+For instructions for mcHF PCB rev 0.6 see below.
+
 The U7 24LC01 eeprom is too small to store the configuration.
 There are different types you can install instead:
-- 24LC1025: You need to install a connection between pin3 and pin8
-- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): all these
-can be be fitted to board without any additional changings
+- 24LC1025: You need to install a connection between pin3 and pin8 on rev 0.4 and 0.5
+- 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb): all these can be be fitted to board without changes on 0.4 and 0.5 boards
 
 Please note, that the EEPROM must be new or filled with 0xFF completely.
 
-It is better to install no eeprom, there is no 24LC01 ... you can not squeeze an elephant in a shoe-box :-)
+Too small eeproms are not going to be used by the firmware (see System Info menu).
 
-The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
-
-If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
+If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install a large enough I2C right now!
 
 #### UI-06-N-019 Replace U7 EEProm
+This is only valid for mcHF PCB rev 0.6
+
 The U7 24LC01 eeprom is too small to store the configuration.
 There are different types you can install instead:
 - 24LC1025: can be be fitted to board without any additional changings
@@ -171,9 +172,7 @@ There are different types you can install instead:
 
 Please note, that the EEPROM must be new or filled with 0xFF completely.
 
-It is better to install no eeprom, there is no 24LC01 ... you can not squeeze an elephant in a shoe-box :-)
-
-The newer firmware versions will try to use the eeprom but the lc01 is way to small ... (causing a fault if that tiny eeprom is installed)
+Too small eeproms are not going to be used by the firmware (see System Info menu).
 
 If no appropriate eeprom is found, the flash is used instead .. but be aware that it will cause the mcu to wear out after longer usage of the internal flash ... so better install right one!
 
@@ -181,6 +180,11 @@ If no appropriate eeprom is found, the flash is used instead .. but be aware tha
 #### UI-04-N-025 / UI-05-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
 By default the mcHF software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
 This modification is about using the displays in SPI mode. Be aware that both schematics, 0.4 and 0.5 UI, show a HY28A. The SPI connections of an HY28B are on different pins on the display (16 - SDO, 17 - SDI, 13 - SCK).
+
+#### UI-06-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
+By default the mcHF software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
+
+This modification is about using the HY28B (!) displays in SPI mode. You need to switch the display to SPI mode AND fit the 0R resistors (or solder bridges on R30a, R31a and R32a). It is recommended to remove R32b-R32u, this disconnects the parallel mode pins for use e.g. for the RTC mod.
 
 ##### HY28B Display SPI Mode Settings
 Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are closed, IM2 is open  
