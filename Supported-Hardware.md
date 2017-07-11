@@ -6,23 +6,25 @@ Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR S
 
 ## mcHF QRP Transceiver
 Designed by: Chris, M0NKA<br/>
-Design Goal: mega cheap High Frequency (mcHF) Standalone QRP SDR Transceiver<br/>
-More Information: http://www.m0nka.co.uk/<br/>
+Design goal: Mega cheap High Frequency (mcHF) Standalone QRP SDR Transceiver<br/>
+Mechanical design: 2 PCBs in stack<br/>
+More information: http://www.m0nka.co.uk/<br/>
 Schematics: Published, see link above<br/>
 PCB: Copyrighted by M0NKA, can be bought from M0NKA only<br/>
 Kits: Can be bought from M0NKA only<br/>
-Complete Devices: No. M0NKA does not sell these. Some hams build a mcHF for you and will use the PCB / Kits from M0NKA. But pay attention: there are/have been clones with inferior quality sold on eBay or Amazon: Do not buy these, these are not licensed. 
+Complete devices: No. M0NKA does not sell these. Some hams build a mcHF for you and will use the PCB / Kits from M0NKA. But pay attention: there are/have been clones with inferior quality sold on eBay or Amazon: Do not buy these, these are not licensed. 
 
 Not much needs to be said about the mcHF here!
 
 ## MiniTRX
 Designed by: Helmut, OE3HKC<br/>
-Design Goal: Small QRP SDR, compact and very low power consumption.<br/>
-More Information: https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=747<br/>
+Design goal: Small QRP SDR, compact and very low power consumption.<br/>
+Mechanical design: 4 PCBs in stack<br/>
+More information: https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=747<br/>
 Schematics: Published, see thread linked above<br/>
 PCB: Not for sale, please contact OE3HKC<br/>
 Kits: No<br/>
-Complete Devices: No<br/>
+Complete devices: No<br/>
 
 The MiniTRX is mostly software compatible with the mcHF but uses only 7.4V input voltage and consequently also a different PA stage with 3W PEP max. It has a different form factor including some interesting details like a speaker connected to the back of front PCB. 
 
