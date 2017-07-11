@@ -6,7 +6,7 @@ Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR S
 
 ## mcHF QRP Transceiver
 Designed by: Chris, M0NKA<br/>
-Design goal: Mega cheap High Frequency (mcHF) Standalone QRP SDR Transceiver<br/>
+Design goal: A mega cheap High Frequency (mcHF) standalone QRP SDR Transceiver<br/>
 Mechanical design: 2 PCBs in stack<br/>
 More information: http://www.m0nka.co.uk/<br/>
 Schematics: Published, see link above<br/>
