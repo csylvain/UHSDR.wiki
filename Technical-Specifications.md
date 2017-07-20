@@ -19,11 +19,12 @@ modifications are performed.
     * Transmit: 160, 80, 60, 40, 30, 20, 17, 15, 12 and 10 meter amateur bands.
     * Receive: 3.5-30 MHz nominal including general coverage, 0.8-32 MHz at reduced specifications.
     * Note that the ability of the Si570 to tune the radio below 2.5 MHz is not guaranteed in its
-specifications, but most units have enough range to tune just below 1.8 Mhz. Maybe there are some small gaps where LO does not work - if it works, it works fine. 
+specifications, but most units have enough range to tune well below 1.0 Mhz. Maybe there are some small gaps where LO does not work - if it works, it works fine. 
 Indicator is the color of the frequency digits:
       * white: fully working
-      * yellow: mostly working, maybe there are some small gaps
-      * red: not working
+      * yellow: working (Si570 operates outside of published frequency range but inside tuneable known working range)
+      * orange: not working (frequency is out of tuneable range)
+      * red: not working, there is a technical problem communicating with the Si570 LO (not a frequency range problem)
 
   * Spectral Display Modes:
     * Spectrum Scope: This is a spectrum analyzer with the vertical divisions representing userdefinable amplitude variations of 5, 7.5, 10, 15, 20, 1 S-Unit (6dB), 2 S-Units (12dB) or 3 S-Units). The baseline (“reference level”) of the analyzer is automatically adjusted so that the signals within the displayed passband best-fit the dynamic range selected by the userselected dB/division. A graticule along the bottom of the display indicates the approximate frequency of the signal being displayed over a width of +/- 24 kHz. (48 kHz total.)
