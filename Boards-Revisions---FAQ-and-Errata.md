@@ -15,7 +15,7 @@ Some need modification, some are too small to be useful (memory size below 32kBy
 #### A: It is not required to have an I2C EEPROM solder in. 
 It is highly recommended, though. If not soldering in an I2C EEPROM you should as quickly as possible migrate to latest 2.0.x firmware, since older firmwares wear out flash much more quickly due to a programming mistake. 
 
-
+The reason why is that the EEPROM has a much higher write rate before failure (as in 1000 times more compared to the STM). The virtual EEPROM in the STM has never been designed to write that mucgh (at every power off). Replacing an 8 pin EEPROM is easier than am STM.
 
 ## Revison 0.6
 
