@@ -43,4 +43,26 @@ dBm display:
 - dBm (measures signal power)
 - dBm/Hz (measures power spectral density)
 
-User choice is now stored in EEPROM. 
+User choice is now stored in EEPROM.  
+
+***
+  
+**Table of S units reference (HF frequencies)**  
+  
+
+`
+ | S units | P | U on 50ohm |  
+ | (S) | (dBm) | (uV) |     
+|-------------|-----------|-----------|
+
++10dB -63 158,3  
+9 -73 50,1  
+8 -79 25,1  
+7 -85 12,6  
+6 -91 6,30  
+5 -97 3,16  
+4 -103 1,58  
+3 -109 0,79  
+2 -115 0,40  
+1 -121 0,20  
+`
