@@ -16,8 +16,8 @@ The above specifications are for a receiver on which the published sensitivity
 modifications are performed.
 
   * Frequency coverage: 
-    * Transmit: 160, 80, 60, 40, 30, 20, 17, 15, 12 and 10 meter amateur bands.
-    * Receive: 3.5-30 MHz nominal including general coverage, 0.8-32 MHz at reduced specifications.
+    * Transmit: 80, 60, 40, 30, 20, 17, 15, 12 and 10 meter amateur bands without additional filtering. 160m transmit requires an external LPF since the lowest internal LPF is a 4MHz filter.
+    * Receive: 3.5-30 MHz nominal including general coverage, 0.9-32 MHz at reduced specifications.
     * Note that the ability of the Si570 to tune the radio below 2.5 MHz is not guaranteed in its
 specifications, but most units have enough range to tune well below 1.0 Mhz. Maybe there are some small gaps where LO does not work - if it works, it works fine. 
 Indicator is the color of the frequency digits:
