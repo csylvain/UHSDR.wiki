@@ -16,7 +16,7 @@ Please note, that in mcHF related context are also sometimes other names being u
 ![new LCD layout](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_Layout_Changes.png)
 
 #### Filter Box
-Shows the name of the currently selected filter. Top line is the upper frequency, lower line the characteristic parameter:
+Shows the name of the currently selected RX (!) audio filter. Top line is the upper frequency, lower line the characteristic parameter:
  * BPF -> ~300 - upper frequency
  * LPF -> 0 - upper frequency
  * otherwise width (300/500 -> for narrow CW filters) or center frequency (for narrow SSB filters) is shown
