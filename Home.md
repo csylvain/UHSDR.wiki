@@ -29,6 +29,7 @@ The following part provides you with information how to operate and maintain a U
 
 ## [Operating Manual](../wiki/Operating-Manual)
 Explains which button / touch actions does what. *Strongly recommended* read!  
+The all menu items are explained in the [Operating Manual Menu](../wiki/Operating-Manual---Menu)!
 
 ## [USB CAT and Audio Support](../wiki/USB-CAT-and-AUDIO-Mode)
 The UHSDR firmware provides CAT control and also audio (demodulated audio or even 48khz IQ) via USB. This page tells you how to use it.
