@@ -7,6 +7,7 @@ Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR S
 ## mcHF QRP Transceiver
 Designed by: Chris, M0NKA<br/>
 Design goal: A mega cheap High Frequency (mcHF) standalone QRP SDR Transceiver<br/>
+General data: MCU: STM32F4xx, RX sens.: -126dBm/300Hz, TX out.power: 5W<br/>
 Mechanical design: 2 PCBs in stack<br/>
 More information: http://www.m0nka.co.uk/<br/>
 Schematics: Published, see link above<br/>
@@ -19,6 +20,7 @@ Not much needs to be said about the mcHF here!
 ## MiniTRX
 Designed by: Helmut, OE3HKC<br/>
 Design goal: Small QRP SDR, compact and very low power consumption.<br/>
+General data: MCU: STM32F4xx, TX out.power: 3W<br/>
 Mechanical design: 4 PCBs in stack<br/>
 More information: https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=747<br/>
 Schematics: Published, see thread linked above<br/>
@@ -33,6 +35,7 @@ The MiniTRX is mostly software compatible with the mcHF but uses only 7.4V input
 ## OVI40
 Designed by: developer team at [Amateurfunk Sulingen OV I40](https://www.amateurfunk-sulingen.de)<br/>
 Design goal: powerful standalone SDR for 2200m...4m, designed for usage of STM32H7, ~60W RF output<br/>
+General data: <br/>
 Mechanical design: 3 PCBs in stack<br/>
 More information: The project still is under development. There are some ui prototypes already under test condition, rf parts will follow soon. Please stay tuned<br/>
 PCB: Will be available<br/>
