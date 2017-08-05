@@ -119,8 +119,7 @@ You simply repeat all steps for the 80m band. Only this time in the 10m band and
 1. Repeat the last step for dial frequency 28.124.00 kHz and minimize with CW TX IQ/Phase settings for 10m..
 1. Restore original frequency translation mode.
 
-Why not use CW: No problem, it is just a little more complex. You have various modes how the dial frequency is related to the CW carrier frequency. In SSB the relation is always the same, signal is dial frequency +/- sidetone frequency.   
-In CW the to be suppressed signal is just 2 times sidetone frequency below the CW carrier transmission frequency if CW-USB is selected, or 2 times up if CW-LSB is selected. That means if you transmit on 3624.00 kHz with the default sidetone frequency of 750Hz, you will see the mirror at 3622.50 kHz. Make sure you know your CW transmission frequency. Simply verify with the second receiver if in doubt.  
+Do NOT use CW for setting this because of the settings for frequency of second receiver would differ. Why make it complicate if it can be done simply?
  
 
 ### RX IQ Adjustments [Valid from 1.5.2]
