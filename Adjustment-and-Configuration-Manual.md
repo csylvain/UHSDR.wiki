@@ -112,10 +112,12 @@ The instructions are given for a frequency translation of -12khz. If you want to
 You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.124.000 Mhz, the second receiver's LSB (!!) frequency is 28.100.000 khz. A spectrum analyzer or IQ receiver will show the weak signal around 28.099.250 Hz.
 
 ##### CW TX 10m/80m calibration [from version 1.5.7]
-1. Set USB mode. (Yes!)
+1. Set USB mode on mcHF. (Yes!)
 1. Set Frequency Translation to OFF
-1. You simply repeat all steps for the translated mode. The frequencies are: 80m: dial frequency 3624.00 kHz, tune dignal 3624.75 kHz, mirror signal 3623.25 kHz. 10m 80m: dial frequency 28.124.00 kHz, tune signal 28.124.75 kHz, mirror signal 28.123.25 kHz.
-1. Restore original Frequency Translation Mode.
+1. Set LSB mode on second receiver.
+1. Set mcHF and second receiver to 80m: dial frequency 3624.00 kHz. Now minimize received signal using CW TX IQ/Phase settings for 80m.
+1. Repeat the last step for dial frequency 28.124.00 kHz and minimize with CW TX IQ/Phase settings for 10m..
+1. Restore original frequency translation mode.
 
 Why not use CW: No problem, it is just a little more complex. You have various modes how the dial frequency is related to the CW carrier frequency. In SSB the relation is always the same, signal is dial frequency +/- sidetone frequency.   
 In CW the to be suppressed signal is just 2 times sidetone frequency below the CW carrier transmission frequency if CW-USB is selected, or 2 times up if CW-LSB is selected. That means if you transmit on 3624.00 kHz with the default sidetone frequency of 750Hz, you will see the mirror at 3622.50 kHz. Make sure you know your CW transmission frequency. Simply verify with the second receiver if in doubt.  
