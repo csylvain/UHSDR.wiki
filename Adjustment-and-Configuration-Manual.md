@@ -51,7 +51,7 @@ All power levels below 5W are derived from the 5W settings, thus it is important
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
 1. Enter "PA Configuration Menu", "*xx*m 5W PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
-1. Press the power button in such way that you see 5W in the power box on the display!  (normally 
+1. Press the power button while tuning in such way that you see 5W in the power box on the display!  (normally 
    when you press tune the MCHF tunes with FULL power!)
 1. Set gain to achieve 5W of output power.
 1. Press F5 - "Tune" again.
