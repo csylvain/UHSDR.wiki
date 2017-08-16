@@ -37,7 +37,7 @@ If you finished the PA and you can measure HF output coming out of the mcHF in T
 1. Now adjust bias so that current is 500mA. (_It should be at least higher than this "start mark"._)
 
 ### TX: RF Power Adjustment  
-Before this step the PA Bias should be set 500mA, using the previous step. 
+Before this step the PA Bias should be set 500mA, using the previous steps. 
 It is mandatory to connect a dummy load or properly tuned antenna.
 You will need a way to measure the generated RF power. Best is to use an oscilloscope or proper RF power meter. The power meter of the mcHF can be used but since it is not calibrated initially, it is only a rough estimation tool.
 
@@ -49,7 +49,7 @@ All power levels below 5W are derived from the 5W settings, thus it is important
 
 1. Choose mode LSB or USB. 
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
-1. Enter "PA Configuration Menu", "*xx*m 5W PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
+1. Enter "PA Configuration Menu", "*xx*m 5W PWR Adjust" (replace *xx* with your bands 10, 12, ... ,160m). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
 1. Press the power button while tuning in such way that you see 5W in the power box on the display!  (normally 
    when you press tune the MCHF tunes with FULL power! at this moment you are not able to set the 5W output gain!!)
@@ -61,7 +61,7 @@ Procedure to setup RF power in `Full Power` menu for each frequency band you int
 
 1. Choose mode LSB or USB. 
 1. Set "PA Configuration Menu", "Tune Tone" to "Single". 
-1. Enter "PA Configuration Menu", "*xx*m Full PWR Adjust" (replace *xx* with 10, 12, ... ,160). You will be able to change the value for a band only if the band is selected!
+1. Enter "PA Configuration Menu", "*xx*m Full PWR Adjust" (replace *xx* with your bands10, 12, ... ,160m). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
 1. Set the gain up to the point, where RF power stays at maximum and only DC current increases  
 1. Reduce the gain back to get approximately 1dB less RF power (down-to 79%). To avoid possible instability of the PA a setting power back -1.5dB (down to 70%) is recommended.
