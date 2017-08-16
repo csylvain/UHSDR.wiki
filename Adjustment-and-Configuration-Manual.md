@@ -34,7 +34,7 @@ If you finished the PA and you can measure HF output coming out of the mcHF in T
 1. Setting must be "0" (if not - correct it after pressing PTT).
 1. Press PTT without talking into microphone. It is important that *no RF is produced*.
 1. Now the indicated current is the "start mark"
-1. Now adjust bias so that current is 500mA at least higher than this start mark.
+1. Now adjust bias so that current is 500mA. (_It should be at least higher than this "start mark"._)
 
 ### TX: RF Power Adjustment  
 Before this step the PA Bias should be set 500mA, using the previous step. 
