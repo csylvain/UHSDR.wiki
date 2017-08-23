@@ -9,19 +9,24 @@ Implemented modes:
 ### How to operate
 * enable "Digital Modes" in Standard Menu
 * touch on blue box "DIGITAL" --> changes to orange and displays the digital mode
-* touch again until RTTY is displayed
-* change mode to RT-L (LSB) or RT-U (USB)
+* touch box again until "RTTY" is displayed
+* change mode to RT-L (LSB) or RT-U (USB) according to desired RTTY mode
 * with button G1 change orange focus to box BD
 * with encoder 1 adjust baud rate (BD)
 * with button G2 change orange focus to box SFT
 * with encoder 2 adjust shift (SFT) 
-* adjust frequency until mark and 
-
+* adjust frequency until mark and space frequencies are accurately aligned with the vertical markers
+* if vertical markers are invisible, change their colour in Display Menu --> TX Carrier Colour
+* enjoy RTTY being decoded and displayed as running text
  
-switch to RT-U or RT-L
-Ham RTTY: RTTY LSB mode = RT-L, shift 170Hz, 45.45bauds
-sea weather forecast of the Deutscher Wetterdienst DWD: RTTY USB mode = RT-U, shift 450Hz, 50bauds 
-
+Ham RTTY:
+* RTTY LSB mode = RT-L
+* shift 170 Hz
+* 45.45 bauds
+Sea weather forecast of the Deutscher Wetterdienst DWD:
+* RTTY USB mode = RT-U
+* shift 450 Hz
+* 50 bauds 
 
 ### Theory
 
