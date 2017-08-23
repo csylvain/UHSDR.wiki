@@ -7,5 +7,7 @@ Implemented modes:
 ### Theory
 ## RTTY
 ### How to operate
+* enable Digimodes in menu
+* 
 ### Theory
 
