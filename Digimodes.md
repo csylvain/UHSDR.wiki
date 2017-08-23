@@ -29,6 +29,7 @@ Implemented modes:
 * RTTY USB mode = RT-U
 * shift 450 Hz
 * 50 bauds 
+* try 4581.865 kHz
 
 ### Theory
 
