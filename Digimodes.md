@@ -1,4 +1,17 @@
-The UHSDR software supports two digimodes at the moment. Work is underway to implement some more of these modes.
+The UHSDR software supports two digimodes (FreeDV, RTTY) at the moment. Work is underway to implement some more modes.
+
+Common for all digital modes:
+* enable "Digital Modes" in Standard Menu
+* With touchscreen 
+  * touch on blue box "DIGITAL" --> changes to orange and displays the digital mode
+  * to switch to other digital modes touch box again
+* With menu (no touchscreen)
+  * Go to "Touch via menu" Menu
+  * Select desired "Digital Mode"
+  * Leave menu mode
+  * The blue box should show the desired digital mode.
+  * Now switch to digital mode using the Mode button (G1). The blue box switches to orange and digital mode is active.
+ 
 
 Implemented modes:
 
@@ -7,10 +20,8 @@ Implemented modes:
 ### Theory
 ## RTTY (Rx)
 ### How to operate
-* enable "Digital Modes" in Standard Menu
-* touch on blue box "DIGITAL" --> changes to orange and displays the digital mode
-* touch box again until "RTTY" is displayed
-* change mode to RT-L (LSB) or RT-U (USB) according to desired RTTY mode
+* select digital mode "RTTY" as described above
+* change mode to RT-L (LSB aka normal polarity, Mark is the high RF frequency) or RT-U (USB aka reverse polarity, Mark is the lower RF frequency) according to desired RTTY mode
 * use filter bandwidth 1.4k BPF
 * with button M1 change orange focus to box BD
 * with encoder 1 adjust baud rate (BD)
@@ -24,12 +35,16 @@ Implemented modes:
 * RTTY LSB mode = RT-L
 * shift 170 Hz
 * 45.45 bauds
-
+* signals at 915 and 1085 Hz
 **Shipping RTTY broadcast (marine weather, warnings etc.) of the Deutscher Wetterdienst DWD:**
 * RTTY USB mode = RT-U
 * shift 450 Hz
 * 50 bauds 
+* signals at 915 and 1365 Hz
 * try 4581.865 kHz
 
 ### Theory
+
+RTTY is a simple FSK (frequency shift keying) mode which transmits digital data at relatively low speeds without error correction. We use a simple but apparently quite well working decoder based on a DSP tutorial written by Norbert, HA2NON, adapted and extended for use in the UHSDR firmware. The demodulator filters both frequency and passes the energy difference through a simple 50Hz filter. The resulting signal is passed to a digital PLL which handles the bit decoding timing and a symbol decoder which then decodes the bitstream into RTTY characters.
+A nice example for a digital mode which existed for a long, long time. 
 
