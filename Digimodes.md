@@ -2,10 +2,10 @@ The UHSDR software supports two digimodes at the moment. Work is underway to imp
 
 Implemented modes:
 
-## FreeDV
+## FreeDV (Rx & Tx)
 ### How to operate
 ### Theory
-## RTTY
+## RTTY (Rx)
 ### How to operate
 * enable "Digital Modes" in Standard Menu
 * touch on blue box "DIGITAL" --> changes to orange and displays the digital mode
