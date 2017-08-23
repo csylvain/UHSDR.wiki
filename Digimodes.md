@@ -1,4 +1,4 @@
-The UHSDR software supports two digimodes at the moment. Work is underway to implement many more of these modes, potentially also supporting TX in digimode.
+The UHSDR software supports two digimodes at the moment. Work is underway to implement some more of these modes.
 
 Implemented modes:
 
@@ -12,9 +12,9 @@ Implemented modes:
 * touch box again until "RTTY" is displayed
 * change mode to RT-L (LSB) or RT-U (USB) according to desired RTTY mode
 * use filter bandwidth 1.4k BPF
-* with button G1 change orange focus to box BD
+* with button M1 change orange focus to box BD
 * with encoder 1 adjust baud rate (BD)
-* with button G2 change orange focus to box SFT
+* with button M2 change orange focus to box SFT
 * with encoder 2 adjust shift (SFT) 
 * adjust frequency until mark and space frequencies are accurately aligned with the vertical markers
 * if vertical markers are invisible, change their colour in Display Menu --> TX Carrier Colour
