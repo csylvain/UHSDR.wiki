@@ -3,6 +3,9 @@ The UHSDR software supports two digimodes at the moment. Work is underway to imp
 Implemented modes:
 
 ## FreeDV
-
+### How to operate
+### Theory
 ## RTTY
+### How to operate
+### Theory
 
