@@ -20,12 +20,12 @@ Implemented modes:
 * if vertical markers are invisible, change their colour in Display Menu --> TX Carrier Colour
 * enjoy RTTY being decoded and displayed as running text
  
-Ham RTTY:
+**Ham RTTY:**
 * RTTY LSB mode = RT-L
 * shift 170 Hz
 * 45.45 bauds
 
-Shipping RTTY broadcast (marine weather, warnings etc.) of the Deutscher Wetterdienst DWD:
+**Shipping RTTY broadcast (marine weather, warnings etc.) of the Deutscher Wetterdienst DWD:**
 * RTTY USB mode = RT-U
 * shift 450 Hz
 * 50 bauds 
