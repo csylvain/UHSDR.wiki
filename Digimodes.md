@@ -11,6 +11,7 @@ Implemented modes:
 * touch on blue box "DIGITAL" --> changes to orange and displays the digital mode
 * touch box again until "RTTY" is displayed
 * change mode to RT-L (LSB) or RT-U (USB) according to desired RTTY mode
+* use filter bandwidth 1.4k BPF
 * with button G1 change orange focus to box BD
 * with encoder 1 adjust baud rate (BD)
 * with button G2 change orange focus to box SFT
