@@ -53,11 +53,12 @@ A nice example for a digital mode which existed for a long, long time.
 ##Resources
 
 **RTTY**
-http://dp.nonoo.hu/projects/ham-dsp-tutorial/18-rtty-decoder-using-iir-filters/
 
-http://www.w7ay.net/site/Technical/ATC/
+http://dp.nonoo.hu/projects/ham-dsp-tutorial/18-rtty-decoder-using-iir-filters/ [the source of the RTTY algorithm used]
 
-http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html
+http://www.w7ay.net/site/Technical/ATC/ [Automatic threshold correction algorithm for RTTY]
 
-http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html
+http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html [how FlDigi does it]
+
+http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html [why you need a slow or no AGC for RTTY decoding]
 
