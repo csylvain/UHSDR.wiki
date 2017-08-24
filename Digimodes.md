@@ -77,3 +77,13 @@ https://github.com/ukhas/dl-fldigi/tree/master/src/cw_rtty [Fldigi source code: 
 
 http://freedv.org/tiki-index.php
 
+**CW**
+
+https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sent morse code incl. C source]
+
+https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
+
+
+
+
+
