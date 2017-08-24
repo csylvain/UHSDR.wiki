@@ -21,8 +21,9 @@ Implemented modes:
 ## RTTY (Rx)
 ### How to operate
 * select digital mode "RTTY" as described above
+* set AGC speed to very long (very slow) or (best) switch it off completely
 * change mode to RT-L (LSB aka normal polarity, Mark is the high RF frequency) or RT-U (USB aka reverse polarity, Mark is the lower RF frequency) according to desired RTTY mode
-* use filter bandwidth 1.4k BPF
+* use filter bandwidth 1.4k BPF --> do not try to use a very narrow bandwidth, this does not help the decoder, maybe it helps your ears, but the decoder needs relatively wide bandwidth to avoid distortion decoder errors
 * with button M1 change orange focus to box BD
 * with encoder 1 adjust baud rate (BD)
 * with button M2 change orange focus to box SFT
@@ -36,6 +37,7 @@ Implemented modes:
 * shift 170 Hz
 * 45.45 bauds
 * signals at 915 and 1085 Hz
+
 **Shipping RTTY broadcast (marine weather, warnings etc.) of the Deutscher Wetterdienst DWD:**
 * RTTY USB mode = RT-U
 * shift 450 Hz
@@ -47,4 +49,15 @@ Implemented modes:
 
 RTTY is a simple FSK (frequency shift keying) mode which transmits digital data at relatively low speeds without error correction. We use a simple but apparently quite well working decoder based on a DSP tutorial written by Norbert, HA2NON, adapted and extended for use in the UHSDR firmware. The demodulator filters both frequency and passes the energy difference through a simple 50Hz filter. The resulting signal is passed to a digital PLL which handles the bit decoding timing and a symbol decoder which then decodes the bitstream into RTTY characters.
 A nice example for a digital mode which existed for a long, long time. 
+
+##Resources
+
+**RTTY**
+http://dp.nonoo.hu/projects/ham-dsp-tutorial/18-rtty-decoder-using-iir-filters/
+
+http://www.w7ay.net/site/Technical/ATC/
+
+http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html
+
+http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html
 
