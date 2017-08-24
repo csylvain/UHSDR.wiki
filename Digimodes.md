@@ -79,7 +79,7 @@ http://freedv.org/tiki-index.php
 
 **CW**
 
-https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sent morse code incl. C source]
+https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sent morse code incl. C source, GNU GPL3]
 
 https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
 
