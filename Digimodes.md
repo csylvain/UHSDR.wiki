@@ -18,6 +18,10 @@ Implemented modes:
 ## FreeDV (Rx & Tx)
 ### How to operate
 ### Theory
+FreeDV is a digital voice mode designed for reception and transmission of voice on the HF bands. It uses a low bitrate voice coder-decoder (Codec 2) which is in the public domain (licensed under the GNU GPL). Decoding voice is possible down to signal-noise-ratios of 4dB. We are grateful to David Rowe for writing the source code and putting it into the public domain and also for answering questions and helping with design decisions for implementation of FreeDV into the UHSDR software.
+More details here:
+http://freedv.org/tiki-index.php?page=FreeDV+Specification
+
 ## RTTY (Rx)
 ### How to operate
 * select digital mode "RTTY" as described above
