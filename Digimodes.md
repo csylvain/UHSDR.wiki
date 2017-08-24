@@ -53,7 +53,8 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 
 ### Theory
 
-RTTY is a simple FSK (frequency shift keying) mode which transmits digital data at relatively low speeds without error correction. We use a simple but apparently quite well working decoder based on a DSP tutorial written by Norbert, HA2NON, adapted and extended for use in the UHSDR firmware. The demodulator filters both frequency and passes the energy difference through a simple 50Hz filter. The resulting signal is passed to a digital PLL which handles the bit decoding timing and a symbol decoder which then decodes the bitstream into RTTY characters.
+RTTY is a simple FSK (frequency shift keying) mode which transmits digital data at relatively low speeds without error correction. We use a simple but apparently quite well working decoder based on a DSP tutorial written by Norbert, HA2NON, adapted and extended for use in the UHSDR firmware. The demodulator filters both frequencies and passes the energy difference through a simple 50Hz filter. The resulting signal is passed to a digital PLL which handles the bit decoding timing and a symbol decoder which then decodes the bitstream into RTTY characters.
+We extended the decoder with code bits from FlDigi to implement ATC = automatic threshold correction. This is a technique to optimize the decision threshold level in the presence of selective fading and QRM. We implemented the "Optimal ATC" algorithm also used as the standard in FlDigi. For more information see: http://www.w7ay.net/site/Technical/ATC/
 A nice example for a digital mode which existed for a long, long time. 
 
 ## Resources
