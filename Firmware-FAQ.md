@@ -7,3 +7,5 @@ A: The upper right "Bndxx" is the name of the vfo band memory (switched using Ba
 ###### Q: Can I use the UHSDR firmware with the M0NKA bootloader?
 A: Yes, no issues known. However, you miss a lot of cool features such as update of bootloader (!) and firmware using the Mini-USB with standard software, no need to set P6 for bootloader updates. And the display-guided operation of the bootloader makes updating firmware a pleasure.
 
+###### Q: Can I use UHSDR firmware on mcHF board revision xy?
+A: Yes. There is no mcHF version where you cannot use UHSDR firmware. Because of there are some changes in hardware configurations (0R jumpers...) regarding LCD mode (SPI/parallel) or touchscreen handling maybe you first have to check correct jumper settings otherwise you will get malfunctions. You can find assitional informations in our [modification page](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications).
