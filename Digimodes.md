@@ -17,6 +17,8 @@ Implemented modes:
 
 ## FreeDV (Rx & Tx)
 ### How to operate
+* select digital mode "FREEDV" as described above
+* bla bla bla
 ### Theory
 FreeDV is a digital voice mode designed for reception and transmission of voice on the HF bands. It uses a low bitrate voice coder-decoder (Codec 2) which is in the public domain (licensed under the GNU GPL). Decoding voice is possible down to signal-noise-ratios of 4dB. We are grateful to David Rowe for writing the source code and putting it into the public domain and also for answering questions and helping with design decisions for implementation of FreeDV into the UHSDR software.
 More details here:
@@ -47,7 +49,7 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 * shift 450 Hz
 * 50 bauds 
 * signals at 915 and 1365 Hz
-* try 4581.865 kHz
+* try 4581.865 kHz, 7644.860 kHz, 10099.660 kHz, 11037.860 kHz or 14466.160 kHz
 
 ### Theory
 
@@ -65,4 +67,7 @@ http://www.w7ay.net/site/Technical/ATC/ [Automatic threshold correction algorith
 http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html [how FlDigi does it]
 
 http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html [why you need a slow or no AGC for RTTY decoding]
+
+**FREEDV**
+http://freedv.org/tiki-index.php
 
