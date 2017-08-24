@@ -71,6 +71,9 @@ http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html [how FlDigi does it]
 
 http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html [why you need a slow or no AGC for RTTY decoding]
 
+https://github.com/ukhas/dl-fldigi/tree/master/src/cw_rtty [Fldigi source code: CW and RTTY decoding]
+
 **FREEDV**
+
 http://freedv.org/tiki-index.php
 
