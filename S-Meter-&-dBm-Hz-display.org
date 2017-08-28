@@ -40,8 +40,8 @@ S-Meter:
 
 dBm display:
 - OFF
-- dBm (measures signal power)
-- dBm/Hz (measures power spectral density)
+- dBm (measured signal power in a selected bandwidth)
+- dBm/Hz (calculated power spectral density)
 
 User choice is now stored in EEPROM.  
   
