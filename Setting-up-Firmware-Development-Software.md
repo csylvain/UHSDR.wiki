@@ -123,6 +123,10 @@ Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarm
 
 Do not forget to install the packs for the STM32F4 processor (or STM32F7 if you are using F7 based hardware). Detailed instructions for this step may appear here in future.
 
+**Important Hint**
+If you upgrade your Eclipse installation moslty during upgrade you will get a box which points to a new/different workspace folder. It us mandatory to choose a new workspace like it is proposed. Later you import UHSDR project again and all will work fine. If you use workspace which was created by a former Eclipse version you will run into trouble.
+
+
 #### EmBitz IDE
 
 See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
