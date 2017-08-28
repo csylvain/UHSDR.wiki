@@ -4,7 +4,7 @@ Most of the bits that make the mcHF a radio, are performed in software using DSP
 
 Currently there are three methods of getting the firmware onto the radio
 
-1. Upgrading via USB Key or USB cable (described below). This requires the DF8OE bootloader to be installed first. See below for instructions. Upgrade of the bootloader (not only firmware) is possible with this method using a USB cable.
+1. Upgrading via USB Key or USB cable (described below). This requires the UHSDR bootloader to be installed first. See below for instructions. Upgrade of the bootloader (not only firmware) is possible with this method using a USB cable.
 1. Uploading using ST-Link Debugger. This is for expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. It requires a working bootloader to be installed first (which one does not matter). Upgrade of the  bootloader (not only firmware) is possible with this method.
 1. [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519). Requires M0NKA bootloader 0.0.14 to be installed first. Bootloader update not possible with this method.
 
@@ -24,7 +24,7 @@ Currently there are three methods of getting the firmware onto the radio
 
 ## Updating via USB Stick or USB cable [Cable requires bootloader 2.2.3 or newer]
 
-The DF8OE bootloader supports two different approaches for updating. The first approach is to use a USB drive holding the firmware, the second approach uses a PC, some standard PC software (Windows, MacOS & Linux) and a USB cable.
+The UHSDR bootloader supports two different approaches for updating. The first approach is to use a USB drive holding the firmware, the second approach uses a PC, some standard PC software (Windows, MacOS & Linux) and a USB cable.
 
 The drive approach has certain benefits and limitations:
 * no need of a computer connection
@@ -40,14 +40,14 @@ The cable approach has certain benefits:
 ## Using older bootloaders older than 2.2.3 
 This is no longer recommended. Older bootloaders have shown issues in detecting certain USB drives, and they don't have the bootloader update capabilities (or any ability to update via USB cable). However, if you have an older bootloader installed and it works fine for you, you can keep using it. Be aware that the development team does not test if these old bootloaders will continue to work in the future.
 
-### Bootloader DF8OE Version 2.2.3 and newer
+### Bootloader UHSDR/DF8OE Version 2.2.3 and newer
 
-Just to make sure: Since DF8OE Bootloader Version 2.0.0 has been issued, the USB stick must be plugged in the big USB-A plug only. Modifications to the original hardware of mcHF boards is not required. 
+Just to make sure: Since DF8OE Bootloader Version 2.0.0  (now called UHSDR bootloader) has been issued, the USB stick must be plugged in the big USB-A plug only. Modifications to the original hardware of mcHF boards is not required. 
 
 The USB cable (if being used) will go into the small Mini-USB plug of the mcHF. If you intend to use the drive approach, you don't need the cable but it won't harm. Vice versa, if you want to use the cable approach a connected drive will not harm.
 
-### Initial Install of The DF8OE Bootloader 2.2.3 or Newer
-You must program the DF8OE bootloader to the mcHF using a so called DFU update program. You can find the necessary bootloader.dfu or bl-mchf.dfu (for newer builds) file in every branch on this GitHub, it is strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing the bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
+### Initial Install of The UHSDR/DF8OE Bootloader 2.2.3 or Newer
+You must program the DF8OE/UHSDR bootloader to the mcHF using a so called DFU update program. You can find the necessary bootloader.dfu or bl-mchf.dfu (for newer builds) file in every branch on this GitHub, it is strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing the bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
 After programming this bootloader the mcHF is ready for getting firmware or bootloader updates via USB stick or USB cable. 
 
 ## Update Procedure
