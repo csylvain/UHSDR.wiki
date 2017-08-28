@@ -24,7 +24,7 @@ FreeDV is a digital voice mode designed for reception and transmission of voice 
 More details here:
 http://freedv.org/tiki-index.php?page=FreeDV+Specification
 
-## RTTY
+## RTTY (RX & TX)
 ### How to operate
 * select digital mode "RTTY" as described above
 * set AGC speed to very long (very slow) or (best) switch it off completely
