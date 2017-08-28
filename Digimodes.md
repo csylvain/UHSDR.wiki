@@ -24,7 +24,7 @@ FreeDV is a digital voice mode designed for reception and transmission of voice 
 More details here:
 http://freedv.org/tiki-index.php?page=FreeDV+Specification
 
-## RTTY (Rx)
+## RTTY
 ### How to operate
 * select digital mode "RTTY" as described above
 * set AGC speed to very long (very slow) or (best) switch it off completely
@@ -50,6 +50,22 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 * 50 bauds 
 * signals at 915 and 1365 Hz
 * try 4581.865 kHz, 7644.860 kHz, 10099.660 kHz, 11037.860 kHz or 14466.160 kHz
+### RTTY TX (Experimental)
+
+#### Using CW Keyer Input
+ * Switch CW Keyer Mode (CW menu) to Iambic or Ultimate
+ * Set CW TX RX delay (CW menu) high enough so that RTTY keeps transmitting between your morse letters
+ * As soon as you start using the keyer, your decode morse code will be sent out as RTTY (or idle RTTY is sent)
+
+#### Using USB Keyboard Input
+Simple RTTY TX via USB Keyboard now possible, most but not all USB keyboards work. Keyboard layout is QWERTY, no matter what the keyboard says.
+
+ * Switch CW Keyer Mode to Straight (disables RTTY CW Keyer Input)
+ * Now select desired RTTY mode
+ * Hit F1 on keyboard to start TX (or press PTT)
+ * Enter text, text is immediately sent out
+ * Hit F2 on keyboard to stop TX (or press Tune twice)
+ * You can also enter text before you press F1, it is stored and sent when you start TX.
 
 ### Theory
 
