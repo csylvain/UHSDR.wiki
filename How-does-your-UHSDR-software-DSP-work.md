@@ -218,7 +218,7 @@ Moseley, N.A. & C.H. Slump (2006): A low-complexity feed-forward I/Q imbalance c
 
 PA0RWE, R. (2015): Stand-alone SDR ontvanger met de PSoC. - Benelux QRP Club Nieuwsbrief 156: 19-21.[see also: http://pa0rwe.nl]
 
-Pratt, W. (2017): WDSP guide. - Using WDSP - for software developers. - [https://github.com/TAPR/OpenHPSDR-wdsp/blob/master/WDSP%20Guide.pdf]
+Pratt, W. (2017): WDSP guide. - Using WDSP - for software developers. - https://github.com/TAPR/OpenHPSDR-wdsp/blob/master/WDSP%20Guide.pdf
 
 Smith, D. (1998): Signals, Samples and Stuff: A DSP Tutorial (Part 1). – QEX Mar/Apr 1998: 3-16.[see also the other three parts: http://www.arrl.org/software-defined-radio]
 
