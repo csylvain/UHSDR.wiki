@@ -21,9 +21,13 @@ However, another usage of this method could be a fine tuning graphical helper fo
 You could do the following:
 
 •  we have the FFT already done for spectrum display/waterfall display 
+
 •  take the bins from the display FFT and search in the bins that are in the filter passband (which is usually quite narrow in CW) for the loudest signal (do averaging over several FFT loops). Note the number of that bin 
+
 •  take the signal values of that bin, the bin below and the bin above (do that several times and average to account for pauses between the dits and dahs) and calculate a three-bin quadratic interpolation to exactly determine the frequency of that signal (with the formula shown above) 
+
 •  calculate the deviation of the received CW signal from Rx frequency +- CW sidetone 
+
 •  show this deviation graphically inside the spectrum display or waterfall display
 
 This method should be accurate to at least 5Hz in the lowest magnify mode (1x) and become even more accurate with higher magnify modes.
