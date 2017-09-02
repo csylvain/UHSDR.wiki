@@ -6,12 +6,12 @@ accurate tuning to the carrier:
 1. determine the bin numbers, between which the maximum FFT magnitude is being searched for(bins within the passband, as I can use different USB & LSB bandwidths in DSB tuning (passband tuning) mode)
 2. search for maximum FFT magnitude value in that frequency range
 3. coarse tune to that bin (delta = deltabins * binBW)
-4. interpolate with three‐point‐quadratic interpolater (equation (4) of Jacobsen &Kootsookos 2007) with the three bins in the centre of my frequency 
+4. interpolate with three‐point‐quadratic interpolater (equation (4) of Jacobsen & Kootsookos 2007) with the three bins in the centre of my frequency 
 5. fine tune: set freq to that interpolation ‐‐> delta = binBW * (1.36 * (bin3 ‐ bin1)) / (bin1 + bin2 +
 bin3); for maximum accuracy, this requires the FFT window type to be set to Hanning !
 6. done!
 
-I tested several formulas: The 2007 paper by Jacobsen &Kootsookos had the final implementation formula. As I used a complex FFT library, that already calculated magnitudes, I was looking for a formula for magnitudes. Also I wanted to use Hanning, so their equation (4) solved my problem: delta = binBW * (1.36 * (bin3 ‐ bin1)) / (bin1 + bin2 + bin3);
+I tested several formulas (eg. Lyons (2011)): The paper by Jacobsen & Kootsookos (2007) had the final implementation formula. As I used a complex FFT library, that already calculated magnitudes, I was looking for a formula for magnitudes. Also I wanted to use Hanning, so their equation (4) solved my problem: delta = binBW * (1.36 * (bin3 ‐ bin1)) / (bin1 + bin2 + bin3);
 This is astonishingly accurate! With a fs = 48000Hz and 256point FFT I have an accuracy of 2‐3Hz with
 strong signals, and 4‐5Hz with very noisy signals. Thats perfect with a binBW of 187.5Hz in my view.
 
@@ -32,3 +32,11 @@ You could do the following:
 
 This method should be accurate to at least 5Hz in the lowest magnify mode (1x) and become even more accurate with higher magnify modes.
 The plan is to implement this CW zero beat tuning helper in the next weeks until October/November 2017. 
+
+Jacobsen, & Kootsookos (2007): Fast, accurate frequency estimators. - IEEE SIGNAL PROCESSING MAGAZINE [125] MAY 2007. https://www.researchgate.net/publication/3321864_Fast_Accurate_Frequency_Estimators_DSP_Tips_Tricks
+
+Lyons, R.S. (2011): Understanding Digital Signal Processing, Prentice-Hall, 3rd Ed. 
+
+http://www.embedded.com/design/configurable-systems/4007643/DSP-Tricks-Spectral-peak-location-algorithm
+
+
