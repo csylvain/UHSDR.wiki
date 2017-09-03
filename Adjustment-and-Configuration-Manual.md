@@ -33,11 +33,11 @@ If you finished the PA and you can measure HF output coming out of the mcHF in T
 1. Enter "PA Configuration Menu", "PA Bias".
 1. Setting must be "0" (if not - correct it after pressing PTT).
 1. Press PTT without talking into microphone. It is important that *no RF is produced*.
-1. Now the indicated current is the "start mark"
-1. Now adjust bias so that current is 500mA. (_It should be at least higher than this "start mark"._)
+1. The measured current at this point is the "start mark"
+1. Now adjust bias so that measure current is 500mA higher than this "start mark". E.g. you measure 460mA in the previous step, so the target current is around 960mA (460+500).
 
 ### TX: RF Power Adjustment  
-Before this step the PA Bias should be set 500mA, using the previous steps. 
+Before this step the PA Bias *must* be set using the previous steps.  
 It is mandatory to connect a dummy load or properly tuned antenna.
 You will need a way to measure the generated RF power. Best is to use an oscilloscope or proper RF power meter. The power meter of the mcHF can be used but since it is not calibrated initially, it is only a rough estimation tool.
 
