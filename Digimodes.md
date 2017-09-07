@@ -99,7 +99,8 @@ https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sen
 
 https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
 
+**PSK31**
 
-
+https://github.com/gmtii/STM32-SDR/blob/master/STM32-SDR/code/main/src/PSK_Det.c
 
 
