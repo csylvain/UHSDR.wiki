@@ -101,6 +101,6 @@ https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse co
 
 **PSK31**
 
-https://github.com/gmtii/STM32-SDR/blob/master/STM32-SDR/code/main/src/PSK_Det.c
+https://github.com/gmtii/STM32-SDR/blob/master/STM32-SDR/code/main/src/PSK_Det.c [PSK31 decoding and encoding, source code under GNU GPL]
 
 
