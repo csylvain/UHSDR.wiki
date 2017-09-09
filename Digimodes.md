@@ -75,6 +75,34 @@ We extended the decoder with code bits from FlDigi to implement ATC = automatic 
 
 A nice example for a digital mode which existed for a long, long time. 
 
+## CW Decoder
+### Adjustments
+THRESHOLD - this adjusts
+
+
+CW decoder enable - ON/OFF
+- Switches the CW decoder ON or OFF. This is possible in every mode, the decoder works on basis of the audio signal. Honestly, this is only useful, if you have a narrow filter and a one sideband mode, eg. 300Hz/700Hz in LSB or CW-L. Do not combine this with RTTY demodulation mode, this will produce garbage ;-)
+
+Signal threshold:
+- Zuerst muss man diesen Schwellenwert so einstellen, dass die rote LED im Rhythmus der gehörten Morsezeichen aufblinkt. Dann ist man fertig mit dieser Einstellung. Diese Einstellung ist abhängig vom Bandrauschen, Antennenrauschen etc. und natürlich von der Signalstärke des gehörten Signals. Es ist vermutlich erforderlich, bei unterschiedlich starken Signalen des QSO-Partners diesen Wert relativ oft nachzustellen
+
+Goertzel averager:
+- gibt an, wieviele zurückliegende Signal-Werte zur Mittelwertbildung des zu dekodierenden gehörten Signals herangezogen werden (von 1 bis 20). Vorsicht, bei schnellem Umstellen stürzt die Software schon mal gerne ab und ist nur noch durch Ziehen des Steckers wieder zu erwecken.
+
+Blocksize
+Um das Signal herauszufiltern, wird der sog. Goertzel-Algorithmus verwendet. Ähnlich wie bei der FFT benötigt man dazu eine bestimmte Anzahl samples (hier Blocksize genannt). Die samples sind ja Messungen der Eingangsspannung, die 48000 mal pro sec durchgeführt wird. Aus diesen Blocksize samples wird ein Goertzel-Wert berechnet, der die Signalspannung zu diesem Zeitpunkt auf der sidetone-Frequenz repräsentiert. Die Blocksize kann man von 8 bis 128 ändern.
+
+AGC for decoder ON/OFF
+Der Decoder muss ja beim threshold sehr genau eingestellt werden. Das kann man auch durch eine spezielle Decoder-AGC erledigen lassen.
+
+Noise cancel ON/OFF
+ein spezieller noise cancel-Algorithmus für den Decoder.
+
+Spike cancel OFF/SPIKE/SHORT
+noch ein spike cancel-Algorithmus, der sehr kurze Impulse ignorieren hilft. Hat drei wählbare Optionen: OFF/SPIKE/SHORT
+
+Use 3 Goertzels
+kommt evtl. noch, zur Zeit ohne Funktion
 ## Resources
 
 **RTTY**
