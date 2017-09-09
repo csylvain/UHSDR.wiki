@@ -82,7 +82,7 @@ A nice example for a digital mode which existed for a long, long time.
 - Switches the CW decoder ON or OFF. This is possible in every mode, the decoder works on basis of the audio signal. Honestly, this is only useful, if you have a narrow filter and a one sideband mode, eg. 300Hz/700Hz in LSB or CW-L. Do not combine this with RTTY demodulation mode, this will produce garbage ;-)
 
 **Signal threshold:**
-- Adjust this threshold while checking the red LED until the red LED is modulated with the rhythm of the CW signal you are listening to. This adjustment is dependent on the signal strength of your CW station and band and antenna noise. So you would likely have to adjust this threshold when changing bands, antennas, or frequency.
+- Adjust this threshold while checking the red LED until the red LED is modulated with the rhythm of the CW signal you are listening to. This adjustment is dependent on the signal strength of your CW station and band and antenna noise. So you would likely have to adjust this threshold when changing bands, antennas, or frequency. ATTENTION: the audio signal has to match the pitch of your CW sidetone.
 
 **Goertzel averager:**
 - this gives the number of values back in time which contribute to averaging the Goertzel value. High values == stronger averaging. Beware, do not adjust this value to fast, your software may get stuck and you can only bring life back to your rig by cutting down the power supply.
