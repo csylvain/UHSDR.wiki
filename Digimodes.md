@@ -88,19 +88,20 @@ A nice example for a digital mode which existed for a long, long time.
 - this gives the number of values back in time which contribute to averaging the Goertzel value. High values == stronger averaging. Beware, do not adjust this value to fast, your software may get stuck and you can only bring life back to your rig by cutting down the power supply.
 
 **Blocksize**
-Um das Signal herauszufiltern, wird der sog. Goertzel-Algorithmus verwendet. Ähnlich wie bei der FFT benötigt man dazu eine bestimmte Anzahl samples (hier Blocksize genannt). Die samples sind ja Messungen der Eingangsspannung, die 48000 mal pro sec durchgeführt wird. Aus diesen Blocksize samples wird ein Goertzel-Wert berechnet, der die Signalspannung zu diesem Zeitpunkt auf der sidetone-Frequenz repräsentiert. Die Blocksize kann man von 8 bis 128 ändern.
+- in order to be able to filter out and determine the real time signal strength of the CW impulses, we use the Goertzel algorithm. Similar to an FFT, we need a certain no. of samples and calculate the magnitude from the sample levels. The number of samples used for one signal magnitude value is called "Blocksize". Blocksize can be changed from 8 to 128 in steps of 8 samples. 
 
-AGC for decoder ON/OFF
-Der Decoder muss ja beim threshold sehr genau eingestellt werden. Das kann man auch durch eine spezielle Decoder-AGC erledigen lassen.
+**AGC for decoder ON/OFF** --> not yet working
+- the threshold has to be adjusted very carefully for the signal to be decoded efficiently. You can let the software do this with a special Decoder-AGC.
 
-Noise cancel ON/OFF
-ein spezieller noise cancel-Algorithmus für den Decoder.
+**Noise cancel ON/OFF**
+- a special noise canceling algorithm for the decoder.
 
-Spike cancel OFF/SPIKE/SHORT
-noch ein spike cancel-Algorithmus, der sehr kurze Impulse ignorieren hilft. Hat drei wählbare Optionen: OFF/SPIKE/SHORT
+**Spike cancel OFF/SPIKE/SHORT**
+- yet another spike cancelling algorithm, which helps the decoder to ignore short noise impulses. Has three options: OFF/SPIKE cancelling/SHORT spikes cancelling
 
-Use 3 Goertzels
-kommt evtl. noch, zur Zeit ohne Funktion
+**Use 3 Goertzels**
+- may come in the future, there is nothing to choose here yet
+
 ## Resources
 
 **RTTY**
