@@ -77,19 +77,17 @@ A nice example for a digital mode which existed for a long, long time.
 
 ## CW Decoder
 ### Adjustments
-THRESHOLD - this adjusts
 
-
-CW decoder enable - ON/OFF
+**CW decoder enable - ON/OFF**
 - Switches the CW decoder ON or OFF. This is possible in every mode, the decoder works on basis of the audio signal. Honestly, this is only useful, if you have a narrow filter and a one sideband mode, eg. 300Hz/700Hz in LSB or CW-L. Do not combine this with RTTY demodulation mode, this will produce garbage ;-)
 
-Signal threshold:
-- Zuerst muss man diesen Schwellenwert so einstellen, dass die rote LED im Rhythmus der gehörten Morsezeichen aufblinkt. Dann ist man fertig mit dieser Einstellung. Diese Einstellung ist abhängig vom Bandrauschen, Antennenrauschen etc. und natürlich von der Signalstärke des gehörten Signals. Es ist vermutlich erforderlich, bei unterschiedlich starken Signalen des QSO-Partners diesen Wert relativ oft nachzustellen
+**Signal threshold:**
+- Adjust this threshold while checking the red LED until the red LED is modulated with the rhythm of the CW signal you are listening to. This adjustment is dependent on the signal strength of your CW station and band and antenna noise. So you would likely have to adjust this threshold when changing bands, antennas, or frequency.
 
-Goertzel averager:
-- gibt an, wieviele zurückliegende Signal-Werte zur Mittelwertbildung des zu dekodierenden gehörten Signals herangezogen werden (von 1 bis 20). Vorsicht, bei schnellem Umstellen stürzt die Software schon mal gerne ab und ist nur noch durch Ziehen des Steckers wieder zu erwecken.
+**Goertzel averager:**
+- this gives the number of values back in time which contribute to averaging the Goertzel value. High values == stronger averaging. Beware, do not adjust this value to fast, your software may get stuck and you can only bring life back to your rig by cutting down the power supply.
 
-Blocksize
+**Blocksize**
 Um das Signal herauszufiltern, wird der sog. Goertzel-Algorithmus verwendet. Ähnlich wie bei der FFT benötigt man dazu eine bestimmte Anzahl samples (hier Blocksize genannt). Die samples sind ja Messungen der Eingangsspannung, die 48000 mal pro sec durchgeführt wird. Aus diesen Blocksize samples wird ein Goertzel-Wert berechnet, der die Signalspannung zu diesem Zeitpunkt auf der sidetone-Frequenz repräsentiert. Die Blocksize kann man von 8 bis 128 ändern.
 
 AGC for decoder ON/OFF
