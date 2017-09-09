@@ -176,6 +176,8 @@ This is only valid for mcHF PCB rev 0.6
 - 24LC256 (32kb) 24LC512 (64kb), 24LC1026 (128kb) and AT24CM02 (256kb)
 : for all these you must desolder pin3 and tie it to GND i.e. pin2 or pin4
 
+The 24LC1025 is easy to fit on the backside of the UI Revision  0.6 board and is the soic8 type.
+
 #### UI-04-N-025 / UI-05-N-025 / UI-06-N-025 Switch LCD to SPI mode (Optional, please read the newsgroup)
 By default the UHSDR software supports both HY28A and the newer HY28B (sold after 01/2015) in parallel mode.
 
