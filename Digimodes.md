@@ -76,7 +76,7 @@ We extended the decoder with code bits from FlDigi to implement ATC = automatic 
 A nice example for a digital mode which existed for a long, long time. 
 
 ## CW Decoder
-We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could motivate hams to learn CW!
+We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could even motivate hams to learn CW from scratch!
 The decoder code has been adapted from Lofturs´ implementation of an algorithm designed in 1973 (for military use on a "modern" microcomputer, see reference below). Thanks, Loftur, for putting your code under the GNU GPL license!
 
 ### Adjustments
@@ -108,7 +108,7 @@ Use a slow or very slow AGC or no AGC in your audio path. Make sure you have tun
 
 
 ### Theory
-The decoder works as follows:
+The decoder works as follows (see Guenther 1973 for details):
 - collect a block of samples (with size "Blocksize")
 - calculate one "optimized Goertzel" magnitude value from this block of samples [Goertzel algorithm works like an FFT, giving you the magnitude of a signal for a given frequency --> the CW sidetone frequency you are listening to]
 - lowpass filter the magnitude values ("averager")
@@ -142,6 +142,8 @@ http://freedv.org/tiki-index.php
 **CW**
 
 https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sent morse code incl. C source, GNU GPL3]
+
+Guenther, J.A. (1973): Machine recognition of hand-sent morse code suing the pdp-12 computer. - Air Force Institute of Technology Wright-Patterson Air Force Base, Ohio. []
 
 https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
 
