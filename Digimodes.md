@@ -1,6 +1,6 @@
-The UHSDR software supports two digimodes (FreeDV, RTTY) at the moment. Work is underway to implement some more modes.
+The UHSDR software supports three digimodes (FreeDV, RTTY, and CW) at the moment. Work is underway to implement some more modes.
 
-Common for all digital modes:
+Common for all digital modes (except for CW decoding, see below):
 * Once only: enable "Digital Modes" in Standard Menu
 * With touchscreen 
   * touch on blue box "DIGITAL" --> changes to orange and displays the digital mode
