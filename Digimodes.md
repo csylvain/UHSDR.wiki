@@ -76,6 +76,9 @@ We extended the decoder with code bits from FlDigi to implement ATC = automatic 
 A nice example for a digital mode which existed for a long, long time. 
 
 ## CW Decoder
+We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could motivate hams to learn CW!
+The decoder code has been adapted from Lofturs´ implementation of an algorithm designed in 1973 (for military use on a "modern" microcomputer, see reference below).
+
 ### Adjustments
 
 **CW decoder enable - ON/OFF**
