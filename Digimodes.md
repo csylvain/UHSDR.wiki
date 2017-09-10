@@ -126,7 +126,7 @@ The decoder works as follows (see Guenther 1973 for details):
 - the characters and the inter-character-spaces are then sent to the printer routine which prints them out on the display
 - One very important addition is an error correction routine which -in the case of a sequence of dits and dahs that can not be assigned to a character in the look-up-table- tries out several possibilities to eliminate single dots in order to finally match the dit/dah sequence to existing characters in the look out table. Also the error correction tries to correct too short character spaces
 - So, we are finally there: a sequence of characters and spaces which hopefully matches the transmitted CW message to a certain extent
-- Please note that still -in 2017!- there is no algorithm which performs better on decoding of CW signals than the human ear of trained CW experts! Even highly sophisticated machine learning algorithms -which are heavily processor-intense and will never run on such a small processor in the mcHF or similar hardware- do not perform better than trained CW operators.
+[b]Please note that still -in 2017!- there is no algorithm which performs better on decoding of CW signals than the human ear/brain of trained CW experts! Even highly sophisticated machine learning algorithms do not perform better than trained CW operators.[/b]
  
 ## Resources
 
