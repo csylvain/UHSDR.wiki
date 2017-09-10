@@ -78,6 +78,8 @@ A nice example for a digital mode which existed for a long, long time.
 ## CW Decoder
 We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could even motivate hams to learn CW from scratch!
 The decoder code has been adapted from Lofturs´ implementation of an algorithm designed by Guenther (1973) (for military use on a "modern" microcomputer (modern in the seventies!), see reference below). Thanks, Loftur, for putting your code under the GNU GPL license!
+Please note that the CW decoder is definitely not better than your ear-brain interface. This is also expressed by the huge amount of scientific effort still recently put into developing new algorithms to decode CW (eg. Zhang et al. 2006, Wu et al. 2010, Wang et al. 2016 and the "Machine Learning Challenge" in 2014: http://ag1le.blogspot.de/2014/09/morse-learning-machine-challenge.html). 
+So, for the moment, there seems to be no better CW decoder available than your ears and brain working together (which is somehow appeasing and alarming at the same time ;-)). 
 
 ### Adjustments
 Use a slow or very slow AGC or no AGC in your audio path. Make sure you have tuned to the CW station properly assuring that the audio pitch of the station matches your sidetone frequency (because the CW decoder only "hears" CW signals which are on the pitch of your selected sidetone frequency). 
@@ -151,6 +153,14 @@ https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sen
 Guenther, J.A. (1973): Machine recognition of hand-sent morse code suing the pdp-12 computer. - Air Force Institute of Technology Wright-Patterson Air Force Base, Ohio. [http://www.dtic.mil/dtic/tr/fulltext/u2/786492.pdf]
 
 https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
+
+ZHANG, R.B., HE, L.G. & X.-Y. LI (2006): Automatic detection and recognition of Morse signal in strong noise environment. [http://en.cnki.com.cn/Article_en/CJFDTOTAL-HEBG200601023.htm]
+
+WU et al. (2010): Design and Implementation of Morse Code Recognition Based on Finite State Machines. [http://en.cnki.com.cn/Article_en/CJFDTOTAL-WJFZ201005045.htm]
+
+WANG et al. (2016): An Automatic Decoding Method for Morse Signal based on Clustering Algorithm. - Advances in Intelligent Information Hiding and Multimedia Signal Processing pp 235-242 [https://link.springer.com/chapter/10.1007/978-3-319-50209-0_29]
+
+
 
 **PSK31**
 
