@@ -80,6 +80,7 @@ We know that experienced CW operators do not need this feature (and will probabl
 The decoder code has been adapted from Lofturs´ implementation of an algorithm designed in 1973 (for military use on a "modern" microcomputer, see reference below). Thanks, Loftur, for putting your code under the GNU GPL license!
 
 ### Adjustments
+Use a slow or very slow AGC or no AGC in your audio path. Make sure you have tuned to the CW station properly assuring that the audio pitch of the station matches your sidetone frequency (because the CW decoder only "hears" CW signals which are on the pitch of your selected sidetone frequency). 
 
 **CW decoder enable - ON/OFF**
 - Switches the CW decoder ON or OFF. This is possible in every mode, the decoder works on basis of the audio signal. Honestly, this is only useful, if you have a narrow filter and a one sideband mode, eg. 300Hz/700Hz in LSB or CW-L. Do not combine this with RTTY demodulation mode, this will produce garbage ;-)
