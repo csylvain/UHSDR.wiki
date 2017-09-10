@@ -78,17 +78,6 @@ A nice example for a digital mode which existed for a long, long time.
 ## CW Decoder
 We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could motivate hams to learn CW!
 The decoder code has been adapted from Lofturs´ implementation of an algorithm designed in 1973 (for military use on a "modern" microcomputer, see reference below). Thanks, Loftur, for putting your code under the GNU GPL license!
-The decoder works as follows:
-- collect a block of samples (with size "Blocksize")
-- calculate one "optimized Goertzel" magnitude value from this block of samples [Goertzel algorithm works like an FFT, giving you the magnitude of a signal for a given frequency --> the CW sidetone frequency you are listening to]
-- lowpass filter the magnitude values ("averager")
-- automatic gain control for these values ("AGC")
-- determine whether we have a pulse or a space by comparing the magnitude level to a "threshold"
-- noise canceling: determine whether two consecutive magnitude values are the "same" (pulse/space) and accepting only when this is true
-- light the red LED when we have a pulse
-- shut off the red LED when we have a space
-- the pulses and spaces and the time length of these pulses and spaces are stored in a ring buffer
-- 
 
 ### Adjustments
 
@@ -115,6 +104,21 @@ The decoder works as follows:
 
 **Use 3 Goertzels**
 - may come in the future, there is nothing to choose here yet
+
+
+### Theory
+The decoder works as follows:
+- collect a block of samples (with size "Blocksize")
+- calculate one "optimized Goertzel" magnitude value from this block of samples [Goertzel algorithm works like an FFT, giving you the magnitude of a signal for a given frequency --> the CW sidetone frequency you are listening to]
+- lowpass filter the magnitude values ("averager")
+- automatic gain control for these values ("AGC")
+- determine whether we have a pulse or a space by comparing the magnitude level to a "threshold"
+- noise canceling: determine whether two consecutive magnitude values are the "same" (pulse/space) and accepting only when this is true
+- light the red LED when we have a pulse
+- shut off the red LED when we have a space
+- the pulses and spaces and the time length of these pulses and spaces are stored in a ring buffer
+- 
+
 
 ## Resources
 
