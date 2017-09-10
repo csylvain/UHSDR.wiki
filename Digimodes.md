@@ -93,9 +93,6 @@ Use a slow or very slow AGC or no AGC in your audio path. Make sure you have tun
 **Signal threshold:**
 - Adjust this threshold while checking the red LED until the red LED is modulated with the rhythm of the CW signal you are listening to. This adjustment is dependent on the signal strength of your CW station and band and antenna noise. So you would likely have to adjust this threshold when changing bands, antennas, or frequency. ATTENTION: the audio signal has to match the pitch of your CW sidetone.
 
-**Goertzel averager:**
-- this gives the number of values back in time which contribute to averaging the Goertzel value. High values == stronger averaging. Beware, do not adjust this value to fast, your software may get stuck and you can only bring life back to your rig by cutting down the power supply.
-
 **Blocksize**
 - in order to be able to filter out and determine the real time signal strength of the CW impulses, we use the Goertzel algorithm. Similar to an FFT, we need a certain no. of samples and calculate the magnitude from the sample levels. The number of samples used for one signal magnitude value is called "Blocksize". Blocksize can be changed from 8 to 128 in steps of 8 samples. 
 
