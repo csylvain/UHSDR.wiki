@@ -96,9 +96,6 @@ Use a slow or very slow AGC or no AGC in your audio path. Make sure you have tun
 **Blocksize**
 - in order to be able to filter out and determine the real time signal strength of the CW impulses, we use the Goertzel algorithm. Similar to an FFT, we need a certain no. of samples and calculate the magnitude from the sample levels. The number of samples used for one signal magnitude value is called "Blocksize". Blocksize can be changed from 8 to 128 in steps of 8 samples. 
 
-**AGC for decoder ON/OFF** --> not yet working
-- the threshold has to be adjusted very carefully for the signal to be decoded efficiently. You can let the software do this with a special Decoder-AGC.
-
 **Noise cancel ON/OFF**
 - a special noise canceling algorithm for the decoder.
 
