@@ -77,7 +77,7 @@ A nice example for a digital mode which existed for a long, long time.
 
 ## CW Decoder
 We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could even motivate hams to learn CW from scratch!
-The decoder code has been adapted from Lofturs´ implementation of an algorithm designed in 1973 (for military use on a "modern" microcomputer, see reference below). Thanks, Loftur, for putting your code under the GNU GPL license!
+The decoder code has been adapted from Lofturs´ implementation of an algorithm designed by Guenther (1973) (for military use on a "modern" microcomputer (modern in the seventies!), see reference below). Thanks, Loftur, for putting your code under the GNU GPL license!
 
 ### Adjustments
 Use a slow or very slow AGC or no AGC in your audio path. Make sure you have tuned to the CW station properly assuring that the audio pitch of the station matches your sidetone frequency (because the CW decoder only "hears" CW signals which are on the pitch of your selected sidetone frequency). 
@@ -118,9 +118,14 @@ The decoder works as follows (see Guenther 1973 for details):
 - light the red LED when we have a pulse
 - shut off the red LED when we have a space
 - the pulses and spaces and the time length of these pulses and spaces are stored in a ring buffer
-- 
-
-
+- the ring buffer is used to INITIALIZE the decoder: a set of equations from Guenther (1973) is used to determine the speed (WPM) of the received CW message, i.e. the length of dots, dashes and inter-character and inter-word spaces. This is the essential step for decoding the message
+- then the message stored in the ring buffer is being decoded by the DATA RECOGNITION routine using the timing information from the initialization --> this produces another data buffer with all the dits and dahs and spaces of the message
+- the dits and dahs are then interpreted in the CHARCATER IDENTIFICATION routine, where basically a look-up-table is used to interpret the dits and dahs as characters
+- the characters and the inter-character-spaces are then sent to the printer routine which prints them out on the display
+- One very important addition is an error correction routine which -in the case of a sequence of dits and dahs that can not be assigned to a character in the look-up-table- tries out several possibilities to eliminate single dots in order to finally match the dit/dah sequence to existing characters in the look out table. Also the error correction tries to correct too short character spaces
+- So, we are finally there: a sequence of characters and spaces which hopefully matches the transmitted CW message to a certain extent
+- Please not that still -in 2017!- there is no algorithm which performs better on decoding of CW signals than the human ear of trained CW experts! Even highly sophisticated machine learning algorithms -which are heavily processor-intense and will never run on such a small processor in the mcHF or similar hardware- do not perform better than trained CW operators.
+ 
 ## Resources
 
 **RTTY**
@@ -143,7 +148,7 @@ http://freedv.org/tiki-index.php
 
 https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sent morse code incl. C source, GNU GPL3]
 
-Guenther, J.A. (1973): Machine recognition of hand-sent morse code suing the pdp-12 computer. - Air Force Institute of Technology Wright-Patterson Air Force Base, Ohio. []
+Guenther, J.A. (1973): Machine recognition of hand-sent morse code suing the pdp-12 computer. - Air Force Institute of Technology Wright-Patterson Air Force Base, Ohio. [http://www.dtic.mil/dtic/tr/fulltext/u2/786492.pdf]
 
 https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
 
