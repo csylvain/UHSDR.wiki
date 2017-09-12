@@ -9,6 +9,7 @@ A small green box is displayed on the left side of the display above the DSP box
 * enable CW decoder in CW menu
 * adjust CW decoder threshold, so that CW station modulates the red LED
 * change Demod_mode to CW
+* for highest frequency estimation accuracy: set display menu "spectrum FFT window" to "Hann"
 * adjust frequency of a CW carrier to match your sidetone by graphically matching yellow mark to centre of green box (above the DSP box)
 
 
