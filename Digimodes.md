@@ -71,9 +71,25 @@ Simple RTTY TX via USB Keyboard now possible, most but not all USB keyboards wor
 
 RTTY is a simple FSK (frequency shift keying) mode which transmits digital data at relatively low speeds without error correction. We use a simple but apparently quite well working decoder based on a DSP tutorial written by Norbert, HA2NON, adapted and extended for use in the UHSDR firmware. The demodulator filters both frequencies and passes the energy difference through a simple 50Hz filter. The resulting signal is passed to a digital PLL which handles the bit decoding timing and a symbol decoder which then decodes the bitstream into RTTY characters.
 
-We extended the decoder with code bits from FlDigi to implement ATC = automatic threshold correction. This is a technique to optimize the decision threshold level in the presence of selective fading and QRM. We implemented the "Optimal ATC" algorithm also used as the standard in FlDigi. For more information see: http://www.w7ay.net/site/Technical/ATC/
-
 A nice example for a digital mode which existed for a long, long time. 
+
+**Details of the RTTY demodulation chain:**
+
+* filter the incoming audio baseband signal with two 2nd order IIR bandpass filters. The bandpass frequency for mark and space are adjusted according to the shift used for the specified RTTY mode
+* the result is two narrowband signals which are now separately multiplied to calculate the magnitude squared: mark * mark and space * space 
+* calculate the envelope of the two signals by an exponential averager with fast attack and slow decay
+* calculate the noise floor level by an exponential averager with fast attack and even slower decay
+* "clip" by taking the smaller of the two: magnitude or envelope
+* this is the "Optimal ATC" - algorithm by W7AY also implemented in FlDigi. It copes quite well with selective fading and QRM: 
+v1  = (mclipped - noise_floor) * (mark_env - noise_floor) -
+				(sclipped - noise_floor) * (space_env - noise_floor) -
+				0.25 *  ((mark_env - noise_floor) * (mark_env - noise_floor) -
+						(space_env - noise_floor) * (space_env - noise_floor));
+* lowpass filter v1 with IIR filter with cutoff-frequency equal to the baud rate
+* slicing: is v1 <0 --> bit is 0, if v1 > 0 --> bit is 1
+* digital PLL: bit decoding timing
+* symbol decoder translates bit stream into characters
+* send character to print routine
 
 ## CW Decoder
 We know that experienced CW operators do not need this feature (and will probably also never use it ;-)), but it could be useful for beginners in CW or for refreshing your CW knowledge, or (we hope so!) could even motivate hams to learn CW from scratch!
