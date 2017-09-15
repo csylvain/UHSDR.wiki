@@ -75,8 +75,6 @@ How do we process for the graphical TUNE HELPER? [2017_09_15]
 * delta2 is second offset determined by quadratic interpolation of the three bins maxbin-1, maxbin and maxbin+1 (delta2 is always < bin_BW !)
 * delta = delta1 + delta2
 * jump to UiSpectrum_CWSnapDisplay (delta)
-* CW-L --> delta += ts.cw_sidetone_freq
-* CW-U --> delta -= ts.cw_sidetone_freq
 * clamp data for display (display is +-140Hz at the moment)
 * draw yellow indicator
 * done  
