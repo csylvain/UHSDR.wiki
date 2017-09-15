@@ -55,3 +55,29 @@ Lyons, R.S. (2011): Understanding Digital Signal Processing, Prentice-Hall, 3rd 
 http://www.embedded.com/design/configurable-systems/4007643/DSP-Tricks-Spectral-peak-location-algorithm
 
 
+## Details for programmers
+How do we process for the graphical TUNE HELPER? [2017_09_15]
+* Ui_Spectrum_RedrawSpectrum()
+* apply window function to 256 samples for spectrum/waterfall display
+* do FFT
+* calculate complex magnitude values
+* do scaling
+* do lowpass filtering
+* if(we have a valid pulse recognized by the CW_decoder routine) jump to UiSpectrum_CalculateDBm
+* calculate bin bandwidth --> bin_BW
+* calculate LBin and Ubin from magnify mode & frequency conversion & filterpassband
+* rearrange data in sd.FFT_Samples (the buffer with the lowpass-filtered, scaled complex magnitudes from the FFT)
+* jump into UiSpectrum_CalculateSnap (Lbin, Ubin, posbin, bin_BW)
+* search for max magnitude value inside the passband (between Lbin and Ubin)
+* maxbin is the bin number of the bin with that max magnitude
+* calculate offset to Rx frequency depending on ts.cw_lsb (CW-L or CW-U)
+* delta1 is first offset in steps of bin_BW
+* delta2 is second offset determined by quadratic interpolation of the three bins maxbin-1, maxbin and maxbin+1 (delta2 is always < bin_BW !)
+* delta = delta1 + delta2
+* jump to UiSpectrum_CWSnapDisplay (delta)
+* CW-L --> delta += ts.cw_sidetone_freq
+* CW-U --> delta -= ts.cw_sidetone_freq
+* clamp data for display (display is +-140Hz at the moment)
+* draw yellow indicator
+* done  
+
