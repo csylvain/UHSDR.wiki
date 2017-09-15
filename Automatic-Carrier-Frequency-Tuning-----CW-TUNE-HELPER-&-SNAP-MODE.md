@@ -76,6 +76,6 @@ How do we process for the graphical TUNE HELPER? [2017_09_15]
 * delta = delta1 + delta2
 * jump to UiSpectrum_CWSnapDisplay (delta)
 * clamp data for display (display is +-140Hz at the moment)
-* draw yellow indicator
+* draw yellow indicator with accuracy of 5Hz/pixel
 * done  
 
