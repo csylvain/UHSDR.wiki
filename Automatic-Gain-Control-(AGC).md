@@ -52,7 +52,7 @@ choose between predefined parameter sets for the AGC. AGC DECAY is the time need
 
 ![AGC modes and settings](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/AGC%20mode%20table.png)
 
-###AGC threshold 
+### AGC threshold 
 this is the most important WDSP AGC parameter. It determines the input signal level where the AGC knee is situated (see figure 1). AGC action only takes place for input signal levels exceeding this level. It is given as a gain figure in dB. If this threshold is too low, AGC action takes place with band noise leading to an amplification of band noise --> annoying hiss for RX. If it is set too high, AGC action starts only with very large signals and this can potentially lead to distortion in the ADC with large signals. There is an AGC indicator, a blue box right of the load indicator. If it says "AGC" the input signal level has exceeded the AGC threshold, which means AGC action is taking place. So it is very easy to adjust the AGC threshold:
 
 - Set AGC WDSP to FAST (for faster reaction of the AGC indicator box)
@@ -88,14 +88,14 @@ AGC-box in a nut-shell:
 
 If HANG AGC is not enabled, the box will always be blue.
 
-###AGC Hang threshold 
+### AGC Hang threshold 
 for signals exceeding this level, the hang AGC is activated. For lower signals, nothing happens 
 
 
-###Fixed gain 
+### Fixed gain 
 if the AGC WDSP Mode is “OFF”, the user-adjusted figure for “AGC threshold” is taken as the “Fixed gain” in dB. Be very careful, with large signals without AGC, it can be very very loud!
 
-###AGC Attack
+### AGC Attack
 This cannot be adjusted by the user and is a constant of 1 millisecond. This is desirable, because when a large signal appears, it is nice to have the AGC react very fast (1ms) in reducing the gain in order to save your ears from damage. 
 
 
