@@ -64,7 +64,7 @@ Procedure to setup RF power in `Full Power` menu for each frequency band you int
 1. Set "PA Configuration Menu", "Tune Power Level" to either "Full" or to "as TX PWR" and change TX power to "Full"
 1. Enter "PA Configuration Menu", "*xx*m Full PWR Adjust" (replace *xx* with your bands10, 12, ... ,160m). You will be able to change the value for a band only if the band is selected!
 1. Press F5 - "Tune".  
-1. Make sure you see "5W" as power indication in the blue "TX power" box. If not, see step 3.
+1. Make sure you see "Full" as power indication in the blue "TX power" box. If not, see step 3.
 1. Set the gain up to the point, where RF power stays at maximum and only DC current increases  
 1. Reduce the gain back to get approximately 1dB less RF power (down-to 79%). To avoid possible instability of the PA a setting power back -1.5dB (down to 70%) is recommended.
 
