@@ -225,7 +225,7 @@ This change is (not yet) necessary.
 ###### UI 0.6 HY28B SPI
 This modification is about using the HY28B (!) displays in SPI mode on a rev 0.6 UI board. 
 
-The PCB layout is prepared to support the SPI mode for the HY28A display. Just solder 3 0R resistors to R30a, R31a, R32a.
+The PCB layout is prepared to support the SPI mode for the HY28B display. Just solder 3 0R resistors to R30a, R31a, R32a.
 
 It is recommended to remove R32b-R32e and R32g-R32u (NOT R32f - this is the SPI LCD CS), this disconnects the parallel mode pins for use e.g. for the RTC mod.
 
