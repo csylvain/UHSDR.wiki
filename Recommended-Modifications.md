@@ -17,7 +17,7 @@ The quiescent current through the two final-stage FET is not shut down safely wh
 The screen should not be soldered directly. Install two female connectors on the PCB where the display should attach. The bars are not easy to obtain, since the spacing is unusual 2mm. They can be purchased at Farnell under the order 110-9733.
 To have the height of the display above the ui board not much bigger as it was before (if soldered direct) the two black plastic strips of the two pin headers on the display panel should be peeled off carefully and then the pins themselves should be carefully cut down to about 3 ... 4mm using sharp cutters.
 
-#### UI-04-N-004 HY28A Display vs. HY28B Display Changes
+#### UI-04-N-004 HY28A Display vs. HY28B Display Changes _[The model number, is written on the back of the Display]_
 R30, R31 and R32 (all 0R) do not mount on the UI circuit board, if one has the newer LCD display HY28B. These hinder the possible future use of the touch function of the display panel. If you have the old HY28A, one may only populate the resistors when operating the display in SPI mode, otherwise you disable the touch function.
 
 #### RF-04-N-005 I/Q Signal Phase Improvement
