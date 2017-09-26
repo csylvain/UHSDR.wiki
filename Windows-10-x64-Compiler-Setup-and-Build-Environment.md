@@ -3,8 +3,9 @@ Sunday, September 17, 2017
 Over the last month I've tried different ways to try and setup gcc but have had issues with ST's free stuff. I found GNU MCU Eclipse and tried it but never got it to work, no hello world joy. I found some time to walk through the site at GNU MCU and cherry picked what I thought was needed:
 
 Do Not add the path to the environment of anything - This from GNU MCU Eclipse.
-I have Windows 10 X64 This is the instructions: for X86 download the X86 software.
-DON’T Get Eclipse - It is bundled with the GNU MCU Eclipse package!!!!!!
+I have Windows 10 X64 This is the instructions: for X64 download the X64 software. That is x64 for Java and all other modules.
+
+### DON’T Get Eclipse - It is bundled with the GNU MCU Eclipse package!!!!!!
  
 Get the latest Java:
 https://www.java.com/en/download/win10.jsp
