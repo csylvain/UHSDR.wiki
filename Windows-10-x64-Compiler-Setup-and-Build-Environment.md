@@ -1,0 +1,138 @@
+## GNU MCU Eclipse Install
+Sunday, September 17, 2017
+Over the last month I've tried different ways to try and setup gcc but have had issues with ST's free stuff. I found GNU MCU Eclipse and tried it but never got it to work, no hello world joy. I found some time to walk through the site at GNU MCU and cherry picked what I thought was needed:
+
+Do Not add the path to the environment of anything - This from GNU MCU Eclipse.
+I have Windows 10 X64 This is the instructions: for X86 download the X86 software.
+DON’T Get Eclipse - It is bundled with the GNU MCU Eclipse package!!!!!!
+ 
+Get the latest Java:
+https://www.java.com/en/download/win10.jsp
+Install and test.
+ 
+Get The latest ARM tool chain
+https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+ZIP version to install into AppData According to GNU MCU Eclipse
+Install into AppData\Local (I found out you can let it install in the default location without issues)
+ 
+Get the Windows Build Tools
+https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
+Scroll down to the Downloads and pick the win32 or win64 EXE version to download
+Run the install 
+then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin copy everything is the directory to C:\Program Files\GNU MCU Eclipse\Build Tools to get rid of the double bin/bin path
+ 
+Get the J-link stuff
+http://www.segger.com/jlink-software.html
+Current version
+JLink_Windows_V620a.exe  9/17/2017
+(You can use the J-Link software with the ST debugger after replacing the debuggers firmware.) 
+
+QEMU
+Download the latest version
+gnuarmeclipse-qemu-win64-2.8.0-201612271623-dev-setup.exe
+From Here:
+https://github.com/gnu-mcu-eclipse/qemu/releases
+Install it.
+
+GNU MCU Eclipse and Eclipse:
+Download the latest version
+20170711-2049-gnumcueclipse-4.1.1-neon-3-win32.win32.x86_64.zip
+From Here:
+https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
+expand the zip to the ROOT of your C: drive. It breaks during expansion with Filename too long if you try to expand below C:\
+ 
+double click C:\eclispe\eclispe.exe and leave it alone for a few minutes then:
+Help/Check for Updates and install any updates then
+Window/Preferences/MCU/Global Arm Toolchains Paths
+ 
+My Tool chain from above was:
+GNU Tools for ARM Embedded Processors
+My path was:
+C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin
+ 
+Global Build Tools Path
+C:\Program Files\GNU MCU Eclipse\Build Tools\bin
+I moved my bin/bin to below Build Tools
+ 
+Global OpenOCD Path
+Executable: openocd.exe
+C:/Program Files/GNU MCU Eclipse/OpenOCD/0.10.0-3-20170826-1813-dev/bin
+ 
+pyOCD not used
+ 
+Global QEMU Path
+Executable: qemu-system-gnuarmeclipse.exe
+C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin
+ 
+Global SEGGER J-Link Path
+C:/Program Files (x86)/SEGGER/JLink_V620a/
+ 
+The Workspace setting override Global - Leave blank
+
+Create a Hello World Project to test: 
+File/New/ C Project
+Enter Project name Hello
+Select Hello World ARM C Project
+Next and fill in the blanks
+Next
+GNU ARM Cross Toolchain
+Finish
+Project/Build All
+and you shouldn't get any errors.
+
+17:24:38 **** Build of configuration Release for project Hello ****
+make all 
+Building file: ../src/main.c
+Invoking: GNU ARM Cross C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections  -g -std=gnu11 -MMD -MP -MF"src/main.d" -MT"src/main.o" -c -o "src/main.o" "../src/main.c"
+Finished building: ../src/main.c
+ 
+Building target: Hello.elf
+Invoking: GNU ARM Cross C Linker
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections  -g -Xlinker --gc-sections -Wl,-Map,"Hello.map" --specs=rdimon.specs -Wl,--start-group -lgcc -lc -lc -lm -lrdimon -Wl,--end-group -o "Hello.elf"  ./src/main.o   
+Finished building target: Hello.elf
+ 
+Invoking: GNU ARM Cross Create Flash Image
+arm-none-eabi-objcopy -O ihex "Hello.elf"  "Hello.hex"
+Finished building: Hello.hex
+ 
+Invoking: GNU ARM Cross Print Size
+arm-none-eabi-size --format=berkeley "Hello.elf"
+   text	   data	    bss	    dec	    hex	filename
+   8440	   2416	    296	  11152	   2b90	Hello.elf
+Finished building: Hello.siz
+ 
+
+17:24:39 Build Finished (took 1s.125ms)
+
+## Git Software
+I looked around for a cross platform GUI git and found https://www.gitkraken.com/ GitKraken is free for open source. Appears to have the ability to correct things when you screw up. Nice graphical display of the project tree... The Git GUI is just confusing.
+
+## Import Project into Eclipse
+After cloning the git with GitKraken to C:\ I followed the prompts from the startup page in Eclipse to Import project from Git, selecting local git. After setting Active #3 DebugLibMCHF and building I set Active #5 and built the project resulting in:
+
+16:22:15 **** Incremental Build of configuration DebugMCHF for project mchf-eclipse ****
+make -j4 all 
+Building target: fw-mchf.elf
+Invoking: Cross ARM C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 -O2 -ffunction-sections -fdata-sections -flto -Wall  -g3 -T "C:\UHSDR\mchf-eclipse\arm-gcc-link.ld" -Xlinker --gc-sections -L"C:\UHSDR\mchf-eclipse\DebugLibMCHF" -Wl,-Map,"fw-mchf.map" --specs=nano.specs -u _printf_float -o 
+--------snip ----- way to much information --
+   -lmchf-eclipse -lc -lm -lnosys
+Finished building target: fw-mchf.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-objcopy -O binary "fw-mchf.elf"  "fw-mchf.bin"
+arm-none-eabi-size --format=berkeley "fw-mchf.elf"
+   text	   data	    bss	    dec	    hex	filename
+ 447876	   1992	  89976	 539844	  83cc4	fw-mchf.elf
+Finished building: fw-mchf.siz
+ 
+Finished building: fw-mchf.bin
+ 
+
+16:22:41 Build Finished (took 26s.186ms)
+
+Excellent Work on the project build! I believe this is the first time I've install a compiler, downloaded a project and built the project without errors in 30 years.
+
+Kevin K2AAE
