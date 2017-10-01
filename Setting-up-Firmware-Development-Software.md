@@ -55,7 +55,7 @@ Use the instructions given below for Debian Jessie, installing the backport work
 ```
 
 #### Windows
-See [here] (https://github.com/df8oe/UHSDR/wiki/Windows-10-x64-Compiler-Setup-and-Build-Environment) for a strictly Windows 10 x64 build environment Dated: 9/27/2017.
+See [here](https://github.com/df8oe/UHSDR/wiki/Windows-10-x64-Compiler-Setup-and-Build-Environment) for a strictly Windows 10 x64 build environment Dated: 9/27/2017.
 On Windows you can follow two approaches. You may go for a IDE based environment or use a command line build approach. For command line builds, you will have to use a Unix emulation (MinGW) or Bash on Ubuntu on Windows (WSL available on Windows 10). For IDE builds you will have to use the GCC Compiler for ARM.
 
 ##### GCC Compiler for ARM
