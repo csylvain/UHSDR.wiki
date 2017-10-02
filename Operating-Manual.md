@@ -156,7 +156,8 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 | TX | Off | Steady
 | Low Battery Voltage (only if shutdown enabled) | Blinking | *
 | RX with CW Decoder on| * | On when CW carrier
-* == not related to other led's state, can be any state (On,Off,Blinking)
+
+'*' == not related to other led's state, can be any state (On,Off,Blinking)
 
 
 #### Frequency Display Explained
