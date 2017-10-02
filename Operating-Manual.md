@@ -147,7 +147,7 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 |DI-L|DI-U| - | - |
 |FM-W|FM-N| - | - |
 
-##### Color and Blink Codes of the LEDs Explained
+#### Color and Blink Codes of the LEDs Explained
 
 | State | Green Led | Red Led |
 |-----|------------|--------|
