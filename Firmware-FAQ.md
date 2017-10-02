@@ -16,3 +16,8 @@ A: Yes, no issues known. However, you miss a lot of cool features such as update
 
 ###### Q: Can I use UHSDR firmware on mcHF board revision xy?
 A: Yes. There is no mcHF version where you cannot use UHSDR firmware. Because of there are some changes in hardware configurations (0R jumpers...) regarding LCD mode (SPI/parallel) or touchscreen handling maybe you first have to check correct jumper settings otherwise you will get malfunctions. You can find additional informations in our [modification page](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications).
+
+#### Firmware Functions
+
+###### Q: Is there a VOX function?
+A: No, and with the mcHF hardware alone you will never get one purely based on software extensions. The mcHF uses the analog input to sample the IQ signals during receive, so it has not way to sample the microphone signal. For the OVI40 hardware this is different, audio input and IQ input can be handled in parallel. And so it may eventually get a VOX function with the OVI40. For the mcHF the only solution is to use some "external"/"additional" circuit to detect voice on the microphone input.
