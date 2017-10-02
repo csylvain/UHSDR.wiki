@@ -147,6 +147,18 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 |DI-L|DI-U| - | - |
 |FM-W|FM-N| - | - |
 
+##### Color and Blink Codes of the LEDs Explained
+
+| State | Green Led | Red Led |
+|-----|------------|--------|
+| Boot | Steady | Steady
+| RX | Steady | Off (or Blinking if CW Decoder on and carrier detected)
+| TX | Off | Steady
+| Low Battery Voltage (only if shutdown enabled) | Blinking | *
+| RX with CW Decoder on| * | On when CW carrier
+* == not related to other led's state, can be any state (On,Off,Blinking)
+
+
 #### Frequency Display Explained
 The frequency display operates in two modes, normale mode and split mode.
 ##### Color Codes of the Main Display 
@@ -156,6 +168,8 @@ The frequency display operates in two modes, normale mode and split mode.
 | Yellow      | Outside specifications of the local oscillator chip Si570,  but still usable frequency |
 | Orange      | Non-tunable frequency, transmit disabled, LO operates at last valid frequency |
 | Red         | Communication to local oscillator not working, probably I2C issue or RF / Si570 board connection faulty|
+
+
 
 
  
