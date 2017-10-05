@@ -118,6 +118,18 @@ Finally, get the source files and compile:
    cd UHSDR/mchf-eclipse
    make all
 ```
+
+#### Mac OS
+In order to install a build environment on Mac OS, you should first install [Homebrew](https://brew.sh/):
+```
+   /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+Afterwards, you can install the cross compiler and GNU sed:
+```
+   brew cask install gcc-arm-embedded
+   brew install gnu-sed
+```
+
 ### IDEs
 #### GNU ARM Eclipse
 Following the complete instructions on the [GNU ARM Eclipse pages](http://gnuarmeclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
@@ -183,6 +195,15 @@ First see MinGW install information above. Then run it just like on Linux.
 ```
 make clean  
 make all 
+```
+
+#### On Mac OS
+
+The build process on Mac OS is similar to Linux or Windows, you just need to set the correct prefix:
+```
+   export OPT_GCC_ARM=/usr/local
+   make clean
+   make all
 ```
 
 ### With an IDE
