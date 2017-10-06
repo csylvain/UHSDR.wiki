@@ -1,6 +1,6 @@
 The firmware in this repository is used in several hardware projects. Of course, most notably we have the [mcHF QRP Transceiver](http://www.m0nka.co.uk/) by Chris, M0NKA, which is the starting point for this firmware development effort, but over time different hardware platforms have emerged to use the rich firmware. This page is supposed to list all known hardware which runs the firmware.
 
-If you have not listed hardware using the firmware, feel free to add this to this page following the template or let us one if we should do this. 
+If you have not yet listed hardware using the firmware, feel free to add it to this page following the template or let us know whether we should do it. 
 
 Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR SCHEMATIC. Please respect the rules. Selling clones without an agreement with the copyright holder means breaking copyrights. Do not buy or support cloners!     
 
@@ -42,4 +42,4 @@ PCB: Will be available<br/>
 Kits: Will be available<br/>
 Complete devices: Will be available<br/>
 
-OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find informations on Project Page of OV I40 (see link above) at given time.
+OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find information on the Project Page of OV I40 (see link above) at given time.
