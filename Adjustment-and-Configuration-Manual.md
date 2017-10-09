@@ -104,7 +104,7 @@ The instructions are given for a frequency translation of -12khz. If you want to
 1. Switch mcHF to 80m band.
 1. Switch to **USB** mode. To switch to USB from LSB use a long press on the Mode button.
 1. Set the mcHF frequency to 3.624.000 Hz.
-1. Start "Tune". You should now be able to listen to the generated signal on a second receiver. It should have a good strength (around S9). 
+1. Start "Tune". You should now be able to listen to the generated signal on a second receiver (LSB: Dial Frequency of second receiver 3.625.500, USB: 3.624.000). It should have a good strength (around S9). 
 1. Tune second receiver to 3.600.000 Hz, **LSB** (!!). 
 1. You should be able to hear a much weaker tone. Maybe you have to change the frequency of second receiver +/- 500 Hz for getting the tone in reasonable frequency. A spectrum analyzer or IQ receiver will show the weak signal around 3.599.250 Hz.
 1. Enter the "Configuration Menu", go to the "TX IQ Phase (80m)" setting. 
@@ -113,7 +113,7 @@ The instructions are given for a frequency translation of -12khz. If you want to
 1. You may vary both settings alternatively slightly to find the best setting. 
 
 ##### TX 10m calibration (translated mode)
-You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.124.000 Mhz, the second receiver's LSB (!!) frequency is 28.100.000 khz. A spectrum analyzer or IQ receiver will show the weak signal around 28.099.250 Hz.
+You simply repeat all steps for the 80m band. Only this time in the 10m band and using the TX IQ Balance/Phase 10m settings. The initial USB frequency should be 28.124.000 Mhz (Receive for monitoring original TX signal is LSB: 28.125.500, USB: 28.124.000).  The second receiver's LSB (!!) frequency for calibration purposes is 28.100.000 khz. A spectrum analyzer or IQ receiver will show the weak signal around 28.099.250 Hz.
 
 ##### CW TX 10m/80m calibration [from version 1.5.7]
 1. Set USB mode on mcHF. (Yes!)
