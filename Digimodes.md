@@ -143,7 +143,7 @@ The decoder works as follows (see Guenther 1973 for details):
 **Please note that still -in 2017!- there is no algorithm which performs better on decoding of CW signals than the human ear/brain of trained CW experts! Even highly sophisticated machine learning algorithms do not perform better than experienced CW operators.**
 
 ## PSK
-This is under development. See discussion under #1002 and add any opinions or useful links there.
+This is under development. See discussion under [#1002](https://github.com/df8oe/UHSDR/issues/1002) and add any opinions or useful links there.
 
 Meanwhile, you can compile latest firmware and check BPSK modulation. Connect USB keyboard switch to digital mode PSK and type. Use F1 and F2 to switch tx/rx. Or long press M1, while in CW mode record macro as described below, switch back to PSK mode and use TXRX to transmit. Long press TXRX switches from/to buffered/unbuffered mode. In buffered mode it returns to rx after finishing the message unless you keep typing. In unbuffered switch to rx manually.
 
