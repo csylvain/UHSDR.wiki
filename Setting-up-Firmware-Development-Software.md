@@ -61,7 +61,8 @@ See [here](https://github.com/df8oe/UHSDR/wiki/Windows-10-x64-Compiler-Setup-and
 
 
 ##### GCC Compiler for ARM
-The [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded) provides installers for Windows and more.
+The [GNU Arm Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm) provides installers for Windows and more. Ubuntu users can still use the "old" [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded) PPA to get GCC packages. 
+
 Download the most recent installer and run it, leaving all settings to the defaults.
 
 ##### MinGW  
