@@ -52,6 +52,8 @@ Prebuilt binaries including daily builds for the latest releases are available f
 
 The heart of any open source project is the contributions by individuals.  Source code for the project is using git currently.  There is a good explanation of github workflow [here](http://nvie.com/posts/a-successful-git-branching-model/) that is worth a read before branching and hacking on the code. And an online book written directly from the git creators you can find  [here](https://git-scm.com/book/en/v1/).
 
+We have specific instructions for contributors collected in [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/active-devel/CONTRIBUTING.md). 
+
 ## [Setting Up a Firmware Build Enviroment](../wiki/Setting-up-Firmware-Development-Software)
 
 If you think, the UHSDR firmware is missing some cool feature, you could simply program it yourself. Start with setting up your development environment. It is easy and it can be done on Linux, Windows or even Mac OS X.
