@@ -192,7 +192,12 @@ puts the repository on your disk and links it with the main repository.
  * Go the next section telling you what to do to prepare the source for use with your build environment.
 
 #### GitHub: I potentially want to contribute 
+In a nutshell, you will need your own GitHub account and a fork of this repository in your own GitHub account area.
+
 Please follow the instructions given in the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/active-devel/CONTRIBUTING.md) in order to setup the git connections to GitHub correctly and understand the way of working we use in this project.
+
+Although not strictly technically necessary, please follow the naming conventions for the remote GitHub repositories! It makes discussion about git/github so much easier, if we all use same names for the remotes!
+
 
 ### Preparing The Code For Compilation
 
