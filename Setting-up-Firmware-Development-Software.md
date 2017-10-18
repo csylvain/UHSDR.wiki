@@ -171,6 +171,50 @@ There are many other hardware interfaces on the market for debugging ARM process
 #### Do I need git to be installed and to have a GitHub account?
 No, not for compiling and debugging. But for contributing, getting up-to-date source code easily, collaborating, .... That's way we recommend strongly to have both.
  
+## Getting and Preparing The Source Code
+
+### Getting the Source Code
+Depending on what you are intending to do, there are three different approachs how to get the software and stay in sync with development progress. See the subsections below. Then, depending on your build environment see instructions in next section, which will tell you how to "install" the sources for a build.
+
+#### Zip: I just want to compile my own binary once
+ * Download the zipped source code from the active-devel branch ins this repository: (https://github.com/df8oe/UHSDR/archive/active-devel.zip)
+ * Unzipp
+ * Go the next section telling you what to do to prepare the source for use with your build environment.
+
+#### Git: I potentially want to build binaries regularily with the latest and greatest and my changes in
+ * Install your favorite git environment, being it the simple command line client or the most sophisticated Git environment. 
+ * The Git Repository URL is (https://github.com/df8oe/UHSDR.git). If you use the git command line client:
+```
+git clone https://github.com/df8oe/UHSDR.git
+``` 
+puts the repository on your disk and links it with the main repository.
+ * Later, if you want to get the newest state, run `git pull`. This will even keep handle changes you did. But be aware, sometimes the automatic merge of your changes with the newest state from Github will fail, and git will ask for your support.
+ * Go the next section telling you what to do to prepare the source for use with your build environment.
+
+#### GitHub: I potentially want to contribute 
+Please follow the instructions given in the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/master/CONTRIBUTING.md) in order to setup the git connections to GitHub correctly and understand the way of working we use in this project.
+
+### Preparing The Code For Compilation
+
+#### make
+Nothing to do, just go into the directory "mchf-eclipse" with your command line and run the build according to instructions.
+
+#### Eclipse IDE
+You need to make the UHSDR project configuration known to Eclipse. This action is called "Import an Existing Project". Please, do not import the source code into an existing Eclipse project (there is an option for that, but this is the wrong way).
+Here we go:
+*  Start Eclipse
+* "File"->"Import"->"General"->"Existing project"
+* "Archived"
+* Navigate to the ZIP and select it
+* mchf-eclipse Project should be listed and selected in the previously empty list box
+* "Finish"
+* Project will appear in Eclipse workspace view.
+
+For advanced users/use cases: There are other ways to get the project into the Eclipse workspace but for sake of simplicity we don't document or support them here to keep instructions complexity low. 
+ 
+#### Embitz IDE
+See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
+
 ## Running a build
 ### On the  Command Line 
 #### On Linux Systems
