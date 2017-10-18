@@ -31,7 +31,7 @@ We do not recommend to use compilers older than 5.4 because this is the one we a
 
 #### Linux
 On many newer distributions you can use the compiler environment provided as packages with the distribution.
-If it is a gcc 4.9 or newer, you should be fine. To get the newest compiler, you can look at the [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded). However, for now we recommend to stick  with the recommended configurations first. Feel free to add  more instructions to this wiki.
+If it is a gcc 4.9 or newer, you should be fine. To get the newest compiler, you can look at the [GNU Arm Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm). However, for now we recommend to stick  with the recommended configurations first. Feel free to add  more instructions to this wiki.
 
 If you happen to run a Raspberry Pi or similar ARM based linux machines, you could use the provided compiler, but this is not tested. 
 
@@ -55,8 +55,10 @@ Use the instructions given below for Debian Jessie, installing the backport work
 ```
 
 #### Windows
-See [here](https://github.com/df8oe/UHSDR/wiki/Windows-10-x64-Compiler-Setup-and-Build-Environment) for a strictly Windows 10 x64 build environment Dated: 9/27/2017.
 On Windows you can follow two approaches. You may go for a IDE based environment or use a command line build approach. For command line builds, you will have to use a Unix emulation (MinGW) or Bash on Ubuntu on Windows (WSL available on Windows 10). For IDE builds you will have to use the GCC Compiler for ARM.
+
+See [here](https://github.com/df8oe/UHSDR/wiki/Windows-10-x64-Compiler-Setup-and-Build-Environment) for a strictly Windows 10 x64 build environment Dated: 9/27/2017.
+
 
 ##### GCC Compiler for ARM
 The [GCC ARM Embedded Project](https://launchpad.net/gcc-arm-embedded) provides installers for Windows and more.
