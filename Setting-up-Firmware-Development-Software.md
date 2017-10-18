@@ -260,7 +260,7 @@ The build process on Mac OS is similar to Linux or Windows, you just need to set
 ### With an IDE
   
 #### Eclipse
-  * Import project using "File->Import->General->Existing Project".
+  * Import project first, see instructions above.
   * Make sure to be in the "C/C++" perspective. This is visible in the window title bar (you will see "C/C++" as part of the window title. If not, "Window"->"Perspective"->"Open Perspective"->"C/C++" oder ... "Other"->"C/C++" will get you there.
   * Select "DebugLibMCHF" build configuration using "Project"->"Build Configurations"->"Set Active"->"DebugLibMCHF"
   * Run "Project->Build". Build uses make just like a  command line build.
