@@ -6,7 +6,7 @@ If you feel that the instructions can be improved, extended, shortened:
 Feel free to do so and share your knowledge with all of us. 
 Log into your GitHub account and start improving this document. Thank you!
 
-If you want to contribute your improvements, read  the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/master/CONTRIBUTING.md) to
+If you want to contribute your improvements, read  the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/active-devel/CONTRIBUTING.md) to
 learn how to do this. 
 
 ## Important Information regarding Board Revisions and Development
@@ -192,7 +192,7 @@ puts the repository on your disk and links it with the main repository.
  * Go the next section telling you what to do to prepare the source for use with your build environment.
 
 #### GitHub: I potentially want to contribute 
-Please follow the instructions given in the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/master/CONTRIBUTING.md) in order to setup the git connections to GitHub correctly and understand the way of working we use in this project.
+Please follow the instructions given in the [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/active-devel/CONTRIBUTING.md) in order to setup the git connections to GitHub correctly and understand the way of working we use in this project.
 
 ### Preparing The Code For Compilation
 
