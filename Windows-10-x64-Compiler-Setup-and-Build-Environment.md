@@ -107,6 +107,11 @@ Finished building: Hello.siz
 17:24:39 Build Finished (took 1s.125ms)
 
 ## Git Software
+First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. Open your local repository folder, I keep mine at C:\gits so I would cd gits. 
+You can use git: git clone https://github.com/YOURREPO/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken to clone your git.
+(After several days I noticed my github fork was behind the main git, you can update it with:
+git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream)
+  
 I looked around for a cross platform GUI git and found https://www.gitkraken.com/ GitKraken is free for open source. Appears to have the ability to correct things when you screw up. Nice graphical display of the project tree... The Git GUI is just confusing.
 
 ## Import Project into Eclipse
