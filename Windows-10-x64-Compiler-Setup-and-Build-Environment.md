@@ -107,12 +107,7 @@ Finished building: Hello.siz
 17:24:39 Build Finished (took 1s.125ms)
 
 ## Git Software
-First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. Open your local repository folder, I keep mine at C:\gits so I would cd gits. 
-You can use git: git clone https://github.com/YOURREPO/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken to clone your git.
-(After several days I noticed my github fork was behind the main git, you can update it with:
-git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream)
-  
-I looked around for a cross platform GUI git and found https://www.gitkraken.com/ GitKraken is free for open source. Appears to have the ability to correct things when you screw up. Nice graphical display of the project tree... The Git GUI is just confusing.
+First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. Open your local repository folder, I keep mine at C:\gits so I would cd gits. You can use git: git clone https://github.com/YOURGITHUBREPOUSERNAME/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken or Github Desktop to clone your git. (After several days I noticed my github fork was behind the main git, you can update it with: git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream but that only updates the local HD copy. After hunting for a means to update the forked git in github I found: The [Github Desktop](https://desktop.github.com/) Current branch drop down they list upstream/active-devel by selecting that as the current branch I can Fetch all changes from DF8OE/UHSDR to my Github fork git updating it to current, takes about 2 seconds.)
 
 ## Import Project into Eclipse
 After cloning the git with GitKraken to C:\ I followed the prompts from the startup page in Eclipse to Import project from Git, selecting local git. After setting Active #3 DebugLibMCHF and building I set Active #5 and built the project resulting in:
