@@ -13,11 +13,15 @@ What do you need Stereo demodulation for?
 * to spatially enhance your hearing experience (eg. when listening to music)
 * to be able to "hear" what these famous "I" and "Q" signals are
 
-Binaural receivers were once famous when phasing rigs became popular (Hayward et al. 2012). In March 1999, a binaural IQ phasing receiver was published in QST. The IQ signals were preserved all the way to the headphones. Sorting the signals and interference was then left to the ear-brain processor. "Binaural receivers are a delightful way to listen"(Hayward et al. 2012).
+Binaural receivers were once famous when phasing rigs became popular (Hayward et al. 2012). In March 1999, a binaural IQ phasing receiver was published in QST ("to fully appreciate this receiver, you´ve got to hear it", Campbell 1999). The IQ signals were preserved all the way to the headphones. Sorting the signals and interference was then left to the ear-brain processor. "Binaural receivers are a delightful way to listen" (Hayward et al. 2012).
 
 "A number of experimenters have noticed that Binaural IQ IQ receivers sound best with very little audio filtering. A versatile receiver might have a switch that provides wide open Binaural IQ for tuning around the band and then a number of narrow band options for communicating with individual stations." (Hayward et al. 2012). 
 
-Well, the UHSDR software together with a stereo capable hardware like the OVI40 now delivers this option (together with two more stereo demodulation modes)! 
+Well, the UHSDR software together with a stereo capable hardware like the OVI40 now delivers exactly this option (together with two more stereo demodulation modes)! 
+
+Hayward, W., Campbell, R. & B. Larkin (2012): Experimental methods in RF design. - The American Radio Relay League ARRL.
+
+Campbell, R. (1999): A binaural IQ receiver. - QST March 1999: 44-49. [http://www.arrl.org/files/file/History/History%20of%20QST%20Volume%201%20-%20Technology/QS03-99-Campbell.pdf]
 
 
 
