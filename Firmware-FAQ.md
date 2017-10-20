@@ -1,3 +1,9 @@
+#### Development Process
+###### Q: Is there a place that will tell us what is changed in each new firmware update?
+A: Yes, there is a more or less short comment for each commit. You can find them here:
+(https://github.com/df8oe/UHSDR/commits/active-devel)
+Just click on a commit and you can see the comment which usually tells you what was changed by this commit.
+
 #### User Interface
 ##### Q: Why is the Band shown twice in the UI?
 A: The upper right "Bndxx" is the name of the vfo band memory (switched using Band-/+), the lower right is the band according to the currently used frequency.  You may store any frequency in any vfo band memory but generally it is recommended to keep used band and vfo band memory aligned to avoid confusion.
