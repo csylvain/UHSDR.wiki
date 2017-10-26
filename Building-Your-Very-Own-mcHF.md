@@ -21,11 +21,16 @@ TBW
 ### Running Just The UI Board
 It is possible to install bootloader and firmware with just the UI board finished. 
 #### Powering The UI Board
+##### Approach 1: For all board revisions
 You will need a reliable source for 5V DC. 
 * Connect the GND to Pin 30 and 5V to Pin 28 of the 30 pin connector P1.
 * Double check you did 30 and 28, and not 1 and 3. Triple check. Remember, if you look on the back pcb side, Pin 30 and 28 are on the right side, if you look from the front side, the pins are left, always assuming the P1 connector is on the top side of the PCB.
 * Power on. Check if the connections are stable. Backlight of LCD goes on.
 
+##### Approach 2: For board revision 0.6 
+You may populate R43b (or it is populated). This connects the 5V from the Mini-USB to the internal 3.3V regulator and allows to run the board from USB power. That works fine for a standalone UI board test. Remove this resistor before using the UI board and RF board together. Not all PC USB ports will be happy if they receive the 5v from the USB device! 
+
+##### Power Usage
 You should see a few milliamps without display, with 2.8" display around 60 to 70mA. These numbers are only valid if no bootloader or firmware is installed and running. In this case you will measure around 240mA.
 
 #### Installing Bootloader and Firmware
