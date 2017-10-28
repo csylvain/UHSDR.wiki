@@ -6,8 +6,14 @@ _**Noise reduction**_ is a pretty complex task. The mcHF already has a working n
 
 A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
 
-Four parameters are available for adjusting the leaky LMS noise reduction implementation:
+Four parameters are available for adjusting the leaky LMS noise reduction implementation (DEBUG menu):
  
+* ANR taps: number of taps of the filter: default is 64
+* ANR delay: number of samples for delay line: default is 16
+* ANR gain (= two mu): strength of the noise reduction / notch elimination, default is 100 
+* ANR leak (= gamma): steepness of the variation of the convergence of the algorithm, default is 100
+
+For some situations, leaving taps & delay as the default values and setting gain to 50 and leak to 10 has proved to be a good compromise between noise reduction and speech distortion. The same parameters are also by the automatic notch elimination.  
 
 There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): There is a longstanding wish to add a really good state-of-the-art noise reduction based on the _**Ephraim/Malah-Algorithm**_ (Ephraim & Malah 1984, 1985) to the UHSDR. What are the design goals for such a noise reduction?
 
