@@ -4,14 +4,17 @@
 
 _**Noise reduction**_ is a pretty complex task. The mcHF already has a working noise reduction (based on the least mean squares algorithm LMS, also called a Wiener filter), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the mcHF, but a general feature of ALL implementations of this kind of noise reduction).
 
---> LMS noise reduction is obsolete now and should not be used any more, because there are much better algorithms in the frequency domain out there!
+A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
 
-Thus, there is a longstanding wish to add a really good state-of-the-art noise reduction based on the _**Ephraim/Malah-Algorithm**_ (Ephraim & Malah 1984, 1985) to the mcHF. What are the design goals for such a noise reduction?
+Four parameters are available for adjusting the leaky LMS noise reduction implementation:
+ 
+
+There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): There is a longstanding wish to add a really good state-of-the-art noise reduction based on the _**Ephraim/Malah-Algorithm**_ (Ephraim & Malah 1984, 1985) to the UHSDR. What are the design goals for such a noise reduction?
 
 1. Noise reduction should improve the Signal-to-Noise-Ratio of a signal by taking some of the noise out and leaving the speech signal inside the signal.
 1. A noise reduction cannot improve a signal with a very low SNR. Thus applying noise reduction to a very low quality signal does not improve the signal.
 1. Signal quality should remain approximately the same without distortion or "musical tones".
-1. It should be "light" enough to run on our small STM32F4 processor.
+1. It should be "light" enough to run on our small STM32F4 processor/or on the STM32F7.
 
 Inventing a new noise reduction is far from our capabilities. So we should look around how others have dealt with this problem and use existing approaches. By reading through some papers of the very very rich literature (that´s awesome and awful at the same time ;-)) on this subject I drew these subjective conclusions:
  
