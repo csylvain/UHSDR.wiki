@@ -15,6 +15,9 @@ For CAT you can set in the configuration menu the "CAT in a sandbox" item to "On
 
 There is also an option which controls if out-of-band-memory-range frequency storage is permitted (default off). This is independent from the CAT setting and will not permit permanent (i.e. when you turn the transceiver off) storage of changed frequencies. 
 
+##### Q: Can I switch off scope or waterfall in the spectrum display?
+A: Yes, you can. Setting the waterfall or scope speed to 0 will stop the permanent redraw of the spectrum display.
+
 #### Bootloader and Firmware
 
 ###### Q: Can I use the UHSDR firmware with the M0NKA bootloader?
