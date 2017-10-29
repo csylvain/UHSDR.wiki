@@ -189,8 +189,6 @@ Remember to set the jumpers IM0 - IM2 on the display correctly: IM0 and IM1 are 
 
 ![HY28B SPI Mode](http://www.df8oe.de/mcHF/HY28B_bottom.jpg)
 
-Be aware that the display back also lists a non-working combination as being SPI (IM2 and IM0 closed, IM1 open) but this combination doesn't work.  
-
 ###### HY28A Display SPI Mode Settings
 The HY28A display are fixed to be either SPI or parallel.
 
