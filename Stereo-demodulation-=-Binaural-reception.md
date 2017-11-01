@@ -1,10 +1,10 @@
-Stereo demodulation is only possible on stereo capable hardware (eg. OIV40). Not possible on mcHF, because the hardware audio path is MONO. In the mcHF -when using the newest UHSDR firmware- you will therefore not notice anything new. Only with OVI40 or other hardware you are able to choose these new stereo demodulation modes.
+Stereo demodulation is only possible on stereo capable hardware (eg. OIV40). Not possible on mcHF, because the hardware audio path is MONO. In the mcHF -when using the newest UHSDR firmware- you will therefore not notice anything new. Only with OVI40 or other hardware you are able to choose stereo demodulation modes.
 
-At the moment we have experimentally implemented three Stereo demodulation modes:
+We have implemented three Stereo demodulation modes:
 
 * IQ: listen directly to I and Q without any demodulation
-* Stereo SSB: listen to LSB on the right ear and USB on the left ear
-* Stereo SAM: same as Stereo SSB, but with a PLL which locks to the carrier of a broadcast station
+* Stereo SSB: listen to demodulated LSB on the right ear and demodulated USB on the left ear
+* Stereo SAM: this is a Stereo version of sideband selected synchronous AM demodulation, i.e. a PLL which locks to the carrier of a station and sends the lower sideband (SAM-L) to the left ear and the upper sideband (SAM-U) to the right ear
 
 What do you need Stereo demodulation for?
 
