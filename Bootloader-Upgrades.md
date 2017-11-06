@@ -10,6 +10,6 @@ Before Upgrade you must enter DFU mode of MCU. If your bootloader is older than 
 
    `dfu-util -d -R -a 0 0483:df11 -D /this/is/path/to/bl-mchf.dfu`
 
-in console. When upgrade procedure is finished release power button.
+    in console. When upgrade procedure is finished release power button.
 
 Now new bootloader is installed and ready to use.
