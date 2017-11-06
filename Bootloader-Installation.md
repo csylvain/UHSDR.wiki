@@ -12,4 +12,4 @@ The master document for first time bootloader install is available at [viewing l
 The master document for using the current bootloader to install/upgrade firmware or upgrade the bootloader itself is [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
 
 ## More on Firmware Installation / Upgrades
-See the (Firmware-Upgrades page)[Firmware-Upgrades]
+See the [Firmware-Upgrades page](Firmware-Upgrades)
