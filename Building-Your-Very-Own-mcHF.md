@@ -34,7 +34,7 @@ You may populate R43b (or it is populated). This connects the 5V from the Mini-U
 You should see a few milliamps without display, with 2.8" display around 60 to 70mA. These numbers are only valid if no bootloader or firmware is installed and running. In this case you will measure around 240mA.
 
 #### Installing Bootloader and Firmware
-Just follow the instructions for first time bootloader installation.
+Just follow the instructions for first time bootloader installation given [here](Bootloader-Installation), then install the firmware using your preferred method. See [Firmware Upgrades](Firmware-Upgrades).
 
 #### Running The Firmware With Just The UI Board
 Please be aware that due to missing power supply the EEPROM and also the audio codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3.3V from the RF board. If don't believe this, connect a 3.3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
