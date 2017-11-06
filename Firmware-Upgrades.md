@@ -24,6 +24,11 @@ See  [bootloader_install.pdf](https://github.com/df8oe/UHSDR/raw/active-devel/mc
    
    A: In general the answer is no. Currently only when going from  0.219.26.x or older to any newer version, all settings have to be reentered (once). Remember to save the changed settings.
 
+1. Q: Do I need the newest bootloader to run the newest firmware?
+   A: No. All bootloaders can run the newest firmware. This may change in future, but for now, if you like your bootloader, you don't have to upgrade it. However, the UHSDR team recommends to use newer bootloaders since they are much easier to use.
+
+1. Q: Where can I get the newest firmware or bootloader files?
+   A: [Here](https://df8oe.github.io/UHSDR/) !
 
 
 ## Updating via USB Stick or USB cable [Cable requires bootloader 2.2.3 or newer]
@@ -44,18 +49,10 @@ The cable approach has certain benefits:
 ## Using older bootloaders older than 2.2.3 
 This is no longer recommended. Older bootloaders have shown issues in detecting certain USB drives, and they don't have the bootloader update capabilities (or any ability to update via USB cable). However, if you have an older bootloader installed and it works fine for you, you can keep using it. Be aware that the development team does not test if these old bootloaders will continue to work in the future.
 
-### Bootloader UHSDR/DF8OE Version 2.2.3 and newer
-
-Just to make sure: Since DF8OE Bootloader Version 2.0.0  (now called UHSDR bootloader) has been issued, the USB stick must be plugged in the big USB-A plug only. Modifications to the original hardware of mcHF boards is not required. 
-
-The USB cable (if being used) will go into the small Mini-USB plug of the mcHF. If you intend to use the drive approach, you don't need the cable but it won't harm. Vice versa, if you want to use the cable approach a connected drive will not harm.
-
 ### Initial Install of The UHSDR/DF8OE Bootloader 2.2.3 or Newer
-You must program the DF8OE/UHSDR bootloader to the mcHF using a so called DFU update program. You can find the necessary bootloader.dfu or bl-mchf.dfu (for newer builds) file in every branch on this GitHub, it is strongly recommended to use the one from the latest release  [here](https://github.com/df8oe/mchf-github/releases). Procedure for flashing the bootloader is the same as using old bootloader for mcHF-manager from Chris, M0NKA. [See this document](https://github.com/df8oe/mchf-github/wiki/Bootloader-Installation). 
-After programming this bootloader the mcHF is ready for getting firmware or bootloader updates via USB stick or USB cable. 
+See instructions in the [Wiki](Bootloader-Installation). This page links to the appropriate documents.
 
 ## Update Procedure
-
 [See this document](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) to get the instructions for the most recent bootloader. It is recommended to keep the instructions for the installed bootloader saved to your computer disk (of course you can access the instructions for older bootloaders which are also in the git history, but using the local copy may be faster).
 
 A flashing backlight indicates an error state. Bootloaders from 2.2.3 onwards use a new, simpler error code indication method, please see instructions given above for the error codes. 
