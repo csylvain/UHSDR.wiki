@@ -4,12 +4,15 @@ Most of the bits that make the mcHF a radio, are performed in software using DSP
 
 Currently there are four methods of getting the firmware for first time or as upgrade onto the radio
 
-1. Recommended for Upgrades: Upgrading via USB Key or USB cable using the UHSDR bootloader. This requires the UHSDR bootloader to be installed first. First time firmware installation and firmware upgrade plus upgrade of the bootloader is possible with this method. Bootloader upgrades are only support using a USB cable, not via USB drive! Not suitable for first time bootloader installation!
+1. Recommended for Upgrades: Upgrading via USB Key or USB cable using the UHSDR bootloader.<br/>
+This requires the UHSDR bootloader to be installed first. First time firmware installation and firmware upgrade plus upgrade of the bootloader is possible with this method. Bootloader upgrades are only support using a USB cable, not via USB drive! Not suitable for first time bootloader installation!<br/>
 See [this document](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) for instructions. 
-1. First Time Installation or Upgrades: The P6-Jumper Method. This method is used to install the bootloader for the first time, same instructions can be used to later upgrade both bootloader and firmware. These require the closing of a jumper called P6 on the UI board. For that reason only recommended to be used if not other method works. I.e. in general only for the first time bootloader install or if a bootloader install was unsuccessful and the machine does not boot.
+1. First Time Installation or Upgrades: The P6-Jumper Method.<br/> 
+This method is used to install the bootloader for the first time, same instructions can be used to later upgrade both bootloader and firmware. These require the closing of a jumper called P6 on the UI board. For that reason only recommended to be used if not other method works. I.e. in general only for the first time bootloader install or if a bootloader install was unsuccessful and the machine does not boot.<br/>
 See  [bootloader_install.pdf](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) for instructions.
-1. Development Experts: Uploading using ST-Link Debugger. This is for expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. It requires a working bootloader to be installed first (which one does not matter). Upgrade of the  bootloader (not only firmware) is possible with this method.
-1. Not recommended: [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519). Requires M0NKA bootloader 0.0.14 to be installed first. Bootloader update not possible with this method.
+1. Development Experts: Uploading using ST-Link Debugger.<br/> This is for expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. It requires a working bootloader to be installed first (which one does not matter). Upgrade of the  bootloader (not only firmware) is possible with this method.
+1. Not recommended: [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519).<br/>
+Requires M0NKA bootloader 0.0.14 to be installed first. Bootloader update not possible with this method.
 
 
 
@@ -25,9 +28,11 @@ See  [bootloader_install.pdf](https://github.com/df8oe/UHSDR/raw/active-devel/mc
    A: In general the answer is no. Currently only when going from  0.219.26.x or older to any newer version, all settings have to be reentered (once). Remember to save the changed settings.
 
 1. Q: Do I need the newest bootloader to run the newest firmware?
+
    A: No. All bootloaders can run the newest firmware. This may change in future, but for now, if you like your bootloader, you don't have to upgrade it. However, the UHSDR team recommends to use newer bootloaders since they are much easier to use.
 
 1. Q: Where can I get the newest firmware or bootloader files?
+
    A: [Here](https://df8oe.github.io/UHSDR/) !
 
 
