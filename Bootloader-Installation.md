@@ -1,8 +1,15 @@
-Document for installing bootloader is available at [viewing location](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
-[Download location](https://github.com/df8oe/mchf-github/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
+The UHSDR bootloader is responsible for starting the firmware (the actual radio application) and more importantly, for providing user-friendly means to update firmware and/or bootloaders. It needs to be installed before a UHSDR TRX can run the firmware. 
 
-If you are running Linux you need package "dfu-util" from the repository of your distribution. For programming the bootloader simply enter
+Since the documents may change over time and with different version of the bootloader AND are part of the UHSDR git repository, we do not replicate the content here, but link the documents current version in the UHSDR git repository.
 
-`dfu-util -d -R -a 0 0483:df11 -D /this/is/path/to/bl-mchf.dfu`
+## First Time Bootloader Installation / Bootloader Upgrade from Older UHSDR Bootloaders (older than version 2.2.3)
 
-in console.
+The master document for first time bootloader install is available at [viewing location](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
+[Download location](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
+
+## Bootloader Usage for Bootloader Upgrades (after first time installation)
+
+The master document for using the current bootloader to install/upgrade firmware or upgrade the bootloader itself is [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
+
+## More on Firmware Installation / Upgrades
+See the (Firmware-Upgrades page)[Firmware-Upgrades]
