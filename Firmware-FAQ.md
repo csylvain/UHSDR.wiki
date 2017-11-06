@@ -24,7 +24,14 @@ A: Yes, you can. Setting the waterfall or scope speed to 0 will stop the permane
 A: Yes, no issues known. However, you miss a lot of cool features such as update of bootloader (!) and firmware using the Mini-USB with standard software, no need to set P6 for bootloader updates. And the display-guided operation of the bootloader makes updating firmware a pleasure.
 
 ###### Q: Can I use UHSDR firmware on mcHF board revision xy?
-A: Yes. There is no mcHF version where you cannot use UHSDR firmware. Because of there are some changes in hardware configurations (0R jumpers...) regarding LCD mode (SPI/parallel) or touchscreen handling maybe you first have to check correct jumper settings otherwise you will get malfunctions. You can find additional informations in our [modification page](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications).
+A: Yes. There is no mcHF version where you cannot use UHSDR firmware. Because of there are some changes in hardware configurations (0R jumpers...) regarding LCD mode (SPI/parallel) or touchscreen handling maybe you first have to check correct jumper settings otherwise you will get malfunctions. You can find additional information in our [modification page](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications).
+
+###### Q: What is the meaning of LEDs when booting?
+A: Boot LED coding is as follows:
+1. LEDs OFF -> bootloader active and starting firmware
+2. LED RED (aka firmware just started)
+3. LED RED + LED GREEN (running through main initialization)
+4. LED GREEN (all init passed, starting radio application)
 
 #### Firmware Functions
 
