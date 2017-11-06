@@ -7,9 +7,9 @@ Since the documents may change over time and with different version of the bootl
 The master document for first time bootloader install is available [here](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
 [pdf Download](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
 
-## Bootloader Usage for Bootloader Upgrades (after first time installation)
+## Bootloader Usage for Bootloader/Firmware Upgrades (after first time installation)
 
 The master document for using the current bootloader to install/upgrade firmware or upgrade the bootloader itself is [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
 
-## More on Firmware Installation / Upgrades
+## More on Firmware Installation/Upgrades
 See the [Firmware-Upgrades page](Firmware-Upgrades)
