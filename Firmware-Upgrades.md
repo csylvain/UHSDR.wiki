@@ -50,7 +50,7 @@ The cable approach has certain benefits:
 This is no longer recommended. Older bootloaders have shown issues in detecting certain USB drives, and they don't have the bootloader update capabilities (or any ability to update via USB cable). However, if you have an older bootloader installed and it works fine for you, you can keep using it. Be aware that the development team does not test if these old bootloaders will continue to work in the future.
 
 ### Initial Install of The UHSDR/DF8OE Bootloader 2.2.3 or Newer
-See instructions in the [Wiki](Bootloader-Installation). This page links to the appropriate documents.
+See instructions in the [Wiki](Bootloader-Installation). This page links to the appropriate documents. If in doubt, it is recommended to use the P6-Jumper method as described in the documents.
 
 ## Update Procedure
 [See this document](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) to get the instructions for the most recent bootloader. It is recommended to keep the instructions for the installed bootloader saved to your computer disk (of course you can access the instructions for older bootloaders which are also in the git history, but using the local copy may be faster).
