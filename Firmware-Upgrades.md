@@ -4,7 +4,7 @@ Most of the bits that make the mcHF a radio, are performed in software using DSP
 
 Currently there are four methods of getting the firmware for first time or as upgrade onto the radio
 
-1. Recommended for Upgrades: Upgrading via USB Key or USB cable using the UHSDR bootloader. This requires the UHSDR bootloader to be installed first. First time firmware installation and firmware upgrade plus upgrade of the bootloader is possible with this method. Bootloader upgrades are only support using a USB cable, not via USB drive!
+1. Recommended for Upgrades: Upgrading via USB Key or USB cable using the UHSDR bootloader. This requires the UHSDR bootloader to be installed first. First time firmware installation and firmware upgrade plus upgrade of the bootloader is possible with this method. Bootloader upgrades are only support using a USB cable, not via USB drive! Not suitable for first time bootloader installation!
 See [this document](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) for instructions. 
 1. First Time Installation or Upgrades: The P6-Jumper Method. This method is used to install the bootloader for the first time, same instructions can be used to later upgrade both bootloader and firmware. These require the closing of a jumper called P6 on the UI board. For that reason only recommended to be used if not other method works. I.e. in general only for the first time bootloader install or if a bootloader install was unsuccessful and the machine does not boot.
 See  [bootloader_install.pdf](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) for instructions.
