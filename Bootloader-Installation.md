@@ -2,10 +2,10 @@ The UHSDR bootloader is responsible for starting the firmware (the actual radio 
 
 Since the documents may change over time and with different version of the bootloader AND are part of the UHSDR git repository, we do not replicate the content here, but link the documents current version in the UHSDR git repository.
 
-## First Time Bootloader Installation / Bootloader Upgrade from Older UHSDR Bootloaders (older than version 2.2.3)
+## First Time Bootloader Installation / Bootloader Upgrade from Older UHSDR Bootloaders (older than version 2.2.3) - P6-Jumper Method
 
-The master document for first time bootloader install is available at [viewing location](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
-[Download location](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
+The master document for first time bootloader install is available [here](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
+[pdf Download](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
 
 ## Bootloader Usage for Bootloader Upgrades (after first time installation)
 
