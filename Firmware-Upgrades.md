@@ -10,12 +10,17 @@ See [this document](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclips
 1. First Time Installation or Upgrades: The P6-Jumper Method.<br/> 
 This method is used to install the bootloader for the first time, same instructions can be used to later upgrade both bootloader and firmware. These require the closing of a jumper called P6 on the UI board. For that reason only recommended to be used if not other method works. I.e. in general only for the first time bootloader install or if a bootloader install was unsuccessful and the machine does not boot.<br/>
 See  [bootloader_install.pdf](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) for instructions.
-1. Development Experts: Uploading using ST-Link Debugger.<br/> This is for expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. It requires a working bootloader to be installed first (which one does not matter). Upgrade of the  bootloader (not only firmware) is possible with this method.
+1. Development Experts: Uploading using ST-Link Debugger.<br/> This is for expert use, but once setup very easy to use. See [firmware development pages](../wiki/Setting-up-Firmware-Development-Software#flashing-using-the-st-link-v2-usb-interface) for more details. First Time Install and Upgrade of the firmware and bootloader is possible with this method.
 1. Not recommended: [Firmware Upgrade (old version via pc and mchf-manager)](http://www.m0nka.co.uk/?page_id=519).<br/>
 Requires M0NKA bootloader 0.0.14 to be installed first. Bootloader update not possible with this method.
 
-
-
+|Method           | Connection    |SW Required     | BL First Install | BL Upgrade| FW First Install  | FW Upgrade|  
+|-----------------|---------------|----------------|-------------------|----------|-------------------|-----------| 
+|P6 - Jumper      | Mini USB Cable| Yes            | Yes               | Yes      | Yes               | Yes       |
+|UHSDR Bootloader | Mini USB Cable| Yes            | Yes               | Yes      | Yes               | Yes       |
+|UHSDR Bootloader | USB Drive     | No             | No                | No       | Yes               | Yes       |
+|ST-LINK          | SWD Connector P8   | Yes       | Yes               | Yes      | Yes               | Yes       |
+|M0NKA Bootloader | Mini USB Cable| Yes            | No                | No       | Yes               | Yes       |
 
 ## FAQ
 
