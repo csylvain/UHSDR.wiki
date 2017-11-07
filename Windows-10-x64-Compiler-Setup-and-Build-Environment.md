@@ -28,6 +28,13 @@ Current version
 JLink_Windows_V620a.exe  9/17/2017
 (You can use the J-Link software with the ST debugger after replacing the debuggers firmware.) 
 
+OpenOCD
+Download the latest version
+gnu-mcu-eclipse-openocd-0.10.0-4-20171004-0812-dev-win64-setup.exe
+From here:
+https://github.com/gnu-mcu-eclipse/openocd/releases
+Install it.
+
 QEMU
 Download the latest version
 gnuarmeclipse-qemu-win64-2.8.0-201612271623-dev-setup.exe
