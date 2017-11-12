@@ -6,9 +6,9 @@ The MAJOR number is used to indicate significant changes to the firmware (i.e. v
 
 The MINOR number is used to indicate two  things: All even numbers represent a released build. Odd numbers are development builds with a high change frequency. Expect this number to change frequently.
 
-The PATCH number: For released builds (all releases with an even MINOR number) usually 0, but may be increased if the release itself is bug fixed (instead of just making a new release with a higher MINOR number). For development builds this number is increased relatively often but not with every build.
+The PATCH number: For released builds (all releases with an even MINOR number) usually 0, but may be increased if the release itself is bug fixed (instead of just making a new release with a higher MINOR number). For development builds this number is increased relatively often.
 
-All builds contain a time stamp of the build time, so all published builds can be distinguished from each other.
+Additionally all builds contain a time stamp of the build time.
 
 For release builds we will implement a staging concept following the Github Release concept which provides the concept of pre-releases (beta releases). Prereleases will have the number of the upcoming target release.
 
