@@ -76,8 +76,20 @@ I will now explain a relatively simple algorithm using spectral weighting and no
 * gain weight calculation: NR_G[bin] = 1 - (NR_lambda[bin] / NR_X[bin])
 * time smoothing (exponential averaging) of gain weights: NR_Gts[t, bin] = alpha * NR_Gts[t-1, bin] + (1 - alpha) * NR_G[t, bin] 
 * frequency smoothing of gain weights: NR_Gfs[bin] = beta * NR_Gts[bin - 1] + (1 - 2 * beta) * NR_Gts[bin] + beta * NR_Gts[bin + 1]
-* apply gain weighting to all the FFT bins in the buffer: 
+* apply gain weighting to all the FFT bins in the first half of the FFT buffer, real AND imaginary
+* do this also for the second half of the FFT buffer in order to account for conjugate symmetry
+* perform 256 point inverse FFT
+* do overlap-add: take real part of first half of current iFFT result and add to 2nd half of last frames´ iFFT result
+* DONE !
 
+Acceptable preliminary results have been achieved with the following settings:
+
+* number of frames to average magnitudes: L = 3
+* number of averaged magnitudes values for minimum search: N = 18
+* threshold for noise floor PSI = 2.5
+* time averaging constant alpha = 0.98
+* frequency averaging constant beta = 0.25
+ 
 
 A second way of doing this is described in the scheme by Romanin et al. (2009) and Schmitt et al. (2002):
 
