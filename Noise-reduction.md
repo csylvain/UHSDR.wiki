@@ -84,6 +84,7 @@ I will now explain a relatively simple algorithm using _**spectral weighting and
 
 Acceptable preliminary results have been achieved with the following settings:
 
+* decimation-by-4 --> effective sample rate 12ksps
 * number of frames to average magnitudes: L = 3
 * number of averaged magnitudes values for minimum search: N = 18
 * threshold for noise floor PSI = 2.5
