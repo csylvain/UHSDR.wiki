@@ -82,7 +82,7 @@ I will now explain a relatively simple algorithm using _**spectral weighting and
 * do overlap-add: take real part of first half of current iFFT result and add to 2nd half of last frames´ iFFT result
 * DONE !
 
-Acceptable preliminary results have been achieved with the following settings:
+Acceptable preliminary results (clear noise suppression, some minor bubbling sounds, better intelligibility) have been achieved with the following settings:
 
 * decimation-by-4 --> effective sample rate 12ksps
 * number of frames to average magnitudes: L = 3
