@@ -2,11 +2,11 @@
 ### Text and figures (c) DD4WH, under GNU GPLv3
 [We do want other people to be able to understand the firmware and the underlying theoretical considerations. We see that this is a real challenge and a major flaw in many other software projects]
 
-_**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the least mean squares algorithm LMS, also called a Wiener filter), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
+_**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the _**least mean squares algorithm LMS, also called a Wiener filter**_), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
 
 A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
 
-Four parameters are available for adjusting the leaky LMS noise reduction implementation (DEBUG menu):
+Four parameters are available for adjusting the **_leaky LMS noise reduction_** implementation (DEBUG menu):
  
 * ANR taps: number of taps of the filter: default is 64
 * ANR delay: number of samples for delay line: default is 16
@@ -62,7 +62,7 @@ After that the weighting function is multiplied with the bin spectrum X(n, bin[i
 Diagram A: General functioning blocks of the noise reduction (modified from Schmitt et al. 2002).
 
 
-I will now explain a relatively simple algorithm using spectral weighting and noise estimation by minimum statistics:
+I will now explain a relatively simple algorithm using _**spectral weighting and noise estimation by minimum statistics**_:
 
 * FFT size is 256 points, overlap is 50% (half-overlapped data buffers), window function is Hann, frame step size is 128  
 * fill first half of FFT_buffer with last frame´s audio samples
@@ -91,7 +91,7 @@ Acceptable preliminary results have been achieved with the following settings:
 * frequency averaging constant beta = 0.25
  
 
-A second way of doing this is described in the scheme by Romanin et al. (2009) and Schmitt et al. (2002):
+**_A second way of doing this is described in the scheme by Romanin et al. (2009) and Schmitt et al. (2002):_**
 
 We need a fast weighting function Hk (taken from Romanin et al. 2009):
 
