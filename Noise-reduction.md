@@ -1,8 +1,8 @@
-# This page is meant to be a platform for the discussion on how to potentially implement a really good noise reduction for the mchF 
-###Text and figures (c) DD4WH, under GNU GPLv3
+## This page is meant to be a platform for the discussion and documentation for the noise reduction in the UHSDR software 
+### Text and figures (c) DD4WH, under GNU GPLv3
 [Additionally, this page is meant as a documentation of this part of the firmware. We do want other people to be able to understand the firmware and the underlying theoretical considerations. We see that this is a real challenge and a major flaw in many other software projects]
 
-_**Noise reduction**_ is a pretty complex task. The mcHF already has a working noise reduction (based on the least mean squares algorithm LMS, also called a Wiener filter), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the mcHF, but a general feature of ALL implementations of this kind of noise reduction).
+_**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the least mean squares algorithm LMS, also called a Wiener filter), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
 
 A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
 
@@ -13,9 +13,14 @@ Four parameters are available for adjusting the leaky LMS noise reduction implem
 * ANR gain (= two mu): strength of the noise reduction / notch elimination, default is 100 
 * ANR leak (= gamma): steepness of the variation of the convergence of the algorithm, default is 100
 
-For some situations, leaving taps & delay as the default values and setting gain to 50 and leak to 10 has proved to be a good compromise between noise reduction and speech distortion. The same parameters are also by the automatic notch elimination.  
+For some situations, leaving taps & delay as the default values and setting gain to 50 and leak to 10 has proved to be a good compromise between noise reduction and speech distortion. The same parameters are also by the automatic notch elimination. First tests revealed (Thank You Sigi !) that the implementation of the leaky LMS noise reduction has not been very successful. The parameters do not change much in the listening experience and there are situations when the noise reduction is very muddy in its sound or does not react any more.  
 
-There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): There is a longstanding wish to add a really good state-of-the-art noise reduction based on the _**Ephraim/Malah-Algorithm**_ (Ephraim & Malah 1984, 1985) to the UHSDR. What are the design goals for such a noise reduction?
+There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): Two of the most highly mentioned on the professional noise reduction literature are:
+
+A: spectral subtraction
+B: spectral weighting
+
+There is a longstanding wish to add a really good state-of-the-art noise reduction based on the _**Ephraim/Malah-Algorithm**_ (Ephraim & Malah 1984, 1985) to the UHSDR. What are the design goals for such a noise reduction?
 
 1. Noise reduction should improve the Signal-to-Noise-Ratio of a signal by taking some of the noise out and leaving the speech signal inside the signal.
 1. A noise reduction cannot improve a signal with a very low SNR. Thus applying noise reduction to a very low quality signal does not improve the signal.
