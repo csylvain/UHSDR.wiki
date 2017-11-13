@@ -15,12 +15,9 @@ Four parameters are available for adjusting the leaky LMS noise reduction implem
 
 For some situations, leaving taps & delay as the default values and setting gain to 50 and leak to 10 has proved to be a good compromise between noise reduction and speech distortion. The same parameters are also by the automatic notch elimination. First tests revealed (Thank You Sigi !) that the implementation of the leaky LMS noise reduction has not been very successful. The parameters do not change much in the listening experience and there are situations when the noise reduction is very muddy in its sound or does not react any more.  
 
-There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): Two of the most highly mentioned on the professional noise reduction literature are:
+There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): The most promising algorithms mentioned in the professional noise reduction literature are spectral subtraction and spectral weighting methods (Martin 1994, Kim et al. 2002).
 
-A: spectral subtraction
-B: spectral weighting
-
-There is a longstanding wish to add a really good state-of-the-art noise reduction based on the _**Ephraim/Malah-Algorithm**_ (Ephraim & Malah 1984, 1985) to the UHSDR. What are the design goals for such a noise reduction?
+There is a longstanding wish to add a really good state-of-the-art noise reduction to the UHSDR. What are the design goals for such a noise reduction?
 
 1. Noise reduction should improve the Signal-to-Noise-Ratio of a signal by taking some of the noise out and leaving the speech signal inside the signal.
 1. A noise reduction cannot improve a signal with a very low SNR. Thus applying noise reduction to a very low quality signal does not improve the signal.
@@ -64,7 +61,25 @@ After that the weighting function is multiplied with the bin spectrum X(n, bin[i
 ![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure1.png)
 Diagram A: General functioning blocks of the noise reduction (modified from Schmitt et al. 2002).
 
-Romanin et al. (2009) and Schmitt et al. (2002) provide a promising scheme for this:
+
+I will now explain a relatively simple algorithm using spectral weighting and noise estimation by minimum statistics:
+
+* FFT size is 256 points, overlap is 50% (half-overlapped data buffers), window function is Hann, frame step size is 128  
+* fill first half of FFT_buffer with last frame´s audio samples
+* fill second half of FFT buffer with recent frame´s audio samples
+* do windowing on the whole FFT buffer
+* perform FFT 256 points
+* NR_X[bin] --> calculate magnitude for 128 frequency bins (sqrtf(real * real + imag * imag))  
+* NR_E[bin] --> average magnitude over 2 to 6 frames
+* NR_M[bin] --> search bin-wise for the minimum magnitude value in the last 12 to 40 frames 
+* NR_lambda[bin] --> calculate signal-noise-ration NR_T[bin] = NR[X] / NR_M[bin]; if NR_T > NR_PSI (this is an SNR threshold user-definable from 2 to 7) --> NR_lambda[bin] = NR_M[bin] else NR_lambda[bin] = NR_E[bin]
+* gain weight calculation: NR_G[bin] = 1 - (NR_lambda[bin] / NR_X[bin])
+* time smoothing (exponential averaging) of gain weights: NR_Gts[t, bin] = alpha * NR_Gts[t-1, bin] + (1 - alpha) * NR_G[t, bin] 
+* frequency smoothing of gain weights: NR_Gfs[bin] = beta * NR_Gts[bin - 1] + (1 - 2 * beta) * NR_Gts[bin] + beta * NR_Gts[bin + 1]
+* apply gain weighting to all the FFT bins in the buffer: 
+
+
+A second way of doing this is described in the scheme by Romanin et al. (2009) and Schmitt et al. (2002):
 
 We need a fast weighting function Hk (taken from Romanin et al. 2009):
 
