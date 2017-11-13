@@ -130,6 +130,10 @@ Diagram B: Implementation blocks of the noise reduction (modified from Romanin e
 
 **Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
 
+**Martin, R.** (2001): Noise Power Spectral Density Estimation Based on Optimal Smoothing and Minimum Statistics. - IEEE TRANSACTIONS ON SPEECH AND AUDIO PROCESSING, VOL. 9, NO. 5, JULY 2001 [HERE](citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.472.3691&rep=rep1&type=pdf)
+ 
+**Martin, R.** (1994): Spectral Subtraction Based on Minimum Statistics. - Proc. EUSIPCO 94: 1182-1185. [HERE](citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.468.6639&rep=rep1&type=pdf)
+
 **Romanin, M., E. Marchetto & F. Avanzini** (2009): A spectral subtraction rule for real-time DSP implementation of noise reduction in speech signals. - Proc. 12th Conf. DAFx-09, pages 235-239. - [HERE](http://dafx09.como.polimi.it/proceedings/papers/paper_49.pdf)
 
 **Schmitt, S., M. Sandrock & J. Cronemeyer** (2002): Single channel noise reduction for hands free operation in automotive environments. - AES 112th Convention, Munich 2002 May 11-14. - [HERE](http://123.physics.ucdavis.edu/week_5_files/filters/noise_reduction.pdf)
@@ -137,6 +141,3 @@ Diagram B: Implementation blocks of the noise reduction (modified from Romanin e
 **Sohn, J. & W. Sung**(): A voice activity detector employing soft decision based noise spectrum adaptation. - [HERE](http://ai2-s2-pdfs.s3.amazonaws.com/c09e/03dc880c9bb1762b2208f456e5689a97dadb.pdf)
 
  
-**Martin, R.** (2001): Noise Power Spectral Density Estimation Based on Optimal Smoothing and Minimum Statistics. - IEEE TRANSACTIONS ON SPEECH AND AUDIO PROCESSING, VOL. 9, NO. 5, JULY 2001 [HERE] (citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.472.3691&rep=rep1&type=pdf)
- 
-
