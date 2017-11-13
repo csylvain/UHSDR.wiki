@@ -137,6 +137,6 @@ Diagram B: Implementation blocks of the noise reduction (modified from Romanin e
 **Sohn, J. & W. Sung**(): A voice activity detector employing soft decision based noise spectrum adaptation. - [HERE](http://ai2-s2-pdfs.s3.amazonaws.com/c09e/03dc880c9bb1762b2208f456e5689a97dadb.pdf)
 
  
-
+**Martin, R.** (2001): Noise Power Spectral Density Estimation Based on Optimal Smoothing and Minimum Statistics. - IEEE TRANSACTIONS ON SPEECH AND AUDIO PROCESSING, VOL. 9, NO. 5, JULY 2001 [HERE] (citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.472.3691&rep=rep1&type=pdf)
  
 
