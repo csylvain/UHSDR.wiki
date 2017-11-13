@@ -130,6 +130,10 @@ Diagram B: Implementation blocks of the noise reduction (modified from Romanin e
 
 **Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
 
+**Kim, H.-G. & D. Ruwisch** (2002): SPEECH ENHANCEMENT IN NON-STATIONARY NOISE ENVIRONMENTS. - 7th international Conference on Spoken Language Processing Denver, Colorado, USA; September 16-20, 2002. [HERE](https://pdfs.semanticscholar.org/6965/4f8fe6548e72f52bb146b2b828878f081861.pdf)
+
+**Kim, H.-G., Obermayer, K., Bode, M. & D. Ruwisch** (2001): Efficient Speech Enhancement by Diffusive Gain Factors (DGF). - Eurospeech 2001, Scandinavia. [HERE](https://pdfs.semanticscholar.org/c1ef/b7eba7943f5820e16233cb078ba39219a377.pdf)
+
 **Martin, R.** (2001): Noise Power Spectral Density Estimation Based on Optimal Smoothing and Minimum Statistics. - IEEE TRANSACTIONS ON SPEECH AND AUDIO PROCESSING, VOL. 9, NO. 5, JULY 2001 [HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.472.3691&rep=rep1&type=pdf)
  
 **Martin, R.** (1994): Spectral Subtraction Based on Minimum Statistics. - Proc. EUSIPCO 94: 1182-1185. [HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.468.6639&rep=rep1&type=pdf)
