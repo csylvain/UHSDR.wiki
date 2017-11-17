@@ -30,10 +30,8 @@ I tested several formulas (eg. Lyons (2011)): The paper by Jacobsen & Kootsookos
 This is astonishingly accurate! With a fs = 48000Hz and 256point FFT I have an accuracy of 2‐3Hz with
 strong signals, and 4‐5Hz with very noisy signals. Thats perfect with a binBW of 187.5Hz in my view.
 
-AT THE MOMENT SNAP MODE IS DISABLED BECAUSE OF HIGH MEMORY CONSTRAINTS ON THE STM32F4
-
-However, another usage of this method could be a fine tuning graphical helper for zero beat tuning in CW.
-You could do the following:
+With this method it was possible to implement a fine tuning graphical helper for zero beat tuning in CW.
+We do this by the following steps:
 
 •  we have the FFT already done for spectrum display/waterfall display 
 
@@ -45,8 +43,7 @@ You could do the following:
 
 •  show this deviation graphically inside the spectrum display or waterfall display
 
-This method should be accurate to at least 5Hz in the lowest magnify mode (1x) and become even more accurate with higher magnify modes.
-The plan is to implement this CW zero beat tuning helper in the next weeks until October/November 2017. 
+This method is pretty accurate to at least 5Hz in the lowest magnify mode (1x) and becomes even more accurate with higher magnify modes.
 
 Jacobsen, & Kootsookos (2007): Fast, accurate frequency estimators. - IEEE SIGNAL PROCESSING MAGAZINE [125] MAY 2007. https://www.researchgate.net/publication/3321864_Fast_Accurate_Frequency_Estimators_DSP_Tips_Tricks
 
