@@ -1,17 +1,10 @@
-## mcHF AGC settings explained – DD4WH 2017-02-24
-
-The mcHF has two AGCs:
-
-### Standard AGC 
-this AGC has been built by Clint KA7OEI a few years ago and it works very well.
+## UHSDR AGC settings explained – DD4WH 2017-02-24
 
 ### WDSP AGC
-this AGC has been built by Warren Pratt and is part of the WDSP library. It was implemented for the mcHF because it has some more features that might potentially be useful in very specific RX situations.
-You can choose between the two AGCs with the menu entry AGC.
+We use this AGC by Warren Pratt which is part of the WDSP library. It was implemented for the UHSDR because it has some more features that might potentially be useful in very specific RX situations.
 
-QUICK USER GUIDE WDSP AGC:
+QUICK USER GUIDE FOR THE AGC:
 
-1. Switch to WDSP AGC in the menu
 1. search for a free frequency --> band noise
 1. use encoder 2 to adjust the AGC threshold ("AGC"), so that the white text "AGC" in the blue AGC indicator box starts to disappear
 1. With button M2 toggle focus of encoder 2 to next box
@@ -31,8 +24,7 @@ QUICK USER GUIDE WDSP AGC:
 the figure is the time constant = AGC WDSP DECAY for the AGC (given in centiseconds = milliseconds*10, that decay time is the time the AGC needs to increase up to maximum sensitivity again: thus 100 means 1 second). This is predefined for the different AGC modes, but can be fine-tuned in the menu --> AGC WDSP DECAY
 1. Ready!
 
-So, both AGCs are very easy to use, however the standard AGC lacks double AGC detectors and a hang AGC.
-The WDSP AGC has a bit more complex adjustment, but can also be very easily and quickly adjusted for any specific receive and noise situation. The WDSP AGC has double AGC detectors (one with short and one with long time constant, thus potentially better for a suppression of short noise impulses) and a hang AGC with adjustable hang time. 
+The AGC can be very easily and quickly adjusted for any specific receive and noise situation. The WDSP AGC has double AGC detectors (one with short and one with long time constant, thus potentially better for a suppression of short noise impulses) and a hang AGC with adjustable hang time. 
 
 ![AGC explained](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/AGC_graphic.png)
 Figure 1: Relationship between input and output signal level WITH (A-->D-->F) and WITHOUT (A-->B-->C) an automatic gain control (AGC) with an indication of some of the WDSP AGC parameters that can be controlled by the user. Inspired by a paper by Phil Harman: “A discussion on the AGC requirements of the SDR1000” (I added the relevant AGC parameters for better understanding).
