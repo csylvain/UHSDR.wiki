@@ -3,7 +3,7 @@ Menu Display --> Spectrum Magnify [adjust to the desired magnification] OR
 Menu Display --> Spectrum Size [Normal] --> leave Menu and then touch until you reach the desired magnification level
 
 
-There was a longstanding wish of many mcHF users to be able to see the signals in the spectrum or waterfall display with higher resolution. Clint has provided us with a 2x Magnification mode that doubles the resolution, but in reality the same resolution was used and the points in the display were interpolated. However, the problem remained that it needed more processor power to calculate higher resolution FFTs in order to obtain more resolution. 
+There was a longstanding wish of many users to be able to see the signals in the spectrum or waterfall display with higher resolution. Clint has provided us with a 2x Magnification mode that doubles the resolution, but in reality the same resolution was used and the points in the display were interpolated. However, the problem remained that it needed more processor power to calculate higher resolution FFTs in order to obtain more resolution. 
 
 One solution to this problem is to use a technique that is described by Lyons (2011) as the **Zoom FFT**.
 
@@ -18,7 +18,7 @@ The Zoom FFT is used when fine-grained spectral resolution is needed within a sm
 
 But how can we save processor cycles, if we perform all of these steps instead of just calculating one higher order FFT?
 
-Well, step 1 has already been performed in the mcHF, because we need the frequency conversion for the filtering and demodulation, so this step has already been performed and does not take any additional processor power.
+Well, step 1 has already been performed in the UHSDR, because we need the frequency conversion for the filtering and demodulation, so this step does not take any additional processor power.
 For step 2, the decimation lowpass filtering, we use highly efficient cascaded IIR biquad filters that take low processor power. The coefficients have been precalculated, we use four stages with elliptic response for steepest filter response and highest stopband. The following cutoff frequencies are used:
 
 1x magnification = 48kHz spectrum = 24kHz decimation filter in hardware! no software filter. [frequency resolution 187.5Hz]
@@ -35,7 +35,7 @@ For step 2, the decimation lowpass filtering, we use highly efficient cascaded I
 
 These decimation filters BEFORE the downsampling prevent the production of alias products that could be seen in the spectrum as false signals without audio. 
 
-After the decimation filter follows the downsampling which is performed with the built in ARM decimation functions and uses an additional rudimentary FIR decimation filter with 4 taps. These 4 taps have also been precalculated and are switched depending on the magnification.
+The decimation filter is followed by the downsampling which is performed with the built in ARM decimation functions and uses an additional rudimentary FIR decimation filter with 4 taps. These 4 taps have also been precalculated and are switched depending on the magnification.
 
 The downsampled I & Q samples are then processed by the 256-point FFT that feeds the spectrum and waterfall display. The FFT is always a 256-point FFT, but depending on the grade of downsampling the frequency resolution (= bin  bandwidth) can be as fine as:
 
