@@ -27,7 +27,7 @@ What can you do with this display?
 Measurements for this display have shown a surprisingly high accuracy verified with a direct sampling SDR (Perseus) and independently with a precision signal generator. 
 Accuracy is +-2dBm down to -102dBm for a 2.4kHz bandwidth and down to -119dBm for a 300Hz bandwidth !
 
-Thanks, Christian DL9NL, for your accurate measurements! [[https://www.funkamateure-dresden-ov-s06.de/index.php?article_id=462&clang=0][HERE]]
+Thanks, Christian DL9NL, for your *accurate measurements*! [[https://www.funkamateure-dresden-ov-s06.de/index.php?article_id=462&clang=0][HERE]]
 
 You have the possibility to choose between the dBm/Hz display, a dBm display (which sums up all the signal energy inside the filter passband) or you can switch off the display in the Display Menu.
 
