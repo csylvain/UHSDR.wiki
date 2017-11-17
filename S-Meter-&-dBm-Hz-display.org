@@ -1,4 +1,4 @@
-**/An S-Meter should be able to do two things:/**
+*/An S-Meter should be able to do two things:/*
 
 1.)	Accurately measure the absolute signal power level 
 2.)	Allow the relative comparison of two signal power levels.
