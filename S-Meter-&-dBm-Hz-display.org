@@ -8,6 +8,10 @@ Although this S-Meter-System has been clearly defined as early as 1981 in a tech
 [HERE](http://www.wb9kmw.com/WB9KMW/Research/articles/article_S_meter.pdf)
 and W8WWV:
 http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm
+
+[[http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm][HERE]]
+
+
 A second flaw is the following: consider a noise signal of a constant level. If you measure this signal in a bandwidth of 500Hz, you will measure for example a signal power level of -100dBm. Now what if you measure the same signal in a 1000Hz bandwidth? It will be twice the signal level, i.e. -97dBm. That means, a signal power level measurement is pretty useless if you do not state the bandwidth in which you have measured your signal. 
 These two points now apply to the S-Meter of the UHSDR.
 
