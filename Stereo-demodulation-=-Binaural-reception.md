@@ -21,7 +21,7 @@ Well, the UHSDR software together with a stereo capable hardware like the OVI40 
 
 Hayward, W., Campbell, R. & B. Larkin (2012): Experimental methods in RF design. - The American Radio Relay League ARRL.
 
-Campbell, R. (1999): A binaural IQ receiver. - QST March 1999: 44-49. http://www.arrl.org/files/file/History/History%20of%20QST%20Volume%201%20-%20Technology/QS03-99-Campbell.pdf
+Campbell, R. (1999): A binaural IQ receiver. - QST March 1999: 44-49. [HERE](http://www.arrl.org/files/file/History/History%20of%20QST%20Volume%201%20-%20Technology/QS03-99-Campbell.pdf)
 
 
 
