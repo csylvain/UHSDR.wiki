@@ -2,6 +2,9 @@
 ### Text and figures (c) DD4WH, under GNU GPLv3
 [We do want other people to be able to understand the firmware and the underlying theoretical considerations. We see that this is a real challenge and a major flaw in many other software projects]
 
+![Noise reduction: work in progress](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20work%20in%20progress.jpg)
+fig. 0: Noise reduction in the UHSDR: work in progress [2017-11-18]
+
 _**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the _**least mean squares algorithm LMS, also called a Wiener filter**_), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
 
 A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
