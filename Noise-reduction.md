@@ -1,4 +1,4 @@
-### This page is meant as a documentation for the noise reduction in the UHSDR software 
+### Noise reduction in the UHSDR software 
 ### Text and figures (c) DD4WH, under GNU GPLv3
 [We do want other people to be able to understand the firmware and the underlying theoretical considerations. We see that this is a real challenge and a major flaw in many other software projects]
 
@@ -123,6 +123,7 @@ Only in the latter case we should estimate the noise spectrum in that frame!
 ![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure2.png)
 Diagram B: Implementation blocks of the noise reduction (modified from Romanin et al. 2009).
 
+Preliminary tests of this algorithm implemented in the Teensy Convolution SDR show very promising results of strong noise reduction effects with neglectable artefacts ! 
 
 **References**
 
