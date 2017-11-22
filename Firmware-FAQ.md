@@ -18,6 +18,13 @@ There is also an option which controls if out-of-band-memory-range frequency sto
 ##### Q: Can I switch off scope or waterfall in the spectrum display?
 A: Yes, you can. Setting the waterfall or scope speed to 0 will stop the permanent redraw of the spectrum display.
 
+###### Q: Why do I get the blue screen at power on?
+A: You get it, because at the end of the boot splash screen the firmware tests if any key is pressed.
+If so, it enters key test mode. The key which was pressed is encoded in the initial key value shown at
+the top of the screen. It is hexadecimal, each bit represents the key with respective number in the software.
+If you see 20000: This is the touchscreen. Often a defective or wrongly connected touchscreen causes virtual keypresses, which lead to the blue screen. The 10000 is the power key, typically when you keep pressing it during power on. Other key numbers can be seen the source code, but typically this are not relevant. 
+If you are sure you did not press a key and you have your TRX newly build, and the same number always comes up, it is often a solder bridge at the MCU.
+
 #### Bootloader and Firmware
 
 ###### Q: Can I use the UHSDR firmware with the M0NKA bootloader?
