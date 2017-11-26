@@ -31,17 +31,6 @@ _**END OF QUICK START FOR TEST VERSION OF UHSDR SPECTRAL NOISE REDUCTION**_
 
 _**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the _**least mean squares algorithm LMS, also called a Wiener filter**_), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
 
-A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
-
-Four parameters are available for adjusting the **_leaky LMS noise reduction_** implementation (DEBUG menu):
- 
-* ANR taps: number of taps of the filter: default is 64
-* ANR delay: number of samples for delay line: default is 16
-* ANR gain (= two mu): strength of the noise reduction / notch elimination, default is 100 
-* ANR leak (= gamma): steepness of the variation of the convergence of the algorithm, default is 100
-
-For some situations, leaving taps & delay as the default values and setting gain to 50 and leak to 10 has proved to be a good compromise between noise reduction and speech distortion. The same parameters are also by the automatic notch elimination. First tests revealed (Thank You Sigi !) that the implementation of the leaky LMS noise reduction has not been very successful. The parameters do not change much in the listening experience and there are situations when the noise reduction is very muddy in its sound or does not react any more.  
-
 There are better, but also much more complex noise reduction algorithms out there (most of them working in the frequency domain): The most promising algorithms mentioned in the professional noise reduction literature are spectral subtraction and spectral weighting methods (Martin 1994, Kim et al. 2002).
 
 There is a longstanding wish to add a really good state-of-the-art noise reduction to the UHSDR. What are the design goals for such a noise reduction?
