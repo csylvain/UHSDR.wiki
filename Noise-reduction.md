@@ -5,6 +5,30 @@
 ![Noise reduction: work in progress](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20work%20in%20progress.jpg)
 fig. 0: Noise reduction in the UHSDR: work in progress [2017-11-18]
 
+### Quick start for the first test version of the Spectral Noise reduction in the UHSDR software
+All adjustments are in the DEBUG MENU:
+SPECTRAL NOISE REDUCTION
+* Spectral NR --> ON
+* NR alpha --> this adjusts the intensity of the noise reduction (970 is pretty strong already)
+* NR thresh --> this is the threshold, below which a signal is interpreted as noise by the algorithm. Adjust this, so that speech lights the red LED and noise leads to a dark red LED
+* NR beta 850: leave as is ;-)
+
+Sometimes the noise reduction algorithm has to be awakened: if the red LED lights up all the time, you have to adjust NR thresh to a very high level, until the LED gets dark. Then adjust NR thresh to find the sweet spot, where speech lights upt the red LED and band noise does not.
+
+THIS IS ANOTHER ADJUSTMENT TO HEAL ARTEFACTS OF THE NOISE REDUCTION:
+* SNR gain smooth --> ON: if you hear high sizzling noise artefacts, switch this option to ON
+
+* SNR gain smooth alpha: 250 seems to be a working value
+
+BRANDNEW AND EXPERIMENTAL
+FIRST ATTEMPT FOR AN AUTOMATIC NOTCH FILTER FOR PERSISTENT TONES (HETERODYNES ETC.)
+[not very convincing at the moment, but this is a very first test version]
+* Long Tone --> ON
+* Long tone alpha 99990
+* Long tone thresh --> adjust this, so that heterodynes are eliminated, but speech quality does not suffer . . . 
+
+_**END OF QUICK START FOR TEST VERSION OF UHSDR SPECTRAL NOISE REDUCTION**_
+
 _**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the _**least mean squares algorithm LMS, also called a Wiener filter**_), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
 
 A variable leak (="leaky") implementation of the LMS noise reduction is now ready for testing in the newest firmware (2017_10_28). The code for the algorithm has been taken from the excellent WDSP library by Warren Pratt (GNU GPLv3). This type of implementation is much more suitable and has considerably less annoying unnatural sounds.
