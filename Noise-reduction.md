@@ -154,6 +154,8 @@ Preliminary tests of this algorithm implemented in the Teensy Convolution SDR sh
 
 **Ephraim, Y. & D. Malah** (1985): Speech enhancement using a minimum mean-square error short-time spectral amplitude estimator. - IEEE Trans Acoust Speech Signal ASSP-33 (2), April 1985, pages 443-445. - HERE
 
+**Esch, T. & P. Vary** (2009): Efficient musical noise suppression for speech enhancement systems. - ICASSP 2009: 4409-4412. - [HERE](https://pdfs.semanticscholar.org/8fdb/fef3bac889a4f7f5ac382377fa7e1a2b8a7f.pdf)
+
 **Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
 
 **Kim, H.-G. & D. Ruwisch** (2002): SPEECH ENHANCEMENT IN NON-STATIONARY NOISE ENVIRONMENTS. - 7th international Conference on Spoken Language Processing Denver, Colorado, USA; September 16-20, 2002. [HERE](https://pdfs.semanticscholar.org/6965/4f8fe6548e72f52bb146b2b828878f081861.pdf)
