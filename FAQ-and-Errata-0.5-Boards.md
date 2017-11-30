@@ -31,6 +31,13 @@ Drawback: Since the 0.5 touchscreen pins (PA13/14) are the live debugging pins, 
 
   A: As long as it is cool and does not break firmware usability for others without the module, why not?
 
+## Debug Port
+ * Q: I heard, that there is no ST-Link port on the 0.5 revision.
+ * A: This is true. P8 on 0.4 and 0.6 are a debug port, P8 on 0.5 is next to useless and contains no SWD debug port. 
+
+ * Q: Is there a way to still a debug access?
+ * A: Yes but it is not trivial. PA13 (SWDIO) and PA14 (SWDCLK) are on R33 and R34 (CPU side). If you followed the instruction to modified for touchscreen operation for the standard firmware, then these are free to use.  But nRST is only on Pin 14 of the processor, it is not routed. Debugging and flashing should work without nRST, but if not, it is worth trying to connect nRST. 
+
 ## Errata
 Issues found with the 0.5 PCB etc.
 ### Wrong Silkscreen
