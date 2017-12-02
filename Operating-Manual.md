@@ -104,8 +104,8 @@ In Menu mode Encoder 2 is used to select items or sub menus. Use Encoder 3 to ch
  
 |Label|Name|When|Comment|
 |---|---|---|---|
-|RFG |RF Gain |RX| |
-|DSP |Noise Blanker |RX||
+|AGC |AGC thresh |RX| |
+|NB/AGC |Noise Blanker or AGC mode|RX||
 |PEAK| Peak Filter|RX||
 |NOTCH| Notch Filter|RX||
 |NR| Noise Reduction|RX||
