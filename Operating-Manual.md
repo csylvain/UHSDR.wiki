@@ -54,8 +54,8 @@ Based on the current active-devel firmware
 |BAND-         |      | Next Lower Band| - ||
 |BAND+         |      | Next Higher Band| - ||
 |M1            |      |Select Encoder 1 Value| - |   |
-|M2            | No Menu      |Select Encoder 2 Value| (De)activate Noise Blanker ||
-|M2            | Menu Mode      |Select Encoder 2 Value (no change via Encoder 2 possible)| (De)activate Noise Blanker |  |
+|M2            | No Menu      |Select Encoder 2 Value| long press: toggle between Noise Blanker & AGC mode ||
+|M2            | Menu Mode      |Select Encoder 2 Value (no change via Encoder 2 possible)| long press: toggle between Noise Blanker & AGC mode |  |
 |M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | See below for explaination of line in channel labels |
 |M3            | Menu Mode      |Select Encoder 3 Value (no change via Encoder 3 possible)| Switch Line In Channel | |
 |G1            |                |Changes (De)Modulation Mode|Switches to alternate mode, see below||
