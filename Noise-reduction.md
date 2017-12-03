@@ -23,7 +23,7 @@ THIS IS ANOTHER ADJUSTMENT TO HEAL ARTEFACTS OF THE NOISE REDUCTION:
 EXPERIMENTAL
 FIRST ATTEMPT FOR AN AUTOMATIC NOTCH FILTER FOR PERSISTENT TONES (HETERODYNES ETC.)
 [not very convincing at the moment, but this is a very first test version]
-* Long Tone --> ON
+* switch autonotch ON with the usual procedure in the DSPbox 
 * Long tone alpha 99990
 * Long tone thresh --> adjust this, so that heterodynes are eliminated, but speech quality does not suffer . . . 
 
