@@ -23,21 +23,21 @@ Shows the name of the currently selected RX (!) audio filter. Top line is the up
 
 ### LCD Touchscreen Functions
 
-|Where|Action|When|Comment|
-|---|---|---|---|
-| "<" Waterfall/Scope bar| Waterfall/Scope magnification reduced|RX,TX |Works also in big mode with no bar shown |
-| ">" Waterfall/Scope bar| Waterfall/Scope magnification increased|RX,TX |Works also in big mode with no bar shown  |
-|Left side Waterfall/Scope bar| Toggle Waterfall/Scope|RX,TX |Works also in big mode with no bar shown|
-|Lower part Waterfall/Scope| Tune to the tapped frequency|RX|Not if tuning frequency is locked, in AM and SAM 5khz grid is used|
-|Signal Meter|Show next measurement|RX,TX| AUD, SWR, ALC|
-|TUNE Button Label| Frequency set to KHz Boundary|RX||
-|MODE Button Label| Toggle Menu Mode |RX|Short Press Button F1|
-|Audio Signal Box| Next audio source|RX,TX| See Encoder 3 & M3|
-|TX Power Box| Next TX power level|RX,TX|Short Press Button G3|
-|DSP Box|Restart Codec I2S Stream|RX|Use if you have "twin peaks syndrom"|
-|Left of Band Name|Next lower band|RX||
-|Right of Band Name|Next higher band|RX||
-|Tune Step Size Box|Toogle Dynamic Tuning|RX|Blue box -> dynamic tuning active|
+|Where|Short Press|Long Press|When|Comment|
+|---|---|---|---|---|
+| "<" Waterfall/Scope bar| Waterfall/Scope magnification reduced| |RX,TX |Works also in big size mode with no bar shown |
+| ">" Waterfall/Scope bar| Waterfall/Scope magnification increased| |RX,TX |Works also in big size mode with no bar shown  |
+|Left side Waterfall/Scope bar| Toggle Waterfall/Scope/Dual| Toggle normal/big size mode visual for spectrum (i.e. (no) title bar) |RX,TX |Works also in big size mode with no bar shown|
+|Lower part Waterfall/Scope| Tune to the tapped frequency| |RX|Not if tuning frequency is locked, in AM and SAM 5khz grid is used|
+|Signal Meter|Show next measurement| |RX,TX| AUD, SWR, ALC|
+|TUNE Button Label| Frequency set to KHz Boundary| |RX||
+|MODE Button Label| Toggle Menu Mode | |RX|Short Press Button F1|
+|Audio Signal Box| Next audio source| |RX,TX| See Encoder 3 & M3|
+|TX Power Box| Next TX power level| |RX,TX|Short Press Button G3|
+|DSP Box|Restart Codec I2S Stream| |RX|Use if you have "twin peaks syndrom"|
+|Left of Band Name|Next lower band| |RX||
+|Right of Band Name|Next higher band| |RX||
+|Tune Step Size Box|Toogle Dynamic Tuning| |RX|Blue box -> dynamic tuning active|
 
 #### Extra Touch Actions
 You can get a preview how it looks if mcHF selects new bands provided by future expansion PCBs if you touch "40" of S-Meter (rf-bands-mod) or "60" of S-Meter (vhf/uhf-bands-mod) on touchscreen when you are in hardware-menu (touching toggles pcb present or not "hard-coded"). 
