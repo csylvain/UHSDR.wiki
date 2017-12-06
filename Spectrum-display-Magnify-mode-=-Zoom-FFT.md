@@ -41,7 +41,11 @@ The downsampled I & Q samples are then processed by the 256-point FFT that feeds
 
 1.5kHz / 256 = 5.9Hz [32 x magnification]
 
-You might wonder why the spectrum and waterfall display have very different speeds depending on the magnification: this is a fundamental property or law of DSP (digital signal processing): when you require more frequency resolution, you need time (and loose time resolution) and vice versa. In terms of downsampling, this means that for high magnification, you need to collect many many samples before you can perform the FFT with that high resolution, so the refreshing of the display happens in long time intervalls when you have high frequency resolution. This is an elementary property of DSP and you have to live with it ;-).
+
+[OUTDATED ;-)]You might wonder why the spectrum and waterfall display have very different speeds depending on the magnification: this is a fundamental property or law of DSP (digital signal processing): when you require more frequency resolution, you need time (and loose time resolution) and vice versa. In terms of downsampling, this means that for high magnification, you need to collect many many samples before you can perform the FFT with that high resolution, so the refreshing of the display happens in long time intervalls when you have high frequency resolution. This is an elementary property of DSP and you have to live with it ;-).
+
+Danilo, DB4PLE has managed the impossible task of overlapping the incoming samples in such a way that combining high frequency resolution and high display rate has become possible (in AudioDriver_SpectrumZoomProcessSamples, see his figure below)! The newest firmware version now has exactly the same update speed of the spectrum and waterfall display in every magnify / Zoom setting. Thanks Danilo, for this feature!
+
 
  
 http://www.arc.id.au/ZoomFFT.html
