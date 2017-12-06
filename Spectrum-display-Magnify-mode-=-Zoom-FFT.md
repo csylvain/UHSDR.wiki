@@ -46,7 +46,7 @@ The downsampled I & Q samples are then processed by the 256-point FFT that feeds
 
 Danilo, DB4PLE has managed the impossible task of overlapping the incoming samples in such a way that combining high frequency resolution and high display rate has become possible (in AudioDriver_SpectrumZoomProcessSamples, see his figure below)! The newest firmware version now has exactly the same update speed of the spectrum and waterfall display in every magnify / Zoom setting. Thanks Danilo, for this feature!
 
-
+[Fig. 1: Incoming samples are collected, lowpass filtered, decimated and stored. The FFT for the display is done independently using the data that is available. Input data overlap differs depending on the Zoom factor used](https://user-images.githubusercontent.com/14326464/33670678-e4f31fb2-daa5-11e7-8af0-b216a7ebb4a7.png)
  
 http://www.arc.id.au/ZoomFFT.html
 
