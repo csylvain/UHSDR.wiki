@@ -135,7 +135,7 @@ Afterwards, you can install the cross compiler and GNU sed:
 
 ### IDEs
 #### GNU MCU Eclipse (formerly GNU ARM Eclipse)
-Following the complete instructions on the [GNU MCU Eclipse pages](http://gnumcueclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
+Following the complete instructions on the [GNU MCU Eclipse pages](http://gnu-mcu-eclipse.github.io/) for installing will give you a nice working setup including nice debugging capabilities. It might seem like a lot of instructions and you have to jump between pages, but this is well-spent effort, especially on Windows. 
 
 Do not forget to install the packs for the STM32F4 processor (or STM32F7 if you are using F7 based hardware). Detailed instructions for this step may appear here in future.
 
