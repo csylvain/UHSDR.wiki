@@ -1,4 +1,4 @@
-### Text and figures (c) DD4WH, under GNU GPLv3
+### Text and figures (c) DD4WH, under GNU GPLv3 (unless stated otherwise)
 
 DSP means "digital signal processing" - this is the basic foundation of the audio processing in the mcHF and all other SDRs (software defined radios) on the market.
 
