@@ -81,7 +81,7 @@ After that the weighting function is multiplied with the bin spectrum X(n, bin[i
 
 
 ![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure1.png)
-Diagram A: General functioning blocks of the noise reduction (modified from Schmitt et al. 2002).
+Diagram A: General functioning blocks of the noise reduction (modified from Schmitt et al. 2002). (c) DD4WH, under GNU GPLv3
 
 
 I will now explain a relatively simple algorithm using _**spectral weighting and noise estimation by minimum statistics**_:
@@ -140,7 +140,7 @@ If VAD is smaller than VAD_thresh --> noise present!
 Only in the latter case we should estimate the noise spectrum in that frame!
 
 ![](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/noise%20reduction%20figure2.png)
-Diagram B: Implementation blocks of the noise reduction (modified from Romanin et al. 2009).
+Diagram B: Implementation blocks of the noise reduction (modified from Romanin et al. 2009). (c) DD4WH, under GNU GPLv3
 
 Preliminary tests of this algorithm implemented in the Teensy Convolution SDR show very promising results of strong noise reduction effects with neglectable artefacts ! 
 
