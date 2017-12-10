@@ -24,24 +24,40 @@ Skip this if you don't have the touchscreen connections fitted.
 If you finished the PA and you can measure HF output coming out of the mcHF in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely will have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
 
 ## PA Power Calibration
-### Basic BIAS Adjustment
-1. Choose mode LSB or USB, the band is not important. 
+What you will need:
+1. Operational PTT switch connected to the microphone/ptt connector or CW paddles connected to the CW keyer port
+1. An ampere meter OR a power supply with sufficiently accurate current measurement (minium resolution 10mA)
+1. A dummy load capable of handling at least 10W or more (20W or more recommended). If dummy load is not available, an alternative is an antenna (then calibration should be done only in the antenna bands and with an SWR meter to verify low SWR)
+1. [Optional] HF Power Meter
+1. [Optional] Oscilloscope
+
+### Basic BIAS Adjustment for mcHF RF Board (upto version 0.6)
 1. [Optional] Connect dummy load or antenna. Since no actual RF is being produced if everything goes right, the mcHF doesn't have to be connected to a dummy load or antenna. But to play safe, it doesn't hurt and is required for the next calibration steps anyway.
-1. Connect a microphone to your mchf. 
+1. Connect a microphone or cw paddles to your mchf. 
 1. Put an amperemeter in the positive power supply line (range 2A) and switch on mcHF
-1. Write down the current (mA) which is drawn in RX mode.
+1. Choose mode _LSB_ or _USB_, the band is _not_ important.
+1. Make sure nothing is connected to the extern line in port of the TRX. 
+1. If you use a microphone wit PTT switch, choose TX audio input to be coming from one of the "Line In" sources by long pressing M3 (multiple times). The TX audio source should show L>R (line in right channel) or L>L (line in left channel). If no microphone is connected, MIC (microphone) TX audio source will work too.
 1. Enter "PA Configuration Menu", "PA Bias".
-1. Setting must be "0" (if not - correct it after pressing PTT).
-1. Press PTT without talking into microphone. It is important that *no RF is produced*.
-1. The measured current at this point is the "start mark"
+1. Setting must be "0" (if not - correct it after pressing PTT briefly).
+1. Press PTT or CW paddle. It is important that *no RF is being produced*.
+1. The measured current at this point is the "start mark", write it down. Be sure to have the PA Bias set to the lowest possible value. 
 1. Now adjust bias so that measure current is 500mA higher than this "start mark". E.g. you measure 460mA in the previous step, so the target current is around 960mA (460+500).
 
+#### FAQ PA Bias
+
+##### Q: I am not able to reach the 500mA increase even at PA Bias value 115. What can I do?
+A: Be sure to use none-defective, genuine RD16HHF. If one of the 2 PA mosfet is defective, for obvious reason, it is difficult to achieve the 500mA current increase. 
+
+##### Q: I checked, both MOSFETs are okay. What can I do now?
+Some RD16HHF required a higher bias voltage to achieve the desired bias current. A modification to the bias voltage regulator U18 can help here. A resistor of 3k3 between pin 1 and 4 increases the bias voltage range by 0.8V. If this is still not sufficient use 2k2, which provides an increase of 1.2V. If these modification still not get you into the 500mA, check the PA transistors again and consider replacing them.
+ 
 ### TX: RF Power Adjustment  
 Before this step the PA Bias *must* be set using the previous steps.  
 It is mandatory to connect a dummy load or properly tuned antenna.
-You will need a way to measure the generated RF power. Best is to use an oscilloscope or proper RF power meter. The power meter of the mcHF can be used but since it is not calibrated initially, it is only a rough estimation tool.
+You will need a way to measure the generated RF power. Best is to use an oscilloscope or proper RF power meter. The power meter of the UHSDR TRX can be used. But since it is not calibrated initially, it is only a rough estimation tool.
 
-The standard mcHF supports 160m to 10m operation, although 160m transmit through antenna without additional LPF between PA and antenna is not recommended. It is recommended to calibrate all bands from 160m to 10m.
+The standard mcHF supports 160m to 10m operation, although 160m transmit into an antenna without additional LPF between PA and antenna is not recommended. It is recommended to calibrate all bands from 160m to 10m.
 
 #### 5W Power Adjustments
 The mcHF is able to produce more than 5W on most bands. However, best signal quality is achieved with 5W or less.
