@@ -6,7 +6,7 @@
 <a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Supported-Hardware">Supported SDR Hardware</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/df8oe/UHSDR-1/wiki/Topics: UHSDR:-Manuals">>UHSDR: Manuals</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Manuals">UHSDR: Manuals</a>
 </li>
 <li>
 <a class="internal present" href="https://github.com/df8oe/UHSDR-1/wiki/Topics: Building-a-mcHF-SDR">>mcHF: Building your own SDR</a>
