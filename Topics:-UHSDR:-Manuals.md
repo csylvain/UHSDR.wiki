@@ -9,5 +9,5 @@
 * [Automatic Carrier Frequency Tuning - CW TUNE HELPER & SNAP MODE](/df8oe/UHSDR/wiki/Automatic-Carrier-Frequency-Tuning-----CW-TUNE-HELPER-&-SNAP-MODE)
 * [Automatic-Gain-Control-AGC](https://github.com/df8oe/UHSDR/wiki/Automatic-Gain-Control-(AGC))
 * [Digimodes](/df8oe/UHSDR/wiki/Digimodes)
-* [USB CAT & AUDIO](/df8oe/UHSDR/wiki/USB-CAT-and-AUDIO-Mode)
+* [USB CAT and AUDIO mode](/df8oe/UHSDR/wiki/USB-CAT-and-AUDIO-Mode)
 * [HipHop Tips and Tricks](/df8oe/UHSDR/wiki/HipHop---Tips-and-Tricks)
