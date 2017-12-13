@@ -1,1 +1,0 @@
-This chapter describes the installation of UHSDR boot loader and firmware for supported hardware.
