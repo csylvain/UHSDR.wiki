@@ -1,4 +1,4 @@
-### mcHF Quick Operating Guide
+### UHSDR Quick Operating Guide
 
 This document is useful if you are looking for a very simple guide how to operate the mcHF:
 
