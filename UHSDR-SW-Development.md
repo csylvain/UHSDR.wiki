@@ -1,1 +1,0 @@
-Descriptions on how to set up SW toolchain to build / run / debug UHSDR SW.
