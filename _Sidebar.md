@@ -18,7 +18,7 @@
 <a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-SW-Installation-on-SDR">UHSDR: SW Installation on SDR</a>
 </li>
 <li>
-<a class="internal present" href="https://github.com/df8oe/UHSDR-1/wiki/Topics: Theory-of-operation">UHSDR: Theory of Operation</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Theory-of-Operation">UHSDR: Theory of Operation</a>
 </li>
 
 <li>
