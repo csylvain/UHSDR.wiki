@@ -1,66 +1,29 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
-            <p><a class="internal present" href="/">Home</a></p>
+            <p><a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki">UHSDR Wiki Home</a></p>
 <ul>
 <li>
-<a class="internal present" href="xxx">UHSDR: Supported Hardware</a>
-<ul>
-<li><a class="internal present" href="Operating-Manual">Operating Manual</a></li>
-<li><a class="internal present" href="Quick-Operating-Guide">Quick Operating Guide</a></li>
-<li><a class="internal present" href="Operating-Manual---Menu">Operating Manual Menu</a></li>
-<li><a class="internal present" href="Adjustment-and-Configuration-Manual">Adjustment & Config</a></li>
-<li><a class="internal present" href="Automatic-Carrier-Frequency-Tuning-----CW-TUNE-HELPER-&-SNAP-MODE">Auto CW TUNE & SNAP</a></li>
-<li><a class="internal present" href="Automatic-Gain-Control-(AGC)">AGC</a></li>
-<li><a class="internal present" href="Digimodes">Digimodes</a></li>
-<li><a class="internal present" href="USB-CAT-and-AUDIO-Mode">USB CAT & AUDIO</a></li>
-<li><a class="internal present" href="HipHop---Tips-and-Tricks">HipHop Tips and Tricks</a></li>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Supported-Hardware">Supported SDR Hardware</a>
 </li>
 <li>
-<a class="internal present" href="xxx">Building a mcHF SDR</a>
-<ul>
-<li><a class="internal present" href="Technical-Specifications-of-mcHF">mcHF Tech Specs</a></li>
-<li><a class="internal present" href="Building-Your-Very-Own-mcHF">Building a mcHF</a></li>
-<li><a class="internal present" href="Boards-Revisions---FAQ-and-Errata">PCB Revisions FAQ &Errata</a></li>
-<li><a class="internal present" href="FAQ-and-Errata-0.5-Boards">V0.5 PCB FAQ & Errata</a></li>
-<li><a class="internal present" href="Recommended-Modifications">Recommended Mods</a></li>
-<li><a class="internal present" href="Known-Issues">Known Issues</a></li>
-<li><a class="internal present" href="White-screen-issue">White screen issue</a></li>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR:-Manuals">UHSDR: Manuals</a>
 </li>
 <li>
-<a class="internal present" href="xxx">Building a OVI40 SDR</a>
-<ul>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-mcHF-SDR">mcHF: Building your own SDR</a>
 </li>
 <li>
-<a class="internal present" href="xxx">UHSDR SW Installation</a>
-<ul>
-<li><a class="internal present" href="Firmware-and-Bootloader-Versioning-Scheme-Explanation">SW Versioning Scheme</a></li>
-<li><a class="internal present" href="Bootloader-Installation">Bootloader Installation</a></li>
-<li><a class="internal present" href="Firmware-Upgrades">Firmware Upgrades</a></li>
-<li><a class="internal present" href="Firmware-FAQ">Firmware FAQ</a></li>
-<ul>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Building-a-OVI40-SDR">OVI40: Building your own SDR</a>
 </li>
 <li>
-<a class="internal present" href="xxx">Theory of Operation</a>
-<ul>
-<li><a class="internal present" href="How-does-your-UHSDR-software-DSP-work">How UHSDR software DSP works</a></li>
-<li><a class="internal present" href="Noise-blanker">Noise Blanker</a></li>
-<li><a class="internal present" href="Noise-reduction">Noise Reduction</a></li>
-<li><a class="internal present" href="Spectrum-display-Magnify-mode-=-Zoom-FFT">Spectrum magnify - Zoom FFT</a></li>
-<li><a class="internal present" href="Stereo-demodulation-=-Binaural-reception">Stereo & Binaural reception</a></li>
-<li><a class="internal present" href="S-Meter-&-dBm-Hz-display">S Meter & dBm Hz display</a></li>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Installation">UHSDR: SW Installation on SDR</a>
+</li>
+<li>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/Theory-of-operation">UHSDR: Theory of Operation</a>
 </li>
 
 <li>
-<a class="internal present" href="xxx">UHSDR SW Development</a>
-<ul>
-<li><a class="internal present" href="Setting-up-Firmware-Development-Software">Setting up FW Dev.</a></li>
-<li><a class="internal present" href="Windows-10-x64-Compiler-Setup-and-Build-Environment">Win10 x64 Compile & Build</a></li>
-</ul>
+<a class="internal present" href="https://github.com/DF9TS/UHSDR-1/wiki/UHSDR-SW-Development">UHSDR: SW Development</a>
 </li>
 
 
+</ul>
