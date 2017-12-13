@@ -1,6 +1,6 @@
 # Welcome to the UHSDR Project Wiki!
 
-This wiki will serve as a community edited clearing house of information regarding firmware on all UHSDR (Universal Ham Software Defined Radio) supported radios such as the mcHF radio. With the UHSDR software being started as mcHF firmware, a lot of information is dedicated to the mcHF. Most of this applies to other supported radios (since they share the same firmware, with differences). 
+This wiki will serve as a community edited clearing house of information regarding firmware on all UHSDR (Universal Ham Software Defined Radio) supported radios such as the mcHF TRX, MiniTRX and OVI40 TRX. The UHSDR software was originally started as mcHF firmware, so a lot of information is dedicated to the mcHF. Most of this applies to other supported radios (since they share the same firmware, with differences). 
 
 Internal wiki pages are listed in the side box to the right.  
 
@@ -10,8 +10,12 @@ For the impatient we have the [Quick Operating Guide](../wiki/Quick-Operating-Gu
 
 ## Building your UHSDR TRX
 
-If you want to start building your ham SDR, the mcHF is a mature design with (partially built) KITS and PCB available for sale from the original designer and a recommended choice. 
+### mcHF
+If you want to start building your ham SDR, the mcHF is a mature design with (partially built) KITS and PCB available for sale from the original designer and a recommended choice.   
 
+### OVI40
+The [OVI40 SDR](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/#start) has been designed by the OV I40 development team. Discussion forum [here](https://www.amateurfunk-sulingen.de/forum/), ordering [here](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page#start).
+ 
 ## The mcHF
 There are currently several good sources of information on the mcHF.  The first is of course Chris's [webpage](http://www.m0nka.co.uk).  There is also a [yahoo group](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/info) where most of the development discussion occurs.  The [files](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/files) section of the yahoo group contains a wealth of community supplied documentation and modifications.
 
