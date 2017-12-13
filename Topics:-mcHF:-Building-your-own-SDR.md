@@ -1,4 +1,4 @@
-For ordering kits please refer to http://www.m0nka.co.uk/?page_id=740
+For ordering kits please refer to [mcHF ordering page](http://www.m0nka.co.uk/?page_id=740)
 ---
 * [Technical Specifications of mcHF](https://github.com/df8oe/UHSDR/wiki/Technical-Specifications-of-mcHF)
 * [Building your very own mcHF](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF)
