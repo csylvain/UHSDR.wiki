@@ -1,5 +1,7 @@
 # Welcome to the UHSDR Project Wiki!
 
+https://github.com/df8oe/UHSDR/wiki/pages
+
 This wiki will serve as a community edited clearing house of information regarding firmware on all UHSDR (Universal Ham Software Defined Radio) supported radios such as the mcHF TRX, MiniTRX and OVI40 TRX. The UHSDR software was originally started as mcHF firmware, so a lot of information is dedicated to the mcHF. Most of this applies to other supported radios (since they share the same firmware, with differences). 
 
 Internal wiki pages are listed in the side box to the right.  
