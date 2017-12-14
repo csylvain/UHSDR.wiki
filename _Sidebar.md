@@ -27,7 +27,7 @@
 <br>
 <br>
 <li>
-<a class="internal present" href="xxx">**UHSDR: Supported Hardware**</a>
+<a class="internal present" href="xxx">UHSDR: Supported Hardware</a>
 <ul>
 <li><a class="internal present" href="Operating-Manual">Operating Manual</a></li>
 <li><a class="internal present" href="Quick-Operating-Guide">Quick Operating Guide</a></li>
