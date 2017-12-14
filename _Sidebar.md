@@ -53,7 +53,7 @@
 </ul>
 </li>
 <li>
-<a class="internal present" href="xxx">Building a OVI40 SDR</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-OVI40:-Building-your-own-SDR">Building a OVI40 SDR</a>
 <ul>
 </ul>
 </li>
