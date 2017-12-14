@@ -41,7 +41,7 @@
 </ul>
 </li>
 <li>
-<a class="internal present" href="xxx">Building a mcHF SDR</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-mcHF:-Building-your-own-SDR">Building a mcHF SDR</a>
 <ul>
 <li><a class="internal present" href="Technical-Specifications-of-mcHF">mcHF Tech Specs</a></li>
 <li><a class="internal present" href="Building-Your-Very-Own-mcHF">Building a mcHF</a></li>
