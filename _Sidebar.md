@@ -68,7 +68,7 @@
 </ul>
 </li>
 <li>
-<a class="internal present" href="xxx">Theory of Operation</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Theory-of-Operation">Theory of Operation</a>
 <ul>
 <li><a class="internal present" href="How-does-your-UHSDR-software-DSP-work">How UHSDR software DSP works</a></li>
 <li><a class="internal present" href="Noise-blanker">Noise Blanker</a></li>
