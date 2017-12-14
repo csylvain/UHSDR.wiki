@@ -29,6 +29,12 @@
 <li>
 <a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Supported-Hardware">UHSDR: Supported Hardware</a>
 <ul>
+<li><a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Supported-Hardware">Supported HW</a></li>
+</ul>
+</li>
+<li>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Supported-Hardware">UHSDR: Manuals</a>
+<ul>
 <li><a class="internal present" href="Operating-Manual">Operating Manual</a></li>
 <li><a class="internal present" href="Quick-Operating-Guide">Quick Operating Guide</a></li>
 <li><a class="internal present" href="Operating-Manual---Menu">Operating Manual Menu</a></li>
