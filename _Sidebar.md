@@ -33,7 +33,7 @@
 </ul>
 </li>
 <li>
-<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Supported-Hardware">UHSDR: Manuals</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-Manuals">UHSDR: Manuals</a>
 <ul>
 <li><a class="internal present" href="Operating-Manual">Operating Manual</a></li>
 <li><a class="internal present" href="Quick-Operating-Guide">Quick Operating Guide</a></li>
