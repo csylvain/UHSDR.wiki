@@ -58,7 +58,7 @@
 </ul>
 </li>
 <li>
-<a class="internal present" href="xxx">UHSDR SW Installation</a>
+<a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR:-SW-Installation-on-SDR">UHSDR SW Installation</a>
 <ul>
 <li><a class="internal present" href="Firmware-and-Bootloader-Versioning-Scheme-Explanation">SW Versioning Scheme</a></li>
 <li><a class="internal present" href="Bootloader-Installation">Bootloader Installation</a></li>
