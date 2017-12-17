@@ -49,6 +49,15 @@ Danilo, DB4PLE has managed the impossible task of overlapping the incoming sampl
 ![Fig. 1: Incoming samples are collected, lowpass filtered, decimated and stored. The FFT for the display is done independently using the data that is available. Input data overlap differs depending on the Zoom factor used](https://user-images.githubusercontent.com/14326464/33670678-e4f31fb2-daa5-11e7-8af0-b216a7ebb4a7.png)
 **Fig. 1:** Incoming samples are collected, lowpass filtered, decimated and stored. The FFT for the display is done in regular time intervals using the data that is available at the time. Therefore input data overlap differs depending on the Zoom factor used.
 
+PLAN FOR THE FUTURE (DD4WH, 2017_12_17)
+* the IIR filters used may not be the most efficient filters in terms of MCU resources
+* we should better use the built-in FIR filters in the ARM decimation routines
+* we should use a two step decimation process to lower the need for high steepness in the lowpass filters before the decimation (eg. for 32x magnification first decimate by 4x, then decimate by 8x)
+* we would need a dynamic calculation of the FIR filter coefficients inside the software
+* then the software would dynamically calculate the coefficients for the FIR lowpass filters whenever the magnification is switched
+* magnifications up to 4096x or 8192x could be realized without much effort and MCU load, this could realize a resolution in the sub-Hz region, sometimes useful to estimate carrier frequency offset, which can be very informative in MW BC Dxing 
+
+
 
 ## Useful resources
 
