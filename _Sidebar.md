@@ -82,6 +82,7 @@
 <li><a class="internal present" href="Spectrum-display-Magnify-mode-=-Zoom-FFT">Spectrum magnify - Zoom FFT</a></li>
 <li><a class="internal present" href="Stereo-demodulation-=-Binaural-reception">Stereo & Binaural reception</a></li>
 <li><a class="internal present" href="S-Meter-&-dBm-Hz-display">S Meter & dBm Hz display</a></li>
+<li><a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/IQ---correction-and-mirror-frequencies">IQ-correction & mirror frequencies</a></li>
 </ul>
 </li>
 
