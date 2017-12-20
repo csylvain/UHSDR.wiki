@@ -1,5 +1,5 @@
-## UHSDR AGC settings explained – DD4WH 2017-02-24
-
+## UHSDR AGC settings explained
+### Text and figures © DD4WH, under GNU GPLv3
 ### WDSP AGC
 We use this AGC by Warren Pratt which is part of the WDSP library. It was implemented for the UHSDR because it has some more features that might potentially be useful in very specific RX situations.
 
