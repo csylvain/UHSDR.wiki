@@ -1,3 +1,4 @@
+### Text and figures © DD4WH, under GNU GPLv3
 ## CW TUNE HELPER
 This works as a graphical helper to match your CW RX frequency to the frequency of your QSO partner. It matches your CW offset to your sidetone frequency and graphically shows you the difference between the two. This is called "CW SPOT" in the Elecraft KX3 and works very similar in the UHSDR software.
 The range of the graphical display is +-150Hz and the accuracy of determining the CW carrier frequency is +-2Hz (relatively independent of spectrum/waterfall magnify mode, however accuracy is a little better in higher magnify modes): You will probably be able to match your QSO partners´ frequency within +-5Hz in real time operation.
