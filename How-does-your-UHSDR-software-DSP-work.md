@@ -61,10 +61,7 @@ What we have achieved up to now, is the downconversion of the RF signal into an 
 Opposite sideband suppression is limited in an IQ-SDR like the mcHF by the need for accurate phase shifting AND amplitude match of the Hilbert transforms done in the I & Q paths. We need Hilbert transforms that differ exactly by 90 degrees between I and Q. This is easy to achieve in the digital domain. BUT: phase shift equality and amplitude match is not easy to obtain for the low audio frequencies [<500Hz]. I suspect that the main reason for the inaccuracy of the Hilbert Transform Filters is the inaccuracy of the filter calculations being performed in single precision [STM32F4 has single precision FPU]. In PC SDR programs you will have double precision! That is the reason (my hypothesis) why we have imperfect sideband rejection compared to a PC SDR program. Another reason is the phase and amplitude error in I & Q produced by the hardware (but this is nicely corrected by our automatic algorithm or by manual correction in software).
 Just to illustrate the accuracy needed: for 60dB sideband rejection we need a phase shift accuracy of at least 0.1 degrees AND an amplitude match of at least 0.02dB over the entire audio range. 
 
-See this diagram:
-
-![Relation between phase shift accuracy and amplitude match for the Hilbert Filtering in the SSB phasing demodulation method (figure by Stefan Scholl: panoradio-sdr.de)](http://www.panoradio-sdr.de/wp-content/uploads/2017/01/ssb_suppression-1024x614.png) 
-figure 1: Relation between phase shift accuracy and amplitude match for the Hilbert Filtering in the SSB phasing demodulation method (figure by Stefan Scholl: panoradio-sdr.de)
+See this diagram: http://www.panoradio-sdr.de/wp-content/uploads/2017/01/ssb_suppression-1024x614.png
 
 We would like to obtain good sideband suppression and simultaneously have good low frequency audio response. That is only possible with steep Hilbert bandpass filters. Originally the filters in the mcHF were 89 tap Hilbert filters running at 48ksps. These do not have very steep slopes and were designed to have good low frequency audio response, which you can see in this diagram showing the 3k6 Hilbert Filter that had been implemented in the mcHF since many months:
 
