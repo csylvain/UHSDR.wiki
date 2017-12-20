@@ -1,5 +1,5 @@
 ### Noise reduction in the UHSDR software 
-### Text and figures (c) DD4WH, under GNU GPLv3
+### Text and figures © DD4WH, under GNU GPLv3
 [We do want other people to be able to understand the firmware and the underlying theoretical considerations. We see that this is a real challenge and a major flaw in many other software projects]
 
 ![Noise reduction: work in progress](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20work%20in%20progress.jpg)
