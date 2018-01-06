@@ -20,6 +20,13 @@ Skip this if you don't have the touchscreen connections fitted.
 1. Switch off (or reboot if you have the DF8OE bootloader).
 1. If the screen coordinates are the wrong way, go to "Configuration" menu and switch "Reverse Touchscreen" to "On". Touchscreen should now work correctly. Verify using the procedure given above.
 
+For the OVI40 hardware do the following:
+1. touch screen at one point while simultaneously pressing the boot button to start the machine
+1. A screen with calibration information will appear
+1. Follow the instructions
+1. Enjoy the touchscreen functions!
+
+
 ## SWR/Power Meter Reverse/Forward Orientation
 If you finished the PA and you can measure HF output coming out of the mcHF in Tune mode, but SWR meter does not show a proper SWR and no power is shown on the meters of the mcHF, you most likely will have to switch the orientation of the SWR meter in software. Go to the "Configuration" menu and set "SWR/PWR Meter FWD/REV Swap" to "ON".
 
