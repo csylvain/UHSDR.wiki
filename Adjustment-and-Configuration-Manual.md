@@ -15,9 +15,9 @@ If you added touchscreen connections, check if the touchscreen is working correc
 Skip this if you don't have the touchscreen connections fitted. 
 
 1. Touch screen at any point while simultaneously pressing the boot button to start the machine
-1. Keep touch pressed until screen with calibration information appears
-1. Follow the instructions
-1. Enjoy the touchscreen functions!
+1. Keep touch screen pressed until screen with calibration information appears
+1. Follow the instructions on the following screens (which involves calibration by touching several points on the touch screen with your touch pen or fingers)
+1. After the calibration procedure, enjoy the touchscreen functions!
 
 
 ## SWR/Power Meter Reverse/Forward Orientation
