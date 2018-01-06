@@ -11,18 +11,11 @@ Once you finished the assembly and loading the firmware, you should run through 
 
 ## Touchscreen Setup
 If you added touchscreen connections, check if the touchscreen is working correctly using the following procedure
-You may need to reverse the touchscreen orientation if you use other than the default HY28A/B displays such as the DF8OE 3.2" displays.
 
 Skip this if you don't have the touchscreen connections fitted. 
 
-1. Verify touchscreen is working: Start mcHF and keep the power key pressed until you see the blue key test screen.
-1. Verify that the lower left corner gives you small x and y values when pressed and the upper right high values.
-1. Switch off (or reboot if you have the DF8OE bootloader).
-1. If the screen coordinates are the wrong way, go to "Configuration" menu and switch "Reverse Touchscreen" to "On". Touchscreen should now work correctly. Verify using the procedure given above.
-
-For the OVI40 hardware do the following:
-1. touch screen at one point while simultaneously pressing the boot button to start the machine
-1. A screen with calibration information will appear
+1. Touch screen at any point while simultaneously pressing the boot button to start the machine
+1. Keep touch pressed until screen with calibration information appears
 1. Follow the instructions
 1. Enjoy the touchscreen functions!
 
