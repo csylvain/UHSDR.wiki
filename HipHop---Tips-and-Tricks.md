@@ -7,3 +7,6 @@ While being in a CW mode the F2 is for activating SNAP to carrier function but y
 **Temporarily picking different built-in audio filter:**  
 By long-pressing G4 we can temporarily jump into a list of all built-in filters. Than we can choose between them by rotating ENC3. To leave this excursion just short-press G4.
 
+**Changing TX modulation input:**  
+By long-pressing ENC3 we can cycle between possible modulation inputs, e.g. MIC, DIG, I/Q.
+
