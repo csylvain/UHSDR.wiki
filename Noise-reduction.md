@@ -186,7 +186,7 @@ Preliminary tests of this algorithm implemented in the Teensy Convolution SDR sh
  
 **Martin, R.** (1994): Spectral Subtraction Based on Minimum Statistics. - Proc. EUSIPCO 94: 1182-1185. [HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.468.6639&rep=rep1&type=pdf)
 
-**MATLAB voicebox implementation - MMSE noise estimation.** [HERE](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox)
+**MATLAB voicebox implementation - MMSE noise estimation.** [HERE](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/estnoiseg.html)
 
 **Romanin, M., E. Marchetto & F. Avanzini** (2009): A spectral subtraction rule for real-time DSP implementation of noise reduction in speech signals. - Proc. 12th Conf. DAFx-09, pages 235-239. - [HERE](http://dafx09.como.polimi.it/proceedings/papers/paper_49.pdf)
 
