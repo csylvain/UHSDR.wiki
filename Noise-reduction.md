@@ -5,10 +5,14 @@
 ![Noise reduction: work in progress](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20work%20in%20progress.jpg)
 fig. 0: Noise reduction in the UHSDR: work in progress [2017-11-18]
 
+## NEW: devel2 algorithm implemented by Michael DL2FW seems to be a very promising candidate !!! 
+
 ### Quick start for the first test version of the Spectral Noise reduction in the UHSDR software
 SWITCH ON THE SPECTRAL NOISE REDUCTION WITH THE NORMAL PROCEDURE: BUTTON M2 (DSP BOX)
 All adjustments are in the DEBUG MENU:
 SPECTRAL NOISE REDUCTION
+* you can choose between three different spectral noise reduction algorithms: Release, devel1, devel2
+ADJUSTMENTS FOR RELEASE
 * NR alpha --> this adjusts the intensity of the noise reduction (970 is pretty strong already)
 * NR thresh --> this is the threshold, below which a signal is interpreted as noise by the algorithm. Adjust this, so that speech lights the red LED and noise leads to a dark red LED
 * NR VAD type --> the noise reduction has a voice activity detector (VAD) that distinguishes between noise and speech. There are two types in the race for the best VAD (Sohn et al. and Esch & Vary) which can be chosen using this switch
@@ -19,6 +23,20 @@ THIS IS ANOTHER ADJUSTMENT TO HEAL ARTEFACTS OF THE NOISE REDUCTION:
 * SNR gain smooth --> ON: if you hear high sizzling noise artefacts, switch this option to ON
 
 * SNR gain smooth alpha: 250 seems to be a working value
+
+ADJUSTMENTS FOR DEVEL2 (noise estimation by MMSE following Gerkmann & Hendriks 2012)
+* alpha = NR setting in DSP box = smoothing constant for SNRprio calculation
+
+in DEBUG menu    
+* tax = smoothing time constant for noise power estimate (in milliseconds) [default: 72ms]
+* tap = smoothing time constant for smoothed speech probability (in milliseconds) [default: 152ms]
+* asnr = active SNR in dB [default 15dB]
+* SNR prio min = minimum value for SNRprio estimator [default 15dB]
+* all other settings are ignored by the devel2 algorithm
+
+Sorry, the algorithm is quite complex now and behaves non-linearly, so I am not able to tell you anything about a "correct" setting. Please try and enjoy!
+
+We would be very happy, if anybody could provide us with prefered settings.
 
 EXPERIMENTAL
 FIRST ATTEMPT FOR AN AUTOMATIC NOTCH FILTER FOR PERSISTENT TONES (HETERODYNES ETC.)
