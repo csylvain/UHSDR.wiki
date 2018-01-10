@@ -155,6 +155,9 @@ Preliminary tests of this algorithm implemented in the Teensy Convolution SDR sh
 **Esch, T. & P. Vary** (2009): Efficient musical noise suppression for speech enhancement systems. - ICASSP 2009: 4409-4412. - [HERE](https://pdfs.semanticscholar.org/8fdb/fef3bac889a4f7f5ac382377fa7e1a2b8a7f.pdf)
 
 **Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
+ 
+**Gerkmann, T. & R.C. Hendriks (2012): Unbiased MMSE-based noise power estimation with low complexity and low tracking delay. - IEEE Trans. Speech and Audio Processing 13(5): 857-869.
+[HERE](http://www.academia.edu/download/42885362/Unbiased_MMSE-Based_Noise_Power_Estimati20160220-32638-2g8fw5.pdf)
 
 **Kim, H.-G. & D. Ruwisch** (2002): SPEECH ENHANCEMENT IN NON-STATIONARY NOISE ENVIRONMENTS. - 7th international Conference on Spoken Language Processing Denver, Colorado, USA; September 16-20, 2002. [HERE](https://pdfs.semanticscholar.org/6965/4f8fe6548e72f52bb146b2b828878f081861.pdf)
 
@@ -163,6 +166,8 @@ Preliminary tests of this algorithm implemented in the Teensy Convolution SDR sh
 **Martin, R.** (2001): Noise Power Spectral Density Estimation Based on Optimal Smoothing and Minimum Statistics. - IEEE TRANSACTIONS ON SPEECH AND AUDIO PROCESSING, VOL. 9, NO. 5, JULY 2001 [HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.472.3691&rep=rep1&type=pdf)
  
 **Martin, R.** (1994): Spectral Subtraction Based on Minimum Statistics. - Proc. EUSIPCO 94: 1182-1185. [HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.468.6639&rep=rep1&type=pdf)
+
+**MATLAB voicebox implementation - MMSE noise estimation. [HERE](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox)
 
 **Romanin, M., E. Marchetto & F. Avanzini** (2009): A spectral subtraction rule for real-time DSP implementation of noise reduction in speech signals. - Proc. 12th Conf. DAFx-09, pages 235-239. - [HERE](http://dafx09.como.polimi.it/proceedings/papers/paper_49.pdf)
 
