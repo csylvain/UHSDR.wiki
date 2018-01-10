@@ -5,7 +5,7 @@
 ![Noise reduction: work in progress](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20work%20in%20progress.jpg)
 fig. 0: Noise reduction in the UHSDR: work in progress [2017-11-18]
 
-## NEW: devel2 algorithm implemented by Michael DL2FW seems to be a very promising candidate !!! 
+### NEW (January 10th, 2018): devel2 algorithm implemented by Michael DL2FW seems to be a very promising candidate !!! 
 
 ### Quick start for the first test version of the Spectral Noise reduction in the UHSDR software
 SWITCH ON THE SPECTRAL NOISE REDUCTION WITH THE NORMAL PROCEDURE: BUTTON M2 (DSP BOX)
@@ -23,6 +23,7 @@ THIS IS ANOTHER ADJUSTMENT TO HEAL ARTEFACTS OF THE NOISE REDUCTION:
 * SNR gain smooth --> ON: if you hear high sizzling noise artefacts, switch this option to ON
 
 * SNR gain smooth alpha: 250 seems to be a working value
+
 
 ADJUSTMENTS FOR DEVEL2 (noise estimation by MMSE following Gerkmann & Hendriks 2012)
 * alpha = NR setting in DSP box = smoothing constant for SNRprio calculation
