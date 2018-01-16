@@ -182,11 +182,11 @@ http://freedv.org/tiki-index.php
 
 **CW**
 
-https://sites.google.com/site/lofturj/cwreceive [Machine recognition of hand sent morse code incl. C source, GNU GPL3]
+Machine recognition of hand sent morse code incl. C source, by Loftur, GNU GPL3 [HERE](https://sites.google.com/site/lofturj/cwreceive)
 
-GUENTHER, J.A. (1973): Machine recognition of hand-sent morse code suing the pdp-12 computer. - Air Force Institute of Technology Wright-Patterson Air Force Base, Ohio. [http://www.dtic.mil/dtic/tr/fulltext/u2/786492.pdf]
+GUENTHER, J.A. (1973): Machine recognition of hand-sent morse code suing the pdp-12 computer. - Air Force Institute of Technology Wright-Patterson Air Force Base, Ohio. [HERE](http://www.dtic.mil/dtic/tr/fulltext/u2/786492.pdf)
 
-https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse code decoder incl. C source]
+Arduino morse code decoder incl. C source [HERE](https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino)
 
 ZHANG, R.B., HE, L.G. & X.-Y. LI (2006): Automatic detection and recognition of Morse signal in strong noise environment. [HERE](http://en.cnki.com.cn/Article_en/CJFDTOTAL-HEBG200601023.htm)
 
@@ -198,6 +198,6 @@ WANG et al. (2016): An Automatic Decoding Method for Morse Signal based on Clust
 
 **PSK31**
 
-https://github.com/gmtii/STM32-SDR/blob/master/STM32-SDR/code/main/src/PSK_Det.c [PSK31 decoding and encoding, source code under GNU GPL]
+PSK31 decoding and encoding, source code under GNU GPL [HERE](https://github.com/gmtii/STM32-SDR/blob/master/STM32-SDR/code/main/src/PSK_Det.c)
 
 
