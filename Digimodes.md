@@ -190,7 +190,7 @@ https://codebender.cc/sketch:152917#Morse%20Code%20Decoder.ino [Arduino morse co
 
 ZHANG, R.B., HE, L.G. & X.-Y. LI (2006): Automatic detection and recognition of Morse signal in strong noise environment. [http://en.cnki.com.cn/Article_en/CJFDTOTAL-HEBG200601023.htm]
 
-WU et al. (2010): Design and Implementation of Morse Code Recognition Based on Finite State Machines. [http://en.cnki.com.cn/Article_en/CJFDTOTAL-WJFZ201005045.htm]
+WU et al. (2010): Design and Implementation of Morse Code Recognition Based on Finite State Machines. [HERE](http://en.cnki.com.cn/Article_en/CJFDTOTAL-WJFZ201005045.htm)
 
 WANG et al. (2016): An Automatic Decoding Method for Morse Signal based on Clustering Algorithm. - Advances in Intelligent Information Hiding and Multimedia Signal Processing pp 235-242 [https://link.springer.com/chapter/10.1007/978-3-319-50209-0_29]
 
