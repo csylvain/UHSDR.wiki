@@ -166,15 +166,15 @@ F4 and F5 are currently reserved for future use.
 
 **RTTY**
 
-http://dp.nonoo.hu/projects/ham-dsp-tutorial/18-rtty-decoder-using-iir-filters/ [the source of the RTTY algorithm used]
+the source of the RTTY algorithm used [HERE](http://dp.nonoo.hu/projects/ham-dsp-tutorial/18-rtty-decoder-using-iir-filters/)
 
-http://www.w7ay.net/site/Technical/ATC/ [Automatic threshold correction algorithm for RTTY]
+Automatic threshold correction algorithm for RTTY [HERE](http://www.w7ay.net/site/Technical/ATC/)
 
-http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html [how FlDigi does it]
+how FlDigi does it [HERE](http://www.w1hkj.com/FldigiHelp-3.21/html/rtty_page.html)
 
-http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html [why you need a slow or no AGC for RTTY decoding]
+why you need a slow or no AGC for RTTY decoding [HERE](http://elecraft.365791.n2.nabble.com/AGC-and-RTTY-Decoding-was-K3-AGC-White-Paper-td7627781.html)
 
-https://github.com/ukhas/dl-fldigi/tree/master/src/cw_rtty [Fldigi source code: CW and RTTY decoding]
+Fldigi source code: CW and RTTY decoding [HERE](https://github.com/ukhas/dl-fldigi/tree/master/src/cw_rtty)
 
 **FREEDV**
 
