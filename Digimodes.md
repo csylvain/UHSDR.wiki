@@ -146,7 +146,7 @@ The decoder works as follows (see Guenther 1973 for details):
 This is under development. See discussion under [#1002](https://github.com/df8oe/UHSDR/issues/1002) and add any opinions or useful links there.
 
 _**PSK demodulation**_ works as follows:
-- switch demodulation mode to PSK-U or PSK-L depending on your personal preference
+- switch demodulation mode to PSK-U or PSK-L depending on band and/or your personal preference
 - use a narrow filter that includes 1000Hz centre frequency (for example the 500/950Hz filter)
 - coarse tune into a PSK31, PSK63 or PSK125 transmission signal (the centre frequency is 1000Hz, which is indicated by the vertical line inside the filter passband)
 - fine tune with the SNAP button (only works within +-100Hz around the 1000Hz centre frequency)
