@@ -145,9 +145,17 @@ The decoder works as follows (see Guenther 1973 for details):
 ## PSK
 This is under development. See discussion under [#1002](https://github.com/df8oe/UHSDR/issues/1002) and add any opinions or useful links there.
 
-Meanwhile, you can compile latest firmware and check BPSK modulation. Connect USB keyboard switch to digital mode PSK and type. Use F1 and F2 to switch tx/rx. Or long press M1, while in CW mode record macro as described below, switch back to PSK mode and use TXRX to transmit. Long press TXRX switches from/to buffered/unbuffered mode. In buffered mode it returns to rx after finishing the message unless you keep typing. In unbuffered switch to rx manually.
+_**PSK demodulation**_ works as follows:
+- switch demodulation mode to PSK-U or PSK-L depending on your personal preference
+- use a narrow filter that includes 1000Hz centre frequency (for example the 500/950Hz filter)
+- coarse tune into a PSK31, PSK63 or PSK125 transmission signal (the centre frequency is 1000Hz, which is indicated by the vertical line inside the filter passband)
+- fine tune with the SNAP button (only works within +-100Hz around the 1000Hz centre frequency)
+- perform further finetuning with 1Hz steps 
+- you should now see the PSK transmission text decoded in the text line
 
-N.B.! As of this writing PSK demodulation is not implemented yet.
+_**PSK transmission**_ works as follows:
+Connect USB keyboard switch to digital mode PSK and type text. Use F1 and F2 to switch tx/rx. Or long press M1, while in CW mode record macro as described below, switch back to PSK mode and use TXRX to transmit. Long press TXRX switches from/to buffered/unbuffered mode. In buffered mode it returns to rx after finishing the message unless you keep typing. In unbuffered switch to rx manually.
+
 
 ## Keyer functionality
 ### How to operate
