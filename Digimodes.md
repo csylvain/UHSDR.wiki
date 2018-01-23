@@ -149,6 +149,8 @@ _**PSK demodulation**_ works as follows:
 - switch demodulation mode to PSK-U or PSK-L depending on band and/or your personal preference
 - use a narrow filter that includes 1000Hz centre frequency (for example the 500/950Hz filter)
 - coarse tune into a PSK31, PSK63 or PSK125 transmission signal (the centre frequency is 1000Hz, which is indicated by the vertical line inside the filter passband)
+- press M3, so that orange "PSK" box becomes highlighted
+- adjust PSK mode (31, 63, 125) with encoder 3  
 - fine tune with the SNAP button (only works within +-100Hz around the 1000Hz centre frequency)
 - perform further finetuning with 1Hz steps 
 - you should now see the PSK transmission text decoded in the text line
