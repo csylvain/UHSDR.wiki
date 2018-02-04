@@ -6,6 +6,10 @@
 fig. 0: Noise reduction in the UHSDR: work in progress [2017-11-18]
 
 ### NEW (January 10th, 2018): devel2 algorithm implemented by Michael DL2FW seems to be a very promising candidate !!! 
+### NEW (February 4th, 2018): new spectral NR in final test
+
+![Noise reduction: implementation in the UHSDR software](https://user-images.githubusercontent.com/14326464/35782536-a18d0908-09f9-11e8-8b3c-039f5134ba60.png)
+fig. 1: Noise reduction in the UHSDR: implementation [2018-02-04]
 
 ### Quick start for the first test version of the Spectral Noise reduction in the UHSDR software
 SWITCH ON THE SPECTRAL NOISE REDUCTION WITH THE NORMAL PROCEDURE: BUTTON M2 (DSP BOX)
