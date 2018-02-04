@@ -5,58 +5,21 @@
 ![Noise reduction: work in progress](https://github.com/DD4WH/Teensy-ConvolutionSDR/blob/master/noise%20reduction%20work%20in%20progress.jpg)
 fig. 0: Noise reduction in the UHSDR: work in progress [2017-11-18]
 
-### NEW (January 10th, 2018): devel2 algorithm implemented by Michael DL2FW seems to be a very promising candidate !!! 
-### NEW (February 4th, 2018): new spectral NR in final test
+### NEW (February 4th, 2018): new spectral NR in final test for OVI40, mcHF and mcHF with small flash
 
 ![Noise reduction: implementation in the UHSDR software](https://user-images.githubusercontent.com/14326464/35782536-a18d0908-09f9-11e8-8b3c-039f5134ba60.png)
-fig. 1: Noise reduction in the UHSDR: implementation [2018-02-04]
+fig. 1: Noise reduction in the UHSDR: current implementation [2018-02-04]
 
-### Quick start for the first test version of the Spectral Noise reduction in the UHSDR software
 SWITCH ON THE SPECTRAL NOISE REDUCTION WITH THE NORMAL PROCEDURE: BUTTON M2 (DSP BOX)
-All adjustments are in the DEBUG MENU:
+* Adjust NR strength with encoder 2
+* ready!
+* there is no more need to adjust anything, just switch on the NR
+
+A few adjustments are in the DEBUG MENU however, just in case you want to play around with them:
 SPECTRAL NOISE REDUCTION
-* you can choose between three different spectral noise reduction algorithms: Release, devel1, devel2
-ADJUSTMENTS FOR RELEASE
-* NR alpha --> this adjusts the intensity of the noise reduction (970 is pretty strong already)
-* NR thresh --> this is the threshold, below which a signal is interpreted as noise by the algorithm. Adjust this, so that speech lights the red LED and noise leads to a dark red LED
-* NR VAD type --> the noise reduction has a voice activity detector (VAD) that distinguishes between noise and speech. There are two types in the race for the best VAD (Sohn et al. and Esch & Vary) which can be chosen using this switch
-* NR VAD delay --> when the VAD has detected speech in the last frame and noise in the current frame, wait for a number of frames before switching to noise detection in order to allow silent speech components to come to the end (each frame is about 10ms, so a setting of 6 corresponds to a delay of 60ms for the VAD)
-* NR beta 850: leave as is ;-)
-
-THIS IS ANOTHER ADJUSTMENT TO HEAL ARTEFACTS OF THE NOISE REDUCTION:
-* SNR gain smooth --> ON: if you hear high sizzling noise artefacts, switch this option to ON
-
-* SNR gain smooth alpha: 250 seems to be a working value
-
-
-ADJUSTMENTS FOR DEVEL2 (noise estimation by MMSE following Gerkmann & Hendriks 2012)
 * alpha = NR setting in DSP box = smoothing constant for SNRprio calculation
-
-in DEBUG menu    
-* tax = smoothing time constant for noise power estimate (in milliseconds) [default: 72ms]
-* tap = smoothing time constant for smoothed speech probability (in milliseconds) [default: 152ms]
-* asnr = active SNR in dB [default 15dB]
-* SNR prio min = minimum value for SNRprio estimator [default 15dB]
-* all other settings are ignored by the devel2 algorithm
-
-Sorry, the algorithm is quite complex now and behaves non-linearly, so I am not able to tell you anything about a "correct" setting. Please try and enjoy!
-
-We would be very happy, if anybody could provide us with prefered settings.
-
-EXPERIMENTAL
-FIRST ATTEMPT FOR AN AUTOMATIC NOTCH FILTER FOR PERSISTENT TONES (HETERODYNES ETC.)
-[not very convincing at the moment, but this is a very first test version]
-* switch autonotch ON with the usual procedure in the DSPbox 
-* Long tone alpha 99990
-* Long tone thresh --> adjust this, so that heterodynes are eliminated, but speech quality does not suffer . . . 
-
-GAIN SPECTRUM DISPLAY
-* Show gains:
-Hk = NR gain that the corresponding frequency bin is multiplied with (64 bins, each is 94Hz wide)
-notch = Notch gain that the corresponding frequency bin is multiplied with (only notch)
-Hk & notch = Hk gain multiplied with notch gain
-
-_**END OF QUICK START FOR TEST VERSION OF UHSDR SPECTRAL NOISE REDUCTION**_
+* beta = [default 0.96]
+* asnr = active SNR in dB [default 30dB]
 
 _**Noise reduction**_ is a pretty complex task. The UHSDR already has a working noise reduction (based on the _**least mean squares algorithm LMS, also called a Wiener filter**_), which is useful in some situations. In most situations, however, this noise reduction tends to produce more additional unwanted noise than reducing the noise. This subsequently leads to an unnatural sound like somebody shouting into a pipe (which is not due to the specific implementation of the LMS noise reduction on the UHSDR, but a general feature of ALL implementations of this kind of noise reduction).
 
