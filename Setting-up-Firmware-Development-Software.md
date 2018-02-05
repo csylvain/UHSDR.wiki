@@ -296,16 +296,25 @@ See [wiki page for firmware updates](Firmware-Upgrades)
 
 ### Flashing using the ST-Link V2 USB interface
   * Connect stick to PC, use either direct connection or good cables/hubs. Bad USB extension cables caused problems during flashing.
-  * Now put your finger on the Power button and do not release it. If your machine shuts down completely at this point, you have to supply permanently power (3.3V to the MCU). 
+  * __Now put your finger on the Power button and do not release it__. Flashing will stop the internal "power hold" mechanism and switch off the TRX before the new firmware has been loaded. If this happens,  your UHSDR TRX may be temporarily "bricked". To fix this you may need to either restart the flashing process (this time with power button hold all the time). Or if this doesn't work, you may have to reflash the bootloader using the Jumper P6 method described elsewhere in this wiki. You have been warned!
+  
   * CoIDE:   
 	* Just press the "Flash" button. This will start first the flashing and then start the mcHF. 
   * Eclipse: 
     * Make sure you have the right run configuration selected. 
 	* Just press the "Run" button. This will start first the flashing then start the mcHF.
   * Command Line: 
-    * Start openocd with `openocd -f support/MCHF.cfg` . This should produce some output and mention the successful connection to the target MCU.
-	* Start gdb with `gdb fw-mchf.elf` . Yes, `fw-mchf.elf` not `fw-mchf.bin`
-	* TBD
+    * Start openocd with `openocd -f support/MCHF.cfg -c "init" -c "halt"`. Depending on the UHSDR TRX you may have to use `support/ovi40.cfg` etc. This should produce some output and mention the successful connection to the target MCU.
+    * Change in the directory where your UHSDR fimrware .elf is located (e.g. fw-mchf.elf). 
+    * Start gdb with `arm-none-eabi-gdb` in a separate terminal window. Once the gdb session starts, enter 
+	  ```
+          target remote localhost:3333
+          file fw-mchf.elf
+          load
+          monitor reset halt
+          cont
+     * This flashes the binary and starts it. BTW: Hitting CTRL-C will stop the firmware and gdb tells you where it was.
+
 	
 ## Debugging
 ### Live Debuggging
@@ -348,5 +357,15 @@ The duration of a single event should not be longer then 2^32 / clock frequency,
 Due to the approach multiple events can be recorded simultaneously correctly but outer events include the overhead of the calculation of the duration of the inner ones. Only the innermost events are more or less accurate. In many cases this deficit is neglectable since the measurement has very low overhead. 
 
 The recorded data is the time in cycles of the all active periods of that event. There is also a counter, so that it is possible to calculate the average event duration: "eventProfile[<EventName>].duration/eventProfile[EventName].count" 
-### Debugging Tips
- 
+
+### Debugging Tips 
+#### Quick Start: Debugging with gdb and ST-Link
+If you were able to flash the firmware using the commandline (see above) you can simply debug using any generic gdb tutorial (set breakpoints, step over instructions, etc.).
+You don't need to restart gdb if you recompiled your binary, just start with the instructions for flash at `file <path_to_firmware_elf_file>`  and all following commands given above. Breakpoints remain set in this case.
+It is recommended to set a break to at the main function. (`break main`). This will stop after `cont` at main. At this point you can stop pressing your finger on the Power button. Now continue with another `cont`. 
+
+#### Quick Start: Debugging with Eclipse and ST-Link
+Hit the "Debug" toolbar button (look like a bug) and Eclipse will switch to debug mode, compile, flash, and start the firmware and then stop at the first instruction in the main() function. At this point you can stop pressing your finger on the Power button. You have to press "Play/Continue" toolbar button in order to run the firmware. Press "Pause" at any time to pause the firmware execution. 
+
+  
+
