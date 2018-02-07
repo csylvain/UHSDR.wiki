@@ -304,7 +304,7 @@ See [wiki page for firmware updates](Firmware-Upgrades)
     * Make sure you have the right run configuration selected. 
 	* Just press the "Run" button. This will start first the flashing then start the mcHF.
   * Command Line: 
-    * Start openocd with `openocd -f support/MCHF.cfg -c "init" -c "halt"`. Depending on the UHSDR TRX you may have to use `support/ovi40.cfg` etc. This should produce some output and mention the successful connection to the target MCU.
+    * Start openocd with `openocd -f support/MCHF.cfg -c "init" -c "reset halt"`. Depending on the UHSDR TRX you may have to use `support/ovi40.cfg` etc. This should produce some output and mention the successful connection to the target MCU. Attention: __You need to keep the Power button pressed__, otherwise the TRX will switch off.
     * Change in the directory where your UHSDR fimrware .elf is located (e.g. fw-mchf.elf). 
     * Start gdb with `arm-none-eabi-gdb` in a separate terminal window. Once the gdb session starts, enter 
 	  ```
