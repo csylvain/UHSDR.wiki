@@ -55,7 +55,7 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 #### Using CW Keyer Input
  * Switch CW Keyer Mode (CW menu) to Iambic or Ultimate
  * Set CW TX RX delay (CW menu) high enough so that RTTY keeps transmitting between your morse letters
- * As soon as you start using the keyer, your decode morse code will be sent out as RTTY (or idle RTTY is sent)
+ * As soon as you start using the keyer, your decoded morse code will be sent out as RTTY (or idle RTTY is sent)
 
 #### Using USB Keyboard Input
 Simple RTTY TX via USB Keyboard now possible, most but not all USB keyboards work. Keyboard layout is QWERTY, no matter what the keyboard says.
