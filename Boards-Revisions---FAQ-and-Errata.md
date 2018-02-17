@@ -2,6 +2,28 @@
 
 ## Board FAQ
 
+### MCU Selection
+#### Q: Which MCU should I use for my mcHF build?
+#### A: One with at least 1MB flash, read below for more info.
+
+You need a 100pin LQFP variant (the name is followed by T6, e.g. STM32F407VET6 ,STM32F439VGT6). All of the listed processors work, but if you have the choice, go for "Best" or at least "Good".
+ 
+|Name|Flash (kB)|RAM (kB)| Selection Comment|
+|----|----------|--------|------------------|
+|STM32F407VE|512|192|Not recommended, but works with small build|
+|STM32F407VG|1024|192|OK, low RAM|
+|STM32F405VG|1024|192|OK, low RAM|
+|STM32F427VG|1024|256|Good|
+|STM32F427VI|2048|256|Best, most flash and ram|
+|STM32F429VG|1024|256|Good|
+|STM32F429VI|2048|256|Best, most flash and ram|
+|STM32F437VG|1024|256|Good|
+|STM32F437VI|2048|256|Best, most flash and ram|
+|STM32F439VG|1024|256|Good|
+|STM32F439VI|2024|256|Best, most flash and ram|
+
+
+ 
 ### I2C EEPROM
 #### Q: Which I2C EEPROM to use for my board?
 #### A: All 24LC I2C EEPROMS work on all boards. 
