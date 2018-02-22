@@ -130,6 +130,20 @@ Diagram B: Implementation blocks of the noise reduction (modified from Romanin e
 
 Preliminary tests of this algorithm implemented in the Teensy Convolution SDR show very promising results of strong noise reduction effects with neglectable artefacts ! 
 
+The final (current) implementation of the spectral noise reduction in UHSDR draws together the best elements of the following papers:
+
+* noise estimation by MMSE (minimum mean square error) algorithm with SPP (speech presence probability) calculation in order to weight the update of the noise estimate with the probability of speech being present in the current frame (Gerkmann & Hendriks 2012, MATLAB voicebox estnoiseg)
+
+* SNRpost & SNRprio estimation as originally proposed by Ephraim & Malah 1984
+
+* however, contrary to Ephraim & Malah (1984), gain calculation is performed with the approximation formula by Romanin et al. (2009), which is about two orders of magnitude faster than the original algorithm
+
+* musical noise reduction by dynamic averaging as proposed by Warren Pratt in his wdsp library (2017)
+ 
+* we use a sample rate of 6ksps (filter bandwidth below 2.9kHz) or 12ksps (filter bandwidth > 2.7kHz and < 5.0kHz) and an FFT size of 256 with a frame overlap of 50%, a squareroot von Hann FFT window and a final synthesis window (squareroot von Hann) with overlap-add after the final inverse FFT
+
+
+
 **References**
 
 **Berouti, M., R. Schwartz & J. Makhoul** (1979): Enhancement of speech corrupted by acoustic noise. - Proc. IEEE Int Conf Acoust Speech Signal Proc, April 1979, pages 208-211. - [HERE](https://www.researchgate.net/profile/Richard_Schwartz3/publication/224738211_Enhancement_of_speech_corrupted_by_acoustic_noise/links/54fb22090cf2859b88579d56.pdf)
