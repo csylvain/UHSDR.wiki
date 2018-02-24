@@ -14,11 +14,10 @@ Controlled Envelope Single Sideband can be produced using three processing block
 
 This CESSB system can reduce the overshoot of the SSB modulator from 61% to 1.3%, meaning about 2.5 times higher perceived SSB output power (Hershberger 2014).
 
-**Hershberger, D.L.** (2014): Controlled Envelope Single Sideband. - QEX November/December 2014: 3-13. - [HERE]()
+**Hershberger, D.L.** (2014): Controlled Envelope Single Sideband. - QEX November/December 2014: 3-13. - [HERE](www.arrl.org/files/file/QEX_Next_Issue/2014/Nov-Dec_2014/Hershberger_QEX_11_14.pdf)
 
-**Hershberger, D.L.** (2016a): External Processing for Controlled Envelope Single Sideband. - QEX January/February 2016: 9-12. - [HERE]()
+**Hershberger, D.L.** (2016a): External Processing for Controlled Envelope Single Sideband. - QEX January/February 2016: 9-12. - [HERE](www.arrl.org/files/file/QEX_Next_Issue/2016/January_February_2016/Hershberger_QEX_1_16.pdf)
 
 **Hershberger, D.L.** (2016b): Understanding Controlled Envelope Single Sideband. - QST February 2016: 30-36. 
 
-  
-**Schmitt, S., M. Sandrock & J. Cronemeyer** (2002): Single channel noise reduction for hands free operation in automotive environments. - AES 112th Convention, Munich 2002 May 11-14. - [HERE](http://123.physics.ucdavis.edu/week_5_files/filters/noise_reduction.pdf)
+WIKIPEDIA [HERE](https://en.wikipedia.org/wiki/Controlled-envelope_single-sideband_modulation)  
