@@ -1,6 +1,6 @@
 ### Text and figures © DD4WH, under GNU GPLv3
 
-Controlled Envelope Single Sideband is an invention by Dave Hershberger W9GR with the aim to "allow your rig to output more average power while keeping peak envelope power PEP the same". The increase in perceived loudness can be up to 4dB without any audible increase in distortion and without making you sound "processed" (Hershberger 2014, 2016).
+Controlled Envelope Single Sideband is an invention by Dave Hershberger W9GR with the aim to "allow your rig to output more average power while keeping peak envelope power PEP the same". The increase in perceived loudness can be up to 4dB without any audible increase in distortion and without making you sound "processed" (Hershberger 2014, 2016b).
 
 The principle to achieve this is relatively simple. The process involves only audio baseband processing which can be done digitally in software without the need for modifications in the hardware or messing with the RF output of your rig.
 
@@ -14,6 +14,11 @@ Controlled Envelope Single Sideband can be produced using three processing block
 
 This CESSB system can reduce the overshoot of the SSB modulator from 61% to 1.3%, meaning about 2.5 times higher perceived SSB output power (Hershberger 2014).
 
-Hershb       
+**Hershberger, D.L.** (2014): Controlled Envelope Single Sideband. - QEX November/December 2014: 3-13. - [HERE]()
+
+**Hershberger, D.L.** (2016a): External Processing for Controlled Envelope Single Sideband. - QEX January/February 2016: 9-12. - [HERE]()
+
+**Hershberger, D.L.** (2016b): Understanding Controlled Envelope Single Sideband. - QST February 2016: 30-36. 
 
   
+**Schmitt, S., M. Sandrock & J. Cronemeyer** (2002): Single channel noise reduction for hands free operation in automotive environments. - AES 112th Convention, Munich 2002 May 11-14. - [HERE](http://123.physics.ucdavis.edu/week_5_files/filters/noise_reduction.pdf)
