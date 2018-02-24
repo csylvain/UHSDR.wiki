@@ -14,6 +14,25 @@ Controlled Envelope Single Sideband can be produced using three processing block
 
 This CESSB system can reduce the overshoot of the SSB modulator from 61% to 1.3%, meaning about 2.5 times higher perceived SSB output power (Hershberger 2014).
 
+Technical stuff for the implementation:
+* 24ksps sample rate (decimation-by-two) --> do not decimate further, because the bandwidth of the signal from the SSB modulator can be quite high
+* implement Weaver modulator?? --> then sample rate could be lowered to 12ksps
+* proposed signal path for UHSDR:
+
+1. Audio from MIC, LINE, USB
+2. decimation to 24ksps
+3. IIR bandpass (Soprano, Tenor, Bass)
+4. IIR biquad (bass, treble)
+5. FIR Hilbert transform filters to produce I & Q (101 taps should be sufficient)
+6. amplitude and phase correction for I & Q
+7. baseband envelope clipper
+8. lowpass filter linear phase
+9. overshoot control 
+10. lowpass filter linear phase
+11. interpolation back to 48ksps
+12. transmit !   
+
+
 Thanks to Dave, W9GR for providing a pdf and hints on the method!
 
 **References:**
