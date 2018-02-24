@@ -4,12 +4,16 @@ Controlled Envelope Single Sideband is an invention by Dave Hershberger W9GR wit
 
 The principle to achieve this is relatively simple. The process involves only audio baseband processing which can be done digitally in software without the need for modifications in the hardware or messing with the RF output of your rig.
 
-Controlled Envelope Single Sideband can be produced using three processing blocks making up the complete CESSB system:
+Controlled Envelope Single Sideband can be produced using three processing blocks making up a complete CESSB system:
 
 1.) an _**SSB modulator**_ . This typically involves putting the audio input into a Hilbert transform and low pass filters producing I & Q signals (a complex SSB signal)
 
 2.) a _**baseband envelope clipper**_ . This takes the modulus of the I & Q signals (also called the squared magnitude), which is sqrt(I * I + Q * Q) and divides the I & Q signals by the modulus, IF the signal is larger than 1.0. If not, the signal remains untouched. After clipping, the signal is lowpass filtered with a linear phase FIR low pass filter with a stopband frequency of 3.0kHz
 
-3.) an overshoot controller . This does something similar as the envelope clipper: Again, the modulus is calculated (but now on the basis of the current and two preceding and two subsequent samples )     
+3.) an overshoot controller . This does something similar as the envelope clipper: Again, the modulus is calculated (but now on the basis of the current and two preceding and two subsequent samples). If the signals modulus is larger than 1 (clipping), the signals I and Q are divided by the maximum of 1 or (1.9 * signal). That means the clipping is overcompensated by 1.9 which leads to a much better suppression of the overshoots from the first two stages. Finally, the resulting signal is again lowpass-filtered with a linear phase FIR filter with stopband frequency of 3.0khz
+
+This CESSB system can reduce the overshoot of the SSB modulator from 61% to 1.3%, meaning about 2.5 times higher perceived SSB output power (Hershberger 2014).
+
+Hershb       
 
   
