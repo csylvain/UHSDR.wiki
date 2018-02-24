@@ -8,8 +8,8 @@ Controlled Envelope Single Sideband can be produced using three processing block
 
 1.) an _**SSB modulator**_ . This typically involves putting the audio input into a Hilbert transform and low pass filters producing I & Q signals (a complex SSB signal)
 
-2.) a _**baseband envelope clipper**_ . This takes the modulus of the I & Q signals (also called the squared magnitude), which is sqrt(i*i + q*q) and divides the I & Q signals by the modulus, IF the signal is larger than 1.0. If not, the signal remains untouched. After clipping, the signal is lowpass filtered with a linear phase FIR low pass filter
+2.) a _**baseband envelope clipper**_ . This takes the modulus of the I & Q signals (also called the squared magnitude), which is sqrt(I * I + Q * Q) and divides the I & Q signals by the modulus, IF the signal is larger than 1.0. If not, the signal remains untouched. After clipping, the signal is lowpass filtered with a linear phase FIR low pass filter with a stopband frequency of 3.0kHz
 
-3.) an overshoot controller . This     
+3.) an overshoot controller . This does something similar as the envelope clipper: Again, the modulus is calculated (but now on the basis of the current and two preceding and two subsequent samples )     
 
   
