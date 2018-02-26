@@ -37,9 +37,9 @@ Thanks to Dave, W9GR for providing a pdf and hints on the method!
 
 **References:**
 
-**Hershberger, D.L.** (2014): Controlled Envelope Single Sideband. - QEX November/December 2014: 3-13. - [HERE](www.arrl.org/files/file/QEX_Next_Issue/2014/Nov-Dec_2014/Hershberger_QEX_11_14.pdf)
+**Hershberger, D.L.** (2014): Controlled Envelope Single Sideband. - QEX November/December 2014: 3-13. - [HERE](http://www.arrl.org/files/file/QEX_Next_Issue/2014/Nov-Dec_2014/Hershberger_QEX_11_14.pdf)
 
-**Hershberger, D.L.** (2016a): External Processing for Controlled Envelope Single Sideband. - QEX January/February 2016: 9-12. - [HERE](www.arrl.org/files/file/QEX_Next_Issue/2016/January_February_2016/Hershberger_QEX_1_16.pdf)
+**Hershberger, D.L.** (2016a): External Processing for Controlled Envelope Single Sideband. - QEX January/February 2016: 9-12. - [HERE](http://www.arrl.org/files/file/QEX_Next_Issue/2016/January_February_2016/Hershberger_QEX_1_16.pdf)
 
 **Hershberger, D.L.** (2016b): Understanding Controlled Envelope Single Sideband. - QST February 2016: 30-36. 
 
