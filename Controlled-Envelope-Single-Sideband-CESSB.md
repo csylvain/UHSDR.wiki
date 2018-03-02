@@ -43,4 +43,6 @@ Thanks to Dave, W9GR for providing a pdf and hints on the method!
 
 **Hershberger, D.L.** (2016b): Understanding Controlled Envelope Single Sideband. - QST February 2016: 30-36. 
 
+**GNU Radio processing block for CESSB** [HERE](https://github.com/drmpeg/gr-cessb)
+
 WIKIPEDIA [HERE](https://en.wikipedia.org/wiki/Controlled-envelope_single-sideband_modulation)  
