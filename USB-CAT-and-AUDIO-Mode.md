@@ -140,10 +140,11 @@ Then in wsjtx, select:
 Input:  alsa_input.plughw_2_1  (Left)   
 Output: alsa_output.plughw_2_0 (Both)   
 
-### McHF driver & Windows 8 64bit
+### mcHF driver & Windows 8 64bit
 
-I discovered that Windows 8 64bit (and maybe Windows 10 64bit) has the “driver signature enforcement” that permits to install only drivers with Microsoft signature.
-So, following the procedure in this page is not possibile if you have a operative system with 64bit.
-Before of trying it, you have to remove the signature enforcement, following, for example, the procedure written in this page: https://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/
-Only after have removed the signature enforcement I succeded to connect the mcHF with the virtual port on the pc.
-Note: removing signature enforcement instead is not necessary for bootloader and firmware updating.
+Windows 8 64bit (and Windows 10 64bit) has the “driver signature enforcement” that permits to install only drivers with Microsoft signature.
+So, following the procedure in this page is not possible if you have a Windows 8 with 64bit AND "driver signature enforcement" enabled. Windows 10 is not affected as it should install the drivers automatically.
+
+So if you have such a system, you have to remove the signature enforcement, following, for example, the procedure written in this page: https://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/
+
+Only after you remove the signature enforcement you will succeded to connect the mcHF with the virtual port on the pc with Windows 8 64bit. Please note: removing signature enforcement instead is not necessary for bootloader and firmware updating and on Windows 10.
