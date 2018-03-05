@@ -73,8 +73,8 @@ You may want to play with configuration menu 400 which allows you to define the 
 
 ## Installation on  Windows XP - 8.1
 In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. [Windows driver download](https://github.com/olliw42/storm32bgc/raw/master/firmware%20binaries%20%26%20gui/o323bgc-release-v080-v20150613/bin/STM32%20Virtual%20COM%20Port%20Driver/stsw-stm32102/VCP_V1.4.0_Setup.exe).
-### Windows Vista and newer
-  * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need. Look for the file stmcdc.inf. 
+### Windows Vista to Windows 8.1
+  * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need. Look for the file stmcdc.inf in the win7 (for Vista/Win7) or win8 directory (for Windows 8 and 8.1). 
   * Modify this file by replacing the respective part of the file with the following lines
 ```
 [DeviceList.NT]
@@ -89,6 +89,9 @@ Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are don
 ### Windows XP
 You need Win XP SP3 or have to find usbser.sys. Then follow the instructions above (worked for some) or point the device directly to the usbser.sys file (worked for others). 
 
+### Windows 10
+
+Should recognize the CAT device automatically. If not, try the instructions for Windows 8/8.1.
 
 ## FAQ
 ### I can see the Speaker/Microphone device but no sound is coming from/going to the mcHF. I have used an experimental firmware with USB Audio before.
