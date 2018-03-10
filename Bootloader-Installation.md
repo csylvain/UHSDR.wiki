@@ -5,7 +5,8 @@ Since the documents may change over time and with different version of the bootl
 ## First Time Bootloader Installation / Bootloader Upgrade from Older UHSDR Bootloaders (older than version 2.2.3) - P6-Jumper Method
 
 The master document for first time bootloader install is available [here](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf) and can be downloaded from
-[pdf Download](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf)
+[pdf Download](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf).
+The instructions in general also apply to mcHf 0.7 hardware. But since the mcHF 0.7 uses a different split of functional across boards, the pcb names and instructions cannot be directly used as is.  
 
 ## Bootloader Usage for Bootloader/Firmware Upgrades (after first time installation)
 
