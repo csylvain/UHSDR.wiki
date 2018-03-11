@@ -143,7 +143,7 @@ The decoder works as follows (see Guenther 1973 for details):
 **Please note that still -in 2017!- there is no algorithm which performs better on decoding of CW signals than the human ear/brain of trained CW experts! Even highly sophisticated machine learning algorithms do not perform better than experienced CW operators.**
 
 ## PSK
-This is under development. See discussion under [#1002](https://github.com/df8oe/UHSDR/issues/1002) and add any opinions or useful links there.
+The mode is usable in both directions (though rx could be improved). See discussion under [#1002](https://github.com/df8oe/UHSDR/issues/1002) and add any opinions or useful links there.
 
 _**PSK demodulation**_ works as follows:
 - switch demodulation mode to PSK-U or PSK-L depending on band and/or your personal preference
@@ -163,12 +163,13 @@ Connect USB keyboard switch to digital mode PSK and type text. Use F1 and F2 to 
 ### How to operate
 Currently, implemented only for CW/iambic mode, but will be used for other digital modes, too. After M1 long press function of buttons F1-F5 is changed. Use another M1 long press to return back to default functions. F1-F3 become buttons to record and play back a macro (just a text at this point). Long press on e.g. F1 enters recording mode - use iambic keyer to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle will stop sending. Label of the button changes to the first word of the macro.
 F4 and F5 are currently reserved for future use.
+Macro can be played back in PSK mode, too.
 
 ### Future improvements
 - using the keyer for other digital modes (PSK, RTTY, etc.)
 - radio stays in TX mode while sending the macro, it should return to RX between the symbols
 - using USB keyboard to enter the macro
-- currently, message is saved only in operating memory and needs to be reentered each time after powering the radio. It should be saved to EEPROM
+- currently, message is saved only in operating memory and needs to be reentered each time after powering the radio. It should be saved to EEPROM (there is an open PR #1435 for that if anybody wants to test it out)
 - only cw symbols recognized are saved and sent. Non-ascii characters are not saved
 - creating and sending actual macros not just static text
  
