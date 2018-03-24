@@ -70,6 +70,16 @@ You may want to play with configuration menu 400 which allows you to define the 
   * HDSDR (Windows): soundcard receive and transmit, rig control via Omnirig
   * Quisk (Linux/Windows)
   * GQRX (Linux)
+## Extended CAT Command Set (from 2.9.18)
+The original FT817 commands have been extended to support additional functionality with the UHSDR firmware while retaining a fully compatible interface with existing CAT programs using the FT-817 command set. All of this is experimental and may change. 
+
+|Command Name | Available in Version | Byte 1 |  Byte 2|  Byte 3| Byte 4 |  Byte 5| Returns|Comments|
+|-------------|----------------------|--------|--------|--------|--------|--------|--------|--------|
+|UHSDR_ID - Identify UHSDR CAT| 2.9.18- | 0x00|  0x00 |  0x00| 0x00 |  0x42| 5 Bytes: 'U','H','S','D','R' | If this returns anything but "UHSDR", don't use the extended CAT commands|
+
+|READ_EEPROM - Access UHSDR Config Values | 2.9.18- | MSB of ConfigValueAddr plus 0x80|  LSB ConfigValueAddr |  0x00| 0x00 |  0xBB| 2 Bytes: config value, 1 byte in case of error | This reuses the existing READ_EEPROM but uses 0x8000 + ConfigValueAddr as addr, this will not work on unsupported firmware or on a FT817|
+|WRITE_EEPROM - Access UHSDR Config Values | 2.9.18- | MSB of Config Value plus 0x80|  LSB Config Value |  LSB(Config Value)| MSB(ConfigValue) |  0xBC| 1 byte | This reuses the existing WRITE_EEPROM but uses 0x8000 + ConfigValueAddr as addr, this will not work on unsupported firmware or on a FT817|
+
 
 ## Installation on  Windows XP - 8.1
 In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. [Windows driver download](https://github.com/olliw42/storm32bgc/raw/master/firmware%20binaries%20%26%20gui/o323bgc-release-v080-v20150613/bin/STM32%20Virtual%20COM%20Port%20Driver/stsw-stm32102/VCP_V1.4.0_Setup.exe).
