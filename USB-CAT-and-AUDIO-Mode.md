@@ -76,7 +76,6 @@ The original FT817 commands have been extended to support additional functionali
 |Command Name | Available in Version | Byte 1 |  Byte 2|  Byte 3| Byte 4 |  Byte 5| Returns|Comments|
 |-------------|----------------------|--------|--------|--------|--------|--------|--------|--------|
 |UHSDR_ID - Identify UHSDR CAT| 2.9.18- | 0x00|  0x00 |  0x00| 0x00 |  0x42| 5 Bytes: 'U','H','S','D','R' | If this returns anything but "UHSDR", don't use the extended CAT commands|
-
 |READ_EEPROM - Access UHSDR Config Values | 2.9.18- | MSB of ConfigValueAddr plus 0x80|  LSB ConfigValueAddr |  0x00| 0x00 |  0xBB| 2 Bytes: config value, 1 byte in case of error | This reuses the existing READ_EEPROM but uses 0x8000 + ConfigValueAddr as addr, this will not work on unsupported firmware or on a FT817|
 |WRITE_EEPROM - Access UHSDR Config Values | 2.9.18- | MSB of Config Value plus 0x80|  LSB Config Value |  LSB(Config Value)| MSB(ConfigValue) |  0xBC| 1 byte | This reuses the existing WRITE_EEPROM but uses 0x8000 + ConfigValueAddr as addr, this will not work on unsupported firmware or on a FT817|
 
