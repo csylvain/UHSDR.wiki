@@ -35,7 +35,7 @@ The MiniTRX is mostly software compatible with the mcHF but uses only 7.4V input
 ## OVI40
 Designed by: developer team at [Amateurfunk Sulingen OV I40](https://www.amateurfunk-sulingen.de)<br/>
 Design goal: powerful standalone SDR for 2200m...4m, designed for usage of STM32F7, ~60W RF output<br/>
-General data: <br/>
+General data: MCU: STM32F767, 216Mhz<br/>
 Mechanical design: 3 PCBs in stack<br/>
 More information: The project still is under development. The UI is ready, can be used with mcHF RF 0.4 - 0.6 boards, RF parts will follow soon. Please stay tuned and watch (OVI40 pages)[https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en]<br/>
 Schematics: Published for UI board, see (OVI40 pages)[https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en]<br/>
