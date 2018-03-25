@@ -37,10 +37,10 @@ Designed by: developer team at [Amateurfunk Sulingen OV I40](https://www.amateur
 Design goal: powerful standalone SDR for 2200m...4m, designed for usage of STM32F7, ~60W RF output<br/>
 General data: MCU: STM32F767, 216Mhz<br/>
 Mechanical design: 3 PCBs in stack<br/>
-More information: The project still is under development. The UI is ready, can be used with mcHF RF 0.4 - 0.6 boards, RF parts will follow soon. Please stay tuned and watch (OVI40 pages)[https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en]<br/>
-Schematics: Published for UI board, see (OVI40 pages)[https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en]<br/>
-PCB: UI: available see (Order page)[https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page]<br/>
-Kits: UI kits: available see (Order page)[https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page]<br/>
+More information: The project still is under development. The UI is ready, can be used with mcHF RF 0.4 - 0.6 boards, RF parts will follow soon. Please stay tuned and watch [OVI40 pages](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en)<br/>
+Schematics: Published for UI board, see [OVI40 pages](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en)<br/>
+PCB: UI: available see [Order page](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page)<br/>
+Kits: UI kits: available see [Order page](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page)<br/>
 Complete devices: Will be available<br/>
 
 OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find information on the Project Page of OV I40 (see link above) at given time. For now, have a look at the [forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=18).
