@@ -43,6 +43,7 @@
 <li><a class="internal present" href="Automatic-Gain-Control-(AGC)">AGC</a></li>
 <li><a class="internal present" href="Digimodes">Digimodes</a></li>
 <li><a class="internal present" href="USB-CAT-and-AUDIO-Mode">USB CAT & AUDIO</a></li>
+<li><a class="internal present" href="Backup-and-Restore">Backup and Restore</a></li>
 <li><a class="internal present" href="HipHop---Tips-and-Tricks">HipHop Tips and Tricks</a></li>
 </ul>
 </li>
