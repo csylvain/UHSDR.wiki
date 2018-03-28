@@ -1,4 +1,3 @@
-# Backup and Restore of UHSDR Configuration Data
 There is a number of reason why you should backup your precious configuration data, since it includes all the calibration information but also the display settings. 
 
 ## Backup / Restore in Flash Memory
