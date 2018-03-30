@@ -14,31 +14,30 @@ DISCLAIMER: This is experimental! Restoring a configuration from other TRX may c
  * To use this, you have to install UHSDR 2.9.19 or newer. No earlier firmware will work.
 The method uses the extended CAT commands (see https://github.com/df8oe/UHSDR/wiki/USB-CAT-and-AUDIO-Mode#extended-cat-command-set-from-2918), so a USB connection is required. 
  * And you will need Python 2.7 to be installed. You also need pySerial to be installed. We will soon published a executable file at least for Windows, which will eliminate the need for a Python install.
- * And of course, the script `testcom.py` from here: https://github.com/df8oe/UHSDR/tree/active-devel/mchf-eclipse/support/python (the name will change in future!)
-
+ * And of course, the script `uhsdr_tool.py` from here: https://github.com/df8oe/UHSDR/tree/active-devel/mchf-eclipse/support/python
 ### How to operate
 
 Now run the script, under Linux or if python has been added to your Windows system path this is simple:
 
 ```
-python testcom.py -p 0 -b
+python uhsdr_tool.py -p 0 -b
 ```
 will use COM0 (Windows) or /dev/ttyACM0 (Linux) and write to `uhsdr_config.json`
 
 ```
-python testcom.py -p 0 -r
+python uhsdr_tool.py -p 0 -r
 ```
 will use COM0 (Windows) or /dev/ttyACM0 (Linux) and restore your configuration from `uhsdr_config.json`.
 
 
 ```
-python testcom.py -h
+python uhsdr_tool.py -h
 ```
 will show the help text with all available options.
 
 
 ```
-python testcom.py
+python uhsdr_tool.py
 ```
-will list all known serial ports.
+will identify the serial port the UHSDR is connected to.
 
