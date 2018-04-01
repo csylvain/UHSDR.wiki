@@ -141,13 +141,42 @@ That is a consequence of the used FT817 CAT protocol emulation. The FT817 CAT pr
 
 Add the following two lines into /etc/pulse/default.pa and reboot:  
 
+```
 load-module module-alsa-source device=plughw:2,1   
 load-module module-alsa-sink device=plughw:2,0   
-(Here the mcHF is my soundcard number #2)  
+```
+(Here the mcHF is my soundcard number #2, see instructions below for determining your soundcard number)  
 
 Then in wsjtx, select:    
 Input:  alsa_input.plughw_2_1  (Left)   
 Output: alsa_output.plughw_2_0 (Both)   
+
+#### Find mcHF sound card number under Ubuntu
+
+In the example above, the sound card number for the mcHF/UHSDR was 2.  This is not necessarily true of your system!  Once your mcHF is attached to your system, you can use the command `aplay -l` to determine the sound card number.  For example, on the this system the mcHF is card 1:
+
+```
+~$ aplay -l
+**** List of PLAYBACK Hardware Devices ****
+card 0: PCH [HDA Intel PCH], device 0: ALC898 Analog [ALC898 Analog]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 0: PCH [HDA Intel PCH], device 1: ALC898 Digital [ALC898 Digital]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 0: PCH [HDA Intel PCH], device 3: HDMI 0 [HDMI 0]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 0: PCH [HDA Intel PCH], device 7: HDMI 1 [HDMI 1]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 0: PCH [HDA Intel PCH], device 8: HDMI 2 [HDMI 2]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 1: mchf [USB Interface mchf], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
 
 ### mcHF driver & Windows 8 64bit
 
