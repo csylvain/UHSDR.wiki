@@ -145,7 +145,7 @@ Add the following two lines into /etc/pulse/default.pa and reboot:
 load-module module-alsa-source device=plughw:2,1   
 load-module module-alsa-sink device=plughw:2,0   
 ```
-(Here the mcHF is my soundcard number #2, see instructions below for determining your soundcard number)  
+Here the mcHF is my soundcard number #2, see instructions below for determining the sound card number on your system.  
 
 Then in wsjtx, select:    
 Input:  alsa_input.plughw_2_1  (Left)   
@@ -153,7 +153,7 @@ Output: alsa_output.plughw_2_0 (Both)
 
 #### Find mcHF sound card number under Ubuntu
 
-In the example above, the sound card number for the mcHF/UHSDR was 2.  This is not necessarily true of your system!  Once your mcHF is attached to your system, you can use the command `aplay -l` to determine the sound card number.  For example, on the this system the mcHF is card 1:
+In the example above, the sound card number for the mcHF/UHSDR was 2.  This is not necessarily true of your system!  Once your mcHF is attached to your system, you can use the command `aplay -l` to determine the sound card number.  For example, on this system the mcHF is card #1:
 
 ```
 ~$ aplay -l
