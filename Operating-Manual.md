@@ -34,7 +34,7 @@ Shows the name of the currently selected RX (!) audio filter. Top line is the up
 |MODE Button Label| Toggle Menu Mode | |RX|Short Press Button F1|
 |Audio Signal Box| Next audio source| |RX,TX| See Encoder 3 & M3|
 |TX Power Box| Next TX power level| |RX,TX|Short Press Button G3|
-|DSP Box|Restart Codec I2S Stream| |RX|Use if you have "twin peaks syndrom"|
+|DSP Box|DSP Virtual Keypad|Restart Codec I2S Stream|RX|Use if you have "twin peaks syndrom"|
 |Left of Band Name|Next lower band| |RX||
 |Right of Band Name|Next higher band| |RX||
 |Tune Step Size Box|Toogle Dynamic Tuning| |RX|Blue box -> dynamic tuning active|
@@ -42,6 +42,9 @@ Shows the name of the currently selected RX (!) audio filter. Top line is the up
 
 #### Extra Touch Actions
 You can get a preview how it looks if mcHF selects new bands provided by future expansion PCBs if you touch "40" of S-Meter (rf-bands-mod) or "60" of S-Meter (vhf/uhf-bands-mod) on touchscreen when you are in hardware-menu (touching toggles pcb present or not "hard-coded"). 
+
+#### Virtual Keypads
+![DSP virtual keypad](https://user-images.githubusercontent.com/17089070/38389672-71da995a-391f-11e8-80ff-0ab17df2b66c.PNG)
 
 ### Key Press Map
 Based on the current active-devel firmware
