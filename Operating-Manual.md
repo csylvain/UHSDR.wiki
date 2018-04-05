@@ -44,7 +44,8 @@ Shows the name of the currently selected RX (!) audio filter. Top line is the up
 You can get a preview how it looks if mcHF selects new bands provided by future expansion PCBs if you touch "40" of S-Meter (rf-bands-mod) or "60" of S-Meter (vhf/uhf-bands-mod) on touchscreen when you are in hardware-menu (touching toggles pcb present or not "hard-coded"). 
 
 #### DSP virtual keypad
-With this feature, you can choose/enable/disable particular DSP option by pressing virtual button. For enable/disable mode(s) long press on its button. When the option is disabled it is omited in ring when pressing DSP mode button(G2).
+With this feature, you can choose/enable/disable particular DSP option by pressing virtual button. For enable/disable mode(s) long press on its button. When the option is disabled it is omited in ring when pressing DSP mode button(G2). The "yellowish" button means warning of possible overall slowdown caused by intensive core load.
+
 ![DSP virtual keypad](https://user-images.githubusercontent.com/17089070/38389672-71da995a-391f-11e8-80ff-0ab17df2b66c.PNG)
 
 ### Key Press Map
