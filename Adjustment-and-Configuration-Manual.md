@@ -11,7 +11,9 @@ Once you finished the assembly and loading the firmware, you should run through 
 1. [Frequency Calibration](#frequency-calibration)
 
 ## Input Test
-You should as first action test, if all buttons and encoders are working as expected. Holding down any button during startup will bring you into the "INPUT TEST SCREEN". Press each of the buttons and see if the display reacts to this.
+You should as first action test if all buttons and encoders are working as expected. Holding down any button during startup will bring you into the "INPUT TEST SCREEN". If this screen comes up each time you power on, you have a badly wired button or another hardware issue (solder bridge, defective gpio pin). The "Keys Initial" value represents the press keys at startup time. If you don't press a button but still "Keys Current" and "Keys Initial" show the same value, you have "stuck" keys. "Keys Current" must be "00000000" if no key is pressed. 
+
+Press each of the buttons and see if the display reacts to this.
 At least the "Keys Current" value must change if you press a key. In most case you should also see the function name of the button shown on the display (in some configurations some buttons don't have a function, then you don't see the function name). Turning the encoders should give you the correct direction of your turning action and the number of the encoder. 
 
 Last but not least you can test if the screen responds to touch actions. Even without calibration you should see some coordinates display if you press on the touchscreen. 
