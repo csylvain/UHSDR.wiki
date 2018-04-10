@@ -1,6 +1,7 @@
 # Essential Calibration and Setup Steps
 Once you finished the assembly and loading the firmware, you should run through a number of important setup steps and calibrations. There are plenty more things to configure, but the ones listed here should be done initially. And in most cases, you will not have to touch these again unless you modify the hardware or the firmware improves and you are asked to re-calibrate.
 
+1. [Input Test](#input-test)
 1. [Touchscreen Setup](#touchscreen-setup)
 1. [SWR Meter Reverse/Forward Orientation](#swrpower-meter-reverseforward-orientation)
 1. [TX PA Calibration](#pa-power-calibration)
@@ -8,6 +9,13 @@ Once you finished the assembly and loading the firmware, you should run through 
 1. [SWR/Power Meter Calibration](#swrpower-meter-calibration)
 1. Voltmeter Calibration
 1. [Frequency Calibration](#frequency-calibration)
+
+## Input Test
+You should as first action test, if all buttons and encoders are working as expected. Holding down any button during startup will bring you into the "INPUT TEST SCREEN". Press each of the buttons and see if the display reacts to this.
+At least the "Keys Current" value must change if you press a key. In most case you should also see the function name of the button shown on the display (in some configurations some buttons don't have a function, then you don't see the function name). Turning the encoders should give you the correct direction of your turning action and the number of the encoder. 
+
+Last but not least you can test if the screen responds to touch actions. Even without calibration you should see some coordinates display if you press on the touchscreen. 
+If you see "Touch (no cntlr)" but no coordinates, then the firmware cannot speak to the touchscreen controller via SPI. This is in general a wiring / hardware issue you should fix.
 
 ## Touchscreen Setup
 If you added touchscreen connections, check if the touchscreen is working correctly using the following procedure
