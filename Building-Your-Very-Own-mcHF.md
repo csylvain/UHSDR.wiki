@@ -19,7 +19,8 @@ TBW
 ## Testing
 
 ### Running Just The UI Board
-It is possible to install bootloader and firmware with just the UI board finished. 
+It is possible to install bootloader and firmware with just the UI board finished. Please note, these instruction do not apply to the mcHF 0.7 hardware (they apply to all hardware featuring the original 30pin connector between UI and RF board). The mcHF uses 3 PCB and has different connectors. 
+ 
 #### Powering The UI Board
 ##### Approach 1: For all board revisions
 You will need a reliable source for 5V DC. 
