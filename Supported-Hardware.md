@@ -7,7 +7,7 @@ Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR S
 ## TRX SDR Eagle
 Designed by: Artur, SP3OSJ<br/>
 Design goal: very  small TRX SDR, compact and very low power consumption.<br/>
-General data: MCU: STM32F4xx, TX out. power max: 20W -> all bands 3,5-28MHz<br/>
+General data: MCU: STM32F4xx,  RX sens.: -132dBm/300Hz TX out. power max: 20W -> all bands 3,5-28MHz<br/>
 Mechanical design: 2 PCBs in stack<br/>
 More information: http://www.sp3osj.pl<br/>
 Schematics: Published, see thread linked above<br/>
