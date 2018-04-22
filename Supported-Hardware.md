@@ -4,6 +4,32 @@ If you have not yet listed hardware using the firmware, feel free to add it to t
 
 Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR SCHEMATIC. Please respect the rules. Selling clones without an agreement with the copyright holder means breaking copyrights. Do not buy or support cloners!     
 
+##TRX SDR Eable
+Designed by: Artur, SP3OSJ<br/>
+
+Design goal: very  small TRX SDR, compact and very low power consumption.<br/>
+
+General data: MCU: STM32F4xx, TX out.power max: 20W -> all bands 3,5-28MHz<br/>
+
+Mechanical design: 2 PCBs in stack<br/>
+
+More information: http://www.sp3osj.pl<br/>
+
+Schematics: Published, see thread linked above<br/>
+
+PCB: yes, please contact: SP3OSJ<br/>
+
+Case: yes,<br/>
+
+Kits: no,<br/>
+
+Complete devices: No.<br/>
+
+[TRX movie](https://youtu.be/WpJv5xuZG04)<br/>
+
+![size](http://sp3osj.kooikerhondje.com.pl/eagle/eagle2.jpg)<br/>
+
+
 ## mcHF QRP Transceiver
 Designed by: Chris, M0NKA<br/>
 Design goal: A mega cheap High Frequency (mcHF) standalone QRP SDR Transceiver<br/>
