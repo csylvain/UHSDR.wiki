@@ -16,6 +16,8 @@ Case: yes,<br/>
 Kits: no,<br/>
 Complete devices: No.<br/>
 [TRX movie](https://youtu.be/WpJv5xuZG04)<br/>
+
+and photo<br/>
 ![size](http://sp3osj.kooikerhondje.com.pl/eagle/eagle2.jpg)<br/>
 
 ## mcHF QRP Transceiver
