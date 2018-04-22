@@ -4,7 +4,7 @@ If you have not yet listed hardware using the firmware, feel free to add it to t
 
 Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR SCHEMATIC. Please respect the rules. Selling clones without an agreement with the copyright holder means breaking copyrights. Do not buy or support cloners!     
 
-## TRX SDR Eable
+## TRX SDR Eagle
 Designed by: Artur, SP3OSJ<br/>
 Design goal: very  small TRX SDR, compact and very low power consumption.<br/>
 General data: MCU: STM32F4xx, TX out.power max: 20W -> all bands 3,5-28MHz<br/>
