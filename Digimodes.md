@@ -169,7 +169,6 @@ Macro can be played back in PSK mode, too.
 - using the keyer for other digital modes (PSK, RTTY, etc.)
 - radio stays in TX mode while sending the macro, it should return to RX between the symbols
 - using USB keyboard to enter the macro
-- currently, message is saved only in operating memory and needs to be reentered each time after powering the radio. It should be saved to EEPROM (there is an open PR #1435 for that if anybody wants to test it out)
 - only cw symbols recognized are saved and sent. Non-ascii characters are not saved
 - creating and sending actual macros not just static text
  
