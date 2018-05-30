@@ -157,7 +157,7 @@ The final (current) implementation of the spectral noise reduction in UHSDR draw
 **Hu, Y., M. Bhatnagar & P. Loizou** (2001): A cross-correlation technique for enhancing speech corrupted with correlated noise. - ICASSP 1, May 2001, pages 673-676. - [HERE](https://pdfs.semanticscholar.org/3eec/afbf4041573a5a13f2a346be69d3317bd879.pdf)
  
 **Gerkmann, T. & R.C. Hendriks** (2012): Unbiased MMSE-based noise power estimation with low complexity and low tracking delay. - IEEE Transactions on Speech and Audio Processing 13(5): 857-869.
-[HERE](http://www.academia.edu/download/42885362/Unbiased_MMSE-Based_Noise_Power_Estimati20160220-32638-2g8fw5.pdf)
+[HERE](https://www.uni-oldenburg.de/en/mediphysics-acoustics/speech-signal-processing/publications/unbiased-mmse-based-noise-power-estimation-with-low-complexity-and-low-tracking-delay/)
 
 **Kim, H.-G. & D. Ruwisch** (2002): SPEECH ENHANCEMENT IN NON-STATIONARY NOISE ENVIRONMENTS. - 7th international Conference on Spoken Language Processing Denver, Colorado, USA; September 16-20, 2002. [HERE](https://pdfs.semanticscholar.org/6965/4f8fe6548e72f52bb146b2b828878f081861.pdf)
 
