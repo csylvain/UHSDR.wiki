@@ -81,7 +81,7 @@ The original FT817 commands have been extended to support additional functionali
 
 
 ## Installation on  Windows XP - 8.1
-In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. [Windows driver download](https://github.com/olliw42/storm32bgc/raw/master/firmware%20binaries%20%26%20gui/o323bgc-release-v080-v20150613/bin/STM32%20Virtual%20COM%20Port%20Driver/stsw-stm32102/VCP_V1.4.0_Setup.exe).
+In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. [Windows driver download](https://kiss.flyduino.net/download/stm32-virtual-com-drivers-64bit-pc/).
 ### Windows Vista to Windows 8.1
   * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need. Look for the file stmcdc.inf in the win7 (for Vista/Win7) or win8 directory (for Windows 8 and 8.1). 
   * Modify this file by replacing the respective part of the file with the following lines
