@@ -57,7 +57,7 @@ Benchmark figures could be:
 
  --> estimated memory consumption about 35kbytes
 
- --> 6*512*4 = 12000 mults + 4*512*4 = 8000 adds + FFTs(2500 mults + 2500 adds) --> about 1.2milliseconds on F7 with 216MHz
+ --> 6 * 512 * 4 = 12000 mults + 4 * 512 * 4 = 8000 adds + FFTs(2500 mults + 2500 adds) --> about 1.2milliseconds on F7 with 216MHz
 
 --> maybe run at 24ksps --> delay 10.67ms, highest filter bandwidth 11kHz, filter needs 12% of overall processing ressources
 
