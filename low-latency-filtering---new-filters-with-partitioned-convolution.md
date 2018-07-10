@@ -7,7 +7,7 @@ A solution to this problem has been highlighted by Warren Pratt in his HAMRADIO 
 
 For UHSDR running on OVI40 with the STM32F7 processor, we would like to implement Fast Convolution filtering with partitioned convolution in order to minimize filter latency while maintaining a high quality filter with steep filter skirts ("brickwall").
 
-[the following is just notes taken from understanding wdsp, firmin.c, "Standalone Partitioned overlap-save bandpass"]
+[the following is just notes taken from understanding wdsp, firmin.c, "Standalone Partitioned overlap-save bandpass", Pratt 2018]
 
 Setup (repeat every time the filter is adjusted):
 
