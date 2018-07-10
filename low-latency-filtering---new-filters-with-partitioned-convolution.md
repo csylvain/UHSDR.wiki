@@ -18,9 +18,20 @@ Setup (repeat every time the filter is adjusted):
 Real-time filter process:
 1. accumulate 128 samples 
 2. overlap 50% with previous samples
-3. repeat for i=0; i < 8; i++
-4. FFT[i] of 256 samples
-5. complex-multiply with fmask[i]
+3. FFT of those 256 samples
+4. copy FFT result into fftout[buffidx]
+5. k = buffidx
+4. repeat for j=0; j < 8; i++ 
+{
+5. complex-multiply fftout[k] with fmask[j]
+6. accumulate result of complex-multiply in accum[512]
+7. k++
+}
+8. buffidx++
+9. inverse FFT on accum[512]
+10. discard first half and take last 256 samples as output [overlap & save]
+
+
 
 
 
