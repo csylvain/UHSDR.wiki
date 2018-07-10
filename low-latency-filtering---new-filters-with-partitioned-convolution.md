@@ -7,6 +7,13 @@ A solution to this problem has been highlighted by Warren Pratt in his HAMRADIO 
 
 For UHSDR running on OVI40 with the STM32F7 processor, we would like to implement Fast Convolution filtering with partitioned convolution in order to minimize filter latency while maintaining a high quality filter with steep filter skirts ("brickwall").
 
+Setup (repeat every time the filter is adjusted):
+
+1. calculate FIR filter coefficients (= impulse response) with windowing (Kaiser)
+2. 
+
+
+
 Benchmark figures could be:
 
 * FFT size 128
