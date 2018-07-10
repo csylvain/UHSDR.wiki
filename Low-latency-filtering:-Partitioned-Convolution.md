@@ -38,6 +38,7 @@ Real-time filter process:
 * 6 * 512 * 8 = 24576 multiplications
 * 4 * 512 * 8 = 16384 additions
 * one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
+
 --> about 27136 multiplications and 18944 additions to be performed in less than 2 milliseconds
 
 
