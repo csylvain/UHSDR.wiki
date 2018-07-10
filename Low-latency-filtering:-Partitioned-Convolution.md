@@ -50,6 +50,15 @@ Benchmark figures could be:
 
 * FFT size 128
 * partitioned blocks nfor = 8
+* no. of FIR coefficients 1024
+* running at 12ksps
+* delay of an 128-point FFT @12ksps -> 10.67msec
+* --> estimated memory consumption about 35kbytes
+
+OR
+
+* FFT size 128
+* partitioned blocks nfor = 8
 * no. of FIR coefficients 1024 (or 1025 ?)
 * running at 24ksps
 * delay of an 128-point FFT @24ksps -> 5.33msec
