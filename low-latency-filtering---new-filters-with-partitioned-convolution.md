@@ -18,8 +18,10 @@ Setup (repeat every time the filter is adjusted):
 Real-time filter process:
 1. accumulate 128 samples 
 2. overlap 50% with previous samples
-3. FFT of 256 samples
-4. 
+3. repeat for i=0; i < 8; i++
+4. FFT[i] of 256 samples
+5. complex-multiply with fmask[i]
+
 
 
 
