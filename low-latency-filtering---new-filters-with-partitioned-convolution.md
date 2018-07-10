@@ -1,5 +1,5 @@
 ## work in progress - conceptual thoughts
-(c) DD4WH, 2018_07_10
+### Text and figures © DD4WH, under GNU GPLv3
 
 A longstanding plan is the modification of the main audio filtering in UHSDR from time domain filtering to Fast Convolution filtering. However, in order to obtain filters steep enough, the FFT size for the FFT-iFFT audio chain has to be at least 2048 or even 4096 (FIR filter impulse response with 1025 / 2049 coefficients). This produces an inherent delay of 170msec @24ksps sample rate, which is unacceptable for CW operators and can also be annoying for operators in other modes. 
 
