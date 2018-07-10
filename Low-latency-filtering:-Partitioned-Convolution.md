@@ -48,41 +48,15 @@ Real-time filter process:
 
 Benchmark figures could be:
 
-* FFT size 128
-* partitioned blocks nfor = 8
+* FFT size 256
+* partitioned blocks nfor = 4
 * no. of FIR coefficients 1024
 * running at 12ksps
-* delay of an 128-point FFT @12ksps -> 10.67msec
-* --> estimated memory consumption about 35kbytes
-
-OR
-
-* FFT size 128
-* partitioned blocks nfor = 8
-* no. of FIR coefficients 1024 (or 1025 ?)
-* running at 24ksps
-* delay of an 128-point FFT @24ksps -> 5.33msec
-* --> estimated memory consumption about 35kbytes
-
-OR:
-
-* FFT size 256
-* partitioned blocks nfor = 8
-* no. of FIR coefficients 2048 (or 2049 ?)
-* running at 24ksps
-* delay of a 256-point FFT @24ksps -> 10.67msec
-* --> estimated memory consumption about 70kbytes
-
-OR:
-
-* FFT size 128
-* partitioned blocks nfor = 16
-* no. of FIR coefficients 2048 (or 2049 ?)
-* running at 24ksps
-* delay of a 128-point FFT @24ksps -> 5.33msec
-* --> estimated memory consumption about 70kbytes
-
-
+* highest filter bandwidth 5.5kHz
+* delay of an 256-point FFT @12ksps -> 21msec
+ --> estimated memory consumption about 35kbytes
+ --> 6*512*4 = 12000 mults + 4*512*4 = 8000 adds + FFTs(2500 mults + 2500 adds) --> about 1.2milliseconds on F7 with 216MHz
+--> maybe run at 24ksps --> delay 10.67ms, highest filter bandwidth 11kHz, filter needs 12% of overall processing ressources
 
 
 
