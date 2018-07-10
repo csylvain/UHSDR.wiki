@@ -11,11 +11,11 @@ For UHSDR running on OVI40 with the STM32F7 processor, we would like to implemen
 
 Setup (repeat every time the filter is adjusted):
 
-1. calculate 2048 FIR filter coefficients (= impulse response) with windowing (Kaiser)
+1. calculate 2048 complex FIR filter coefficients (= impulse response) with windowing (Kaiser or Blackman-Harris 4-term)
 2. partition coefficients into 8 blocks of 256 coeffs
 3. Calculate an FFT256 of one block
 4. store FFT results in fmask[8][512]
---> have to carefully understand how this is done in wdsp --> half of the impulse response is discarded
+--> I have to carefully understand how this is done in wdsp --> half of the impulse response is discarded
 
 Real-time filter process:
 1. accumulate 128 samples 
