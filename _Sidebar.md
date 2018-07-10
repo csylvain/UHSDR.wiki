@@ -85,7 +85,7 @@
 <li><a class="internal present" href="S-Meter-&-dBm-Hz-display">S Meter & dBm Hz display</a></li>
 <li><a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/IQ---correction-and-mirror-frequencies">IQ-correction & mirror frequencies</a></li>
 <li><a class="internal present" href="Controlled-Envelope-Single-Sideband-CESSB">Controlled Envelope Single Sideband CESSB</a></li>
-<li><a class="internal present" href="Low-latency-filtering:-Partitioned-Convolution">Low latency filtering: Partitioned Convolution</a></li>
+<li><a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Low-latency-filtering:-Partitioned-Convolution">Low latency filtering: Partitioned Convolution</a></li>
 </ul>
 </li>
 
