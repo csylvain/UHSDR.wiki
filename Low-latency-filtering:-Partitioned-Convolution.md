@@ -54,12 +54,15 @@ Benchmark figures could be:
 * running at 12ksps
 * highest filter bandwidth 5.5kHz
 * delay of an 256-point FFT @12ksps -> 21msec
+
  --> estimated memory consumption about 35kbytes
+
  --> 6*512*4 = 12000 mults + 4*512*4 = 8000 adds + FFTs(2500 mults + 2500 adds) --> about 1.2milliseconds on F7 with 216MHz
+
 --> maybe run at 24ksps --> delay 10.67ms, highest filter bandwidth 11kHz, filter needs 12% of overall processing ressources
 
 
-
+#References
 
 Armenolli et al. (2013): Implementation of real-time partitioned convolution on a DSP board. - IEEE workshop on Applications of Signal Processing to Audio and Acoustics [HERE](https://www.researchgate.net/profile/Enrico_Armelloni/publication/4068552_Implementation_of_real-time_partitioned_convolution_on_a_DSP_board/links/09e415093da4c7add1000000/Implementation-of-real-time-partitioned-convolution-on-a-DSP-board.pdf?origin=publication_detail)
 
