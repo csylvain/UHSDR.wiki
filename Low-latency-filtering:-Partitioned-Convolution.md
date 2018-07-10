@@ -18,7 +18,7 @@ Setup (repeat every time the filter is adjusted):
 --> I have to carefully understand how this is done in wdsp --> half of the impulse response is discarded
 
 Real-time filter process:
-1. accumulate 128 samples 
+1. collect 128 samples 
 2. overlap 50% with previous samples
 3. FFT of those 256 samples
 4. copy FFT result into fftout[buffidx]
@@ -31,8 +31,14 @@ Real-time filter process:
 }
 8. buffidx++
 9. inverse FFT on accum[512]
-10. discard first half and take last 256 samples as output [overlap & save]
+10. discard first half and take last 128 samples as output [overlap & save]
 
+--> for 128 new samples coming in, we have to do the following calculations:
+* one FFT256 (1280 complex multiplies & 1280 complex additions)
+* 6 * 512 * 8 = 24576 multiplications
+* 4 * 512 * 8 = 16384 additions
+* one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
+--> about 27136 multiplications and 18944 additions to be performed in less than 2 milliseconds
 
 
 
