@@ -1,0 +1,20 @@
+## work in progress - conceptual thoughts
+(c) DD4WH, 2018_07_10
+
+A longstanding plan is the modification of the main audio filtering in UHSDR from time domain filtering to Fast Convolution filtering. However, in order to obtain filters steep enough, the FFT size for the FFT-iFFT audio chain has to be at least 2048 or even 4096 (FIR filter impulse response with 1025 / 2049 coefficients). This produces an inherent delay of 170msec @24ksps sample rate, which is unacceptable for CW operators and can also be annoying for operators in other modes. 
+
+A solution to this problem has been highlighted by Warren Pratt in his HAMRADIO 2018 talk at the Software Defined Academy, which is called "Partitioned Convolution" (see also Kulp 1988, Armelloni et al. 2003). In Partitioned Convolution, the filters impulse response is partitioned into separate blocks and so are the convolutions which are performed for the separate blocks and not one big FFT for the whole impulse response.
+
+For UHSDR running on OVI40 with the STM32F7 processor, we would like to implement Fast Convolution filtering with partitioned convolution in order to minimize filter latency while maintaining a high quality filter with steep filter skirts ("brickwall").
+
+* FFT size 128
+* partitioned blocks nfor = 8
+* no. of FIR coefficients 1024 (or 1025 ?)
+* running at 24ksps
+* delay of an 128-point FFT @24ksps -> 5.33msec
+
+
+
+Armenolli et al. (2013): Iplementation of real-time partitioned convolution on a DSP board. - IEEE workshop on Applications of Signal Processing to Audio and Acoustics
+
+Kulp, B.D. (1988): Digital Equalization using Fourier Transform Techniques. -  
