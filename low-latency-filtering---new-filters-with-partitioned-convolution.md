@@ -73,4 +73,6 @@ OR:
 
 Armenolli et al. (2013): Iplementation of real-time partitioned convolution on a DSP board. - IEEE workshop on Applications of Signal Processing to Audio and Acoustics
 
-Kulp, B.D. (1988): Digital Equalization using Fourier Transform Techniques. -  
+Kulp, B.D. (1988): Digital Equalization using Fourier Transform Techniques. - 
+
+Pratt, W. (2018): Open source DSP library wdsp. - https://github.com/g0orx/wdsp/blob/master/firmin.c 
