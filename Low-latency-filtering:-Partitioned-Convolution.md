@@ -64,7 +64,7 @@ Benchmark figures could be:
 
 ### References
 
-Armenolli et al. (2013): Implementation of real-time partitioned convolution on a DSP board. - IEEE workshop on Applications of Signal Processing to Audio and Acoustics [HERE](https://www.researchgate.net/profile/Enrico_Armelloni/publication/4068552_Implementation_of_real-time_partitioned_convolution_on_a_DSP_board/links/09e415093da4c7add1000000/Implementation-of-real-time-partitioned-convolution-on-a-DSP-board.pdf?origin=publication_detail)
+Armenolli et al. (2003): Implementation of real-time partitioned convolution on a DSP board. - IEEE workshop on Applications of Signal Processing to Audio and Acoustics [HERE](https://www.researchgate.net/profile/Enrico_Armelloni/publication/4068552_Implementation_of_real-time_partitioned_convolution_on_a_DSP_board/links/09e415093da4c7add1000000/Implementation-of-real-time-partitioned-convolution-on-a-DSP-board.pdf?origin=publication_detail)
 
 Kulp, B.D. (1988): Digital Equalization using Fourier Transform Techniques. - [HERE](http://www.angelofarina.it/Public/AES-113/Kulp-PrePrint2694.pdf)
 
