@@ -25,6 +25,7 @@ Designed by: Chris, M0NKA<br/>
 Design goal: A mega cheap High Frequency (mcHF) standalone QRP SDR Transceiver<br/>
 General data: MCU: STM32F4xx, RX sens.: -126dBm/300Hz, TX out.power: 5W<br/>
 Mechanical design: up to 0.6 2 PCBs in stack, 0.7 3 PCB stacked<br/>
+Supported version: 0.4 - 0.7; 0.8 uses a two processor design not supported by UHSDR firmware 
 More information: http://www.m0nka.co.uk/<br/>
 Schematics: Published, see link above<br/>
 PCB: Copyrighted by M0NKA, can be bought from M0NKA only<br/>
