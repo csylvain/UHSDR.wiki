@@ -69,3 +69,5 @@ Armenolli et al. (2003): Implementation of real-time partitioned convolution on 
 Kulp, B.D. (1988): Digital Equalization using Fourier Transform Techniques. - [HERE](http://www.angelofarina.it/Public/AES-113/Kulp-PrePrint2694.pdf)
 
 Pratt, W. (2018): Open source DSP library wdsp. - [HERE](https://github.com/g0orx/wdsp/blob/master/firmin.c) 
+
+Wefers, F. & M. Vorländer (2011): Optimal filter partitioning for real-time FIR filtering using uniformly-partitioned FFT-based convolution in the frequency domain. - Proc. of the 14th Conference on Digital Audio Effects (DAFx-11)
