@@ -1,5 +1,10 @@
 There is a number of reason why you should backup your precious configuration data, since it includes all the calibration information but also the display settings. 
 
+The some of the operation and and most configuration data of the UHSDR TRX is stored in a non-volatile memory, and read at startup from the non-volatile memory. During normal shutdown or when the user explicitly saves the configuration, this data is written to the non-volatile memory.
+The UHSDR supports two types of non-volatile memory:
+* **Internal Flash Memory**: That memory is built into the MCU. Every UHSDR TRX has such a flash memory. If only this flash memory is available (no external I2C EEPROM), it will be the primary configuration storage, from/to which the UHSDR firmware reads/writes the configuration at startup/shutdown.
+* **External I2C EEPROM Memory**: If installed (it is optional but recommended) and above the minimal size (32k or larger), this will be automatically the primary configuration storage, from/to which the UHSDR firmware reads/writes the configuration at startup/shutdown. Internal flash becomes in this case secondary storage, where a single configuration can be stored to and restored from. See below for more information on backup/restore.
+
 ## Backup / Restore in Flash Memory
 If you have an suitable EEPROM installed, the firmware can backup its configuration date (settings, calibration) into the MCU flash for later restore in case of problems or when trying out a new firmware.
 
@@ -8,7 +13,9 @@ Backup: This is simple, you go to the Standard menu, run "Backup Config", this w
 Restore:   This is also simple but more dangerous, you go to the Standard menu, run "Restore Config", this will read  the configuration in the Flash area AND THEN OVERWRITES YOUR EXISTING CONFIGURATION. Be careful!
 
 ##  Backup / Restore on External Computer (since 2.9.19)
-DISCLAIMER: This is experimental! Restoring a configuration from other TRX may completely destroy your configuration and make your TRX behave weird. You have been warned.
+DISCLAIMER: This is experimental! Restoring a configuration from other TRX may completely destroy your configuration and make your TRX behave weird. You have been warned. 
+
+These actions will backup and restore the data in the currently active primary configuration storage (either I2C EEPROM or flash, see above).
 
 ### Requirements
  * To use this, you have to install UHSDR 2.9.19 or newer. No earlier firmware will work.
