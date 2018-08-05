@@ -33,6 +33,10 @@ A: Yes, no issues known. However, you miss a lot of cool features such as update
 ###### Q: Can I use UHSDR firmware on mcHF board revision xy?
 A: Yes. There is no mcHF version where you cannot use UHSDR firmware. Because of there are some changes in hardware configurations (0R jumpers...) regarding LCD mode (SPI/parallel) or touchscreen handling maybe you first have to check correct jumper settings otherwise you will get malfunctions. You can find additional information in our [modification page](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications).
 
+###### Q: What is the difference between the full and "small" mcHF Firmware? 
+A: Some mcHF are equipped with STM32F4xx processor which have only 512kb of flash memory. The UHSDR firmware with all available functionality will not fit into this small flash memory. The "small" firmware removes some functions (right now only FreeDV) and will fit into the small flash machines. The small firmware will in all machines (also the ones with larger flash). 
+For machines with the STM32F7xx and STM32H7xx (such as OVI40) only a single firmware exists.
+
 ###### Q: What is the meaning of LEDs when booting?
 A: Boot LED coding is as follows:
 1. LEDs OFF -> bootloader active and starting firmware
