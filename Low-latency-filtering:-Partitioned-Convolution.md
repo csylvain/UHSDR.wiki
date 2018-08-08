@@ -35,25 +35,6 @@ latency = time that is needed for acquisition of the required number of input sa
 
 window used for the calculation of the filter coeffs: Blackman-Harris 4-term, this provides 110dB stopband attenuation (Pratt 2017, pp. 21), more than enough for our purposes.
 
-**One example of a low latency filter with reasonable filter size would be:**
-
-nc = 1024 coefficients, N_blocks = 8, SR = 48ksps, DF = 4, size = 128, FFT_size = 256, latency = 10.7 millisec, max_BW = 5kHz
-
-memory consumption: about 40kbytes
-
-no. of calculations 
-
---> for 128 new samples (128 * I & 128 * Q) coming in, we have to do the following calculations:
-1. one FFT256 (1280 complex multiplies & 1280 complex additions)
-2. 6 * 512 * 8 = 24576 multiplications
-3. 4 * 512 * 8 = 16384 additions
-4. one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
-
---> about 27136 multiplications and 18944 additions to be performed on a 216MHz machine (STM32F7)
-
---> (14 * 27136 + 4 * 18944) / 216000000 = (380000 + 76000) / 216000000 = 2.11ms
-
-for a latency of 10.67ms this is a processor load of 2.11/10.67 = 20%
 
 
 
@@ -82,48 +63,45 @@ accum[FFT_size * 2] = accumulator for the input to the final inverse FFT for eac
 
 
 **Real-time filter process:**
-1. collect 128 samples 
+1. collect I & Q samples (size * I + size * Q) 
 2. overlap 50% with previous samples
-3. FFT of those 256 samples
+3. complex FFT of those size * 4 samples
 4. copy FFT result into fftout[buffidx]
-5. k = buffidx
-4. repeat for j=0; j < 8; i++ 
+5. fill accum buffer with zeroes
+6. k = buffidx
+7. repeat for j=0; j < N_blocks; i++ 
 {
-5. complex-multiply fftout[k] with fmask[j]
-6. accumulate result of complex-multiply in accum[512]
-7. k++
+8. complex-multiply fftout[k] with fmask[j]
+9. accumulate result of complex-multiply in accum[size * 4]
+10. k-- (and wrap-around)
 }
 8. buffidx++
-9. inverse FFT on accum[512]
-10. discard first half and take last 128 samples as output [overlap & save]
-
---> for 128 new samples coming in, we have to do the following calculations:
-* one FFT256 (1280 complex multiplies & 1280 complex additions)
-* 6 * 512 * 8 = 24576 multiplications
-* 4 * 512 * 8 = 16384 additions
-* one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
-
---> about 27136 multiplications and 18944 additions to be performed in less than 2 milliseconds
+9. copy second half of fftin buffer into first half of fftin buffer for next time
+10. inverse FFT of accum[size * 4]
+11. discard first half and take last (128 * I + 128 * Q) samples as output [overlap & save]
 
 
+**One example of a low latency filter with reasonable filter size would be:**
+
+nc = 1024 coefficients, N_blocks = 8, SR = 48ksps, DF = 4, size = 128, FFT_size = 256, latency = 10.7 millisec, max_BW = 5kHz
+
+**memory consumption:** about 40kbytes
+
+**processor load** 
+
+--> for 128 new samples (128 * I & 128 * Q) coming in, we have to do the following calculations:
+1. one FFT256 (1280 complex multiplies & 1280 complex additions)
+2. 6 * 512 * 8 = 24576 multiplications
+3. 4 * 512 * 8 = 16384 additions
+4. one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
+
+--> about 27136 multiplications and 18944 additions to be performed on a 216MHz machine (STM32F7)
+
+--> (14 * 27136 + 4 * 18944) / 216000000 = (380000 + 76000) / 216000000 = 2.11ms
+
+for a latency of 10.67ms this is a processor load of 2.11/10.67 = 20%
 
 
-
-
-Benchmark figures could be:
-
-* FFT size 256
-* partitioned blocks nfor = 4
-* no. of FIR coefficients 1024
-* running at 12ksps
-* highest filter bandwidth 5.5kHz
-* delay of an 256-point FFT @12ksps -> 21msec
-
- --> estimated memory consumption about 35kbytes
-
- --> 6 * 512 * 4 = 12000 mults + 4 * 512 * 4 = 8000 adds + FFTs(2500 mults + 2500 adds) --> about 1.2milliseconds on F7 with 216MHz
-
---> maybe run at 24ksps --> delay 10.67ms, highest filter bandwidth 11kHz, filter needs 12% of overall processing ressources
 
 
 ### References
