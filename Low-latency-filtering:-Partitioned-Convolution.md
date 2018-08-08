@@ -35,9 +35,26 @@ latency = time that is needed for acquisition of the required number of input sa
 
 window used for the calculation of the filter coeffs: Blackman-Harris 4-term, this provides 110dB stopband attenuation (Pratt 2017, pp. 21), more than enough for our purposes.
 
-One example of a low latency filter with reasonable filter size would be:
+**One example of a low latency filter with reasonable filter size would be:**
 
 nc = 1024 coefficients, N_blocks = 8, SR = 48ksps, DF = 4, size = 128, FFT_size = 256, latency = 10.7 millisec, max_BW = 5kHz
+
+memory consumption: about 40kbytes
+
+no. of calculations 
+
+--> for 128 new samples (128 * I & 128 * Q) coming in, we have to do the following calculations:
+1. one FFT256 (1280 complex multiplies & 1280 complex additions)
+2. 6 * 512 * 8 = 24576 multiplications
+3. 4 * 512 * 8 = 16384 additions
+4. one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
+
+--> about 27136 multiplications and 18944 additions to be performed on a 216MHz machine (STM32F7)
+
+--> (14 * 27136 + 4 * 18944) / 216000000 = (380000 + 76000) / 216000000 = 2.11ms
+
+for a latency of 10.67ms this is a processor load of 2.11/10.67 = 20%
+
 
 
 **Variables used**
