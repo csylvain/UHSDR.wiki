@@ -117,4 +117,4 @@ Benchmark figures could be:
 
 **Pratt, W. (2018)**: Open source DSP library wdsp. - [HERE](https://github.com/g0orx/wdsp/blob/master/firmin.c) 
 
-**Wefers, F. & M. Vorländer (2011)**: Optimal filter partitioning for real-time FIR filtering using uniformly-partitioned FFT-based convolution in the frequency domain. - Proc. of the 14th Conference on Digital Audio Effects (DAFx-11) - [HERE]https://pdfs.semanticscholar.org/e43a/79de62e45fa58b6ef462e65606c058b932d0.pdf)
+**Wefers, F. & M. Vorländer (2011)**: Optimal filter partitioning for real-time FIR filtering using uniformly-partitioned FFT-based convolution in the frequency domain. - Proc. of the 14th Conference on Digital Audio Effects (DAFx-11) - [HERE](https://pdfs.semanticscholar.org/e43a/79de62e45fa58b6ef462e65606c058b932d0.pdf)
