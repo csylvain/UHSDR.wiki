@@ -66,6 +66,8 @@ Benchmark figures could be:
 
 Armenolli et al. (2003): Implementation of real-time partitioned convolution on a DSP board. - IEEE workshop on Applications of Signal Processing to Audio and Acoustics [HERE](https://www.researchgate.net/profile/Enrico_Armelloni/publication/4068552_Implementation_of_real-time_partitioned_convolution_on_a_DSP_board/links/09e415093da4c7add1000000/Implementation-of-real-time-partitioned-convolution-on-a-DSP-board.pdf?origin=publication_detail)
 
+Garcia, G. (2003): Optimal filter partition for efficient convolution with short input/output delay. - Audio Engineering Socoety Convention paper 5660, 1-9.[HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.474.8399&rep=rep1&type=pdf)
+
 Kulp, B.D. (1988): Digital Equalization using Fourier Transform Techniques. - [HERE](http://www.angelofarina.it/Public/AES-113/Kulp-PrePrint2694.pdf)
 
 Pratt, W. (2018): Open source DSP library wdsp. - [HERE](https://github.com/g0orx/wdsp/blob/master/firmin.c) 
