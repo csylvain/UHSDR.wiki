@@ -90,10 +90,10 @@ nc = 1024 coefficients, N_blocks = 8, SR = 48ksps, DF = 4, size = 128, FFT_size 
 **processor load** 
 
 --> for 128 new samples (128 * I & 128 * Q) coming in, we have to do the following calculations:
-1. one FFT256 (1280 complex multiplies & 1280 complex additions)
-2. 6 * 512 * 8 = 24576 multiplications
-3. 4 * 512 * 8 = 16384 additions
-4. one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
+* one FFT256 (1280 complex multiplies & 1280 complex additions)
+* 6 * 512 * 8 = 24576 multiplications
+* 4 * 512 * 8 = 16384 additions
+* one inverse FFT256 (1280 complex multiplies & 1280 complex additions)
 
 --> about 27136 multiplications and 18944 additions to be performed on a 216MHz machine (STM32F7)
 
