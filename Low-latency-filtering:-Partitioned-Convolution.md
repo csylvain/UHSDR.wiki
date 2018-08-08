@@ -33,6 +33,8 @@ N_blocks =  the impulse response for the FIR filter with nc coeffs is partitione
 
 latency = time that is needed for acquisition of the required number of input samples (size). latency = (size * DF) / SR 
 
+window used for the calculation of the filter coeffs: Blackman-Harris 4-term, this provides 110dB stopband attenuation (Pratt 2017, pp. 21), more than enough for our purposes.
+
 
 **Variables used**
 
@@ -52,9 +54,9 @@ accum[FFT_size * 2] = accumulator for the input to the final inverse FFT for eac
 1. calculate the complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term) --> results in nc * 2 coefficients
 2. partition nc * 2 coefficients into Nblocks blocks of size * 2 coeffs
 3. fill first half of maskgen buffer [total size = size * 4] with size * 2 zeros 
-3. put size * 2 coefficients of each block into second half of maskgen buffer [which has the total size: size * 4]
-3. Calculate a complex FFT of size FFT_size (= size * 2) of each block [gives size * 4 output values]
-4. store FFT results in fmask[N_blocks][FFT_size * 2]
+4. put size * 2 coefficients of each block into second half of maskgen buffer [which has the total size: size * 4]
+5. Calculate a complex FFT of size FFT_size (= size * 2) of each block [gives size * 4 output values]
+6. store FFT results in fmask[N_blocks][FFT_size * 2]
 
 
 **Real-time filter process:**
@@ -109,6 +111,8 @@ Benchmark figures could be:
 **Garcia, G. (2003)**: Optimal filter partition for efficient convolution with short input/output delay. - Audio Engineering Socoety Convention paper 5660, 1-9.[HERE](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.474.8399&rep=rep1&type=pdf)
 
 **Kulp, B.D. (1988)**: Digital Equalization using Fourier Transform Techniques. - [HERE](http://www.angelofarina.it/Public/AES-113/Kulp-PrePrint2694.pdf)
+
+**Pratt, W. (2017):** WDSP guide. - [HERE](https://github.com/TAPR/OpenHPSDR-wdsp/blob/master/WDSP%20Guide.pdf)  
 
 **Pratt, W. (2018)**: Open source DSP library wdsp. - [HERE](https://github.com/g0orx/wdsp/blob/master/firmin.c) 
 
