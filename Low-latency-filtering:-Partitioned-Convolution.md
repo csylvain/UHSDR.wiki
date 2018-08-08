@@ -1,18 +1,34 @@
 ## work in progress - conceptual thoughts
 ### Text and figures © DD4WH, under GNU GPLv3
 
-A longstanding plan is the modification of the main audio filtering in UHSDR from time domain filtering to Fast Convolution filtering. However, in order to obtain filters steep enough, the FFT size for the FFT-iFFT audio chain has to be at least 2048 or even 4096 (FIR filter impulse response with 1025 / 2049 coefficients). This produces an inherent delay of 170msec @24ksps sample rate, which is unacceptable for CW operators and can also be annoying for operators in other modes. 
+A longstanding plan is the modification of the main audio filtering in UHSDR from time domain filtering to Fast Convolution filtering. However, in order to obtain filters steep enough, the FFT size for the FFT-iFFT audio chain has to be at least 2048 or even 4096 (FIR filter impulse response with 1025 / 2049 coefficients; however, by using decimation this could be reduced). This produces an inherent delay of 170msec @24ksps sample rate, which is unacceptable for CW operators and can also be annoying for operators in other modes. 
 
 A solution to this problem has been highlighted by Warren Pratt in his HAMRADIO 2018 talk at the Software Defined Academy, which is called "Partitioned Convolution" (see also Kulp 1988, Armelloni et al. 2003). In Partitioned Convolution, the filters impulse response is partitioned into separate blocks and so are the convolutions which are performed for the separate blocks and not one big FFT for the whole impulse response.
 
 For UHSDR running on OVI40 with the STM32F7 processor, we would like to implement Fast Convolution filtering with partitioned convolution in order to minimize filter latency while maintaining a high quality filter with steep filter skirts ("brickwall").
 
+Partitioned Convolution has been used extensively in the past ten years to enable very large FIR filter lengths with acceptable "real time" latency. However, this imposes a very large processor load. Garcia (2003) gives some hints and formulae to calculate MCU load for different partition schemes. 
+
+We will use multiple block convolution with uniform partition using a frequency domain delay line (FDL), sometimes also called Single-FDL Convolution (Garcia 2003). This is a quite efficient scheme, because for each block of input samples, only one FFT and one inverse FFT is needed to perform instead of one inverse FFT per partitioned block.
+
+ 
+
 [the following is just notes taken from understanding wdsp, firmin.c, "Standalone Partitioned overlap-save bandpass", Pratt 2018]
+
+SR = sample rate
+DF = decimation factor
+size = no. of input and output samples processed at one time
+FFT_size = size of the FFT and inverse FFT used [FFT_size = 2 * size, because we use 50% overlap]
+nc = no. of filter coefficients for the complex FIR bandpass filter
+max_BW = maximum bandwidth useable for the filter [dependent on the sample rate and the decimation factor, --> Nyquist!]
+N_blocks =  the impulse response for the FIR filter with nc coeffs is partitioned into N_blocks blocks
+latency = time that is needed for acquisition of the required number of input samples (size). latency = (size * DF) / SR 
+
 
 Setup (repeat every time the filter is adjusted):
 
-1. calculate 2048 complex FIR filter coefficients (= impulse response) with windowing (Kaiser or Blackman-Harris 4-term)
-2. partition coefficients into 8 blocks of 256 coeffs
+1. calculate the complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term)
+2. partition coefficients into Nblocks blocks of nc coeffs
 3. Calculate an FFT256 of one block
 4. store FFT results in fmask[8][512]
 --> I have to carefully understand how this is done in wdsp --> half of the impulse response is discarded
