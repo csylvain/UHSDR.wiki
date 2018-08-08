@@ -34,12 +34,27 @@ N_blocks =  the impulse response for the FIR filter with nc coeffs is partitione
 latency = time that is needed for acquisition of the required number of input samples (size). latency = (size * DF) / SR 
 
 
+**Variables used**
+
+maskgen[FFT_size * 2] = holds the coefficients for each block of the impulse response prior to the FFT
+
+fmask[N_blocks][FFT_size * 2] = holds the results of the FFTs of the blocks of the impulse response, used for the complex multiplication in the frequency domain
+
+fftin[FFT_size * 2] = input buffer for the main real time FFT
+
+fftout[N_blocks][FFT_size * 2] = ouput buffer for the FFT results, they need to be stored for each block in order to be used in subsequent rounds
+
+accum[FFT_size * 2] = accumulator for the input to the final inverse FFT for each round
+
+
 **Setup (repeat every time the filter is adjusted):**
 
-1. calculate the nc complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term)
-2. partition coefficients into Nblocks blocks of nc/N_blocks coeffs
-3. Calculate a complex FFT256 of each block [gives 512 output values]
-4. store FFT results in fmask[8][512]
+1. calculate the complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term) --> results in nc * 2 coefficients
+2. partition nc * 2 coefficients into Nblocks blocks of size * 2 coeffs
+3. fill first half of maskgen buffer [total size = size * 4] with size * 2 zeros 
+3. put size * 2 coefficients of each block into second half of maskgen buffer [which has the total size: size * 4]
+3. Calculate a complex FFT of size FFT_size (= size * 2) of each block [gives size * 4 output values]
+4. store FFT results in fmask[N_blocks][FFT_size * 2]
 
 
 **Real-time filter process:**
