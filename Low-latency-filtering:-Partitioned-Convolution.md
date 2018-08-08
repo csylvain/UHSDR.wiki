@@ -54,9 +54,10 @@ accum[FFT_size * 2] = accumulator for the input to the final inverse FFT for eac
 1. calculate the complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term) --> results in nc * 2 coefficients
 2. partition nc * 2 coefficients into Nblocks blocks of size * 2 coeffs
 3. fill first half of maskgen buffer [total size = size * 4] with size * 2 zeros 
-4. put size * 2 coefficients of each block into second half of maskgen buffer [which has the total size: size * 4]
-5. Calculate a complex FFT of size FFT_size (= size * 2) of each block [gives size * 4 output values]
+4. put size * 2 coefficients of one block into second half of maskgen buffer [which has the total size: size * 4]
+5. Calculate a complex FFT of size FFT_size (= size * 2) of this block [gives size * 4 output values]
 6. store FFT results in fmask[N_blocks][FFT_size * 2]
+7. continue with 3. until the whole impulse response has been processed
 
 
 **Real-time filter process:**
