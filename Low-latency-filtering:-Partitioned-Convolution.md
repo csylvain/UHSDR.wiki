@@ -15,13 +15,22 @@ We will use multiple block convolution with uniform partition using a frequency 
 
 [the following is just notes taken from understanding wdsp, firmin.c, "Standalone Partitioned overlap-save bandpass", Pratt 2018]
 
+**abbreviations**
+
 SR = sample rate
+
 DF = decimation factor
+
 size = no. of input and output samples processed at one time
+
 FFT_size = size of the FFT and inverse FFT used [FFT_size = 2 * size, because we use 50% overlap]
+
 nc = no. of filter coefficients for the complex FIR bandpass filter
+
 max_BW = maximum bandwidth useable for the filter [dependent on the sample rate and the decimation factor, --> Nyquist!]
+
 N_blocks =  the impulse response for the FIR filter with nc coeffs is partitioned into N_blocks blocks
+
 latency = time that is needed for acquisition of the required number of input samples (size). latency = (size * DF) / SR 
 
 
