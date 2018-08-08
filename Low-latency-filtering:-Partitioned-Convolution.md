@@ -34,15 +34,15 @@ N_blocks =  the impulse response for the FIR filter with nc coeffs is partitione
 latency = time that is needed for acquisition of the required number of input samples (size). latency = (size * DF) / SR 
 
 
-Setup (repeat every time the filter is adjusted):
+**Setup (repeat every time the filter is adjusted):**
 
-1. calculate the complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term)
-2. partition coefficients into Nblocks blocks of nc coeffs
-3. Calculate an FFT256 of one block
+1. calculate the nc complex FIR filter coefficients (= impulse response) with windowing (Blackman-Harris 4-term)
+2. partition coefficients into Nblocks blocks of nc/N_blocks coeffs
+3. Calculate a complex FFT256 of each block [gives 512 output values]
 4. store FFT results in fmask[8][512]
---> I have to carefully understand how this is done in wdsp --> half of the impulse response is discarded
 
-Real-time filter process:
+
+**Real-time filter process:**
 1. collect 128 samples 
 2. overlap 50% with previous samples
 3. FFT of those 256 samples
