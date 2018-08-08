@@ -35,6 +35,10 @@ latency = time that is needed for acquisition of the required number of input sa
 
 window used for the calculation of the filter coeffs: Blackman-Harris 4-term, this provides 110dB stopband attenuation (Pratt 2017, pp. 21), more than enough for our purposes.
 
+One example of a low latency filter with reasonable filter size would be:
+
+nc = 1024 coefficients, N_blocks = 8, SR = 48ksps, DF = 4, size = 128, FFT_size = 256, latency = 10.7 millisec, max_BW = 5kHz
+
 
 **Variables used**
 
