@@ -20,7 +20,7 @@ You need a 100pin LQFP variant (the name is followed by T6, e.g. STM32F407VET6 ,
 |STM32F437VG|1024|256|Good|
 |STM32F437VI|2048|256|Best, most flash and ram|
 |STM32F439VG|1024|256|Good|
-|STM32F439VI|2024|256|Best, most flash and ram|
+|STM32F439VI|2048|256|Best, most flash and ram|
 
 
  
