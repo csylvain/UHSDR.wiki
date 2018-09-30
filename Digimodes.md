@@ -53,7 +53,7 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 ### RTTY TX (Experimental)
 
 #### Using CW Keyer Input
- * Switch CW Keyer Mode (CW menu) to Iambic or Ultimate
+ * Switch CW Keyer Mode (CW menu) to "Iambic" or "Ultimate". Please note, an external Iambic or Ultimate keyer connected via the CW Keyer Mode "Straight" **does not** work.  
  * Set CW TX RX delay (CW menu) high enough so that RTTY keeps transmitting between your morse letters
  * As soon as you start using the keyer, your decoded morse code will be sent out as RTTY (or idle RTTY is sent)
 
