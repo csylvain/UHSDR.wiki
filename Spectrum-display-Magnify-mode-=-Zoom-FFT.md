@@ -1,4 +1,4 @@
-Menu Display --> Spectrum Magnify [adjust to the desired magnification] OR
+Menu Touchscreen via Menu --> Spectrum Magnify [adjust to the desired magnification] OR
 
 Menu Display --> Spectrum Size [Normal] --> leave Menu and then touch until you reach the desired magnification level
 
