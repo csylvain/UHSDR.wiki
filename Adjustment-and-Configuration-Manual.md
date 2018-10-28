@@ -80,6 +80,7 @@ All power levels below 5W are derived from the 5W settings, thus it is important
 1. Press F5 - "Tune".  
 1. Make sure you see "5W" as power indication in the blue "TX power" box. If not, see step 3.
 1. Set gain to achieve 5W of output power.
+1. If the output power is already near or over 5W with the current "5W PWR adjust" setting near its minimum, enable the "Reduce power on low bands" option (for frequencies < 8MHz) or "Reduce power on high bands" (>8 MHz) and try again. Note that after changing these options, the adjustments for all affected bands will need to be updated.
 1. Press F5 - "Tune" again.
 
 #### TX: Adjustment For Maximum RF Power
