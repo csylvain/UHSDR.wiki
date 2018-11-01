@@ -83,8 +83,11 @@ The original FT817 commands have been extended to support additional functionali
 ## Installation on  Windows XP - 8.1
 In order to use the virtual serial port, Windows needs a driver for this interface. In fact, it needs only the information which driver to use. [Windows driver download](https://kiss.flyduino.net/download/stm32-virtual-com-drivers-64bit-pc/).
 ### Windows Vista to Windows 8.1
-  * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need. Look for the file stmcdc.inf in the win7 (for Vista/Win7) or win8 directory (for Windows 8 and 8.1) in the place where you unpacked the driver installation files.  
-  * Modify this file before (!) running the installer by replacing the respective part of the file with the following lines 
+  * Run the ST Virtual Com Port (VCP) driver installer. This will provide you with everything you need.  
+    The installer will install the driver's files in `C:\Program Files (x86)\STMicroelectronics\Software\Virtual comport driver` or `C:\Program Files\STMicroelectronics\Software\Virtual comport driver`. 
+  * Copy the contents of this directory to a place where you have write access to. Go there.
+  * Look for the file stmcdc.inf in the win7 (for Vista/Win7) or win8 directory (for Windows 8 and 8.1).
+  * Modify this file by replacing the respective part of the file with the following lines 
 ```
 [DeviceList.NT]
 %DESCRIPTION%=DriverInstall,USB\VID_0483&PID_5732&MI_00
@@ -93,7 +96,7 @@ In order to use the virtual serial port, Windows needs a driver for this interfa
 %DESCRIPTION%=DriverInstall,USB\VID_0483&PID_5732&MI_00
 ```
 
-  * Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are done.
+  * Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are done. You will most likely be asked for administrator rights, that is fine.
 
 ### Windows XP
 You need Win XP SP3 or have to find usbser.sys. Then follow the instructions above (worked for some) or point the device directly to the usbser.sys file (worked for others). 
