@@ -96,7 +96,7 @@ In order to use the virtual serial port, Windows needs a driver for this interfa
 %DESCRIPTION%=DriverInstall,USB\VID_0483&PID_5732&MI_00
 ```
 
-  * Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are done. You will most likely be asked for administrator rights, that is fine.
+  * Run `dpinst_amd64.exe` or `dpinst_x86.exe` in the same directory and you are done. You will most likely be asked for administrator rights, that is fine. If you have Windows 8 64 bit, you will need to follow the instructions for disabling signed drivers given below.
 
 ### Windows XP
 You need Win XP SP3 or have to find usbser.sys. Then follow the instructions above (worked for some) or point the device directly to the usbser.sys file (worked for others). 
