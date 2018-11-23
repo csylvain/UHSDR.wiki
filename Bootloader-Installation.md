@@ -8,11 +8,10 @@ Since the documents may change over time and with different version of the bootl
    * your bootloader can be  used to update itself using the DFU method (!): see [here](https://github.com/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_install.pdf).
 
 3) You see a version number which is 3 numbers separate by dots: x.x.x and is lower than 2.3.3
-    * you need to use the P6 jumper method (i.e. you need to open your TRX): see [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md) 
+devel/mchf-eclipse/useful_manuals/bootloader_doc.md) 
 4) You see M0NKA 0.0.0.9 or 0.0.0.14
-    * you need to use the P6 jumper method (i.e. you need to open your TRX): see [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
 5) You see "Unknown"  
-    * you need to use the P6 jumper method (i.e. you need to open your TRX): see [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
+    * you need to use the P6 jumper method (i.e. you need to open your TRX): see [here](/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
 
 ## First Time Bootloader Installation / Bootloader Upgrade from Older UHSDR Bootloaders (older than version 2.2.3) - P6-Jumper Method
 
@@ -23,7 +22,7 @@ Info: The instructions in general also apply to mcHf 0.7 hardware. But since the
 
 ## Bootloader Usage for Bootloader/Firmware Upgrades (after first time installation)
 
-The master document for using the current bootloader to install/upgrade firmware or upgrade the bootloader itself is [here](/df8oe/UHSDR/raw/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
+The master document for using the current bootloader to install/upgrade firmware or upgrade the bootloader itself is [here](/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
 
 ## More on Firmware Installation/Upgrades
 See the [Firmware-Upgrades page](Firmware-Upgrades)
