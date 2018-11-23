@@ -9,9 +9,9 @@ Since the documents may change over time and with different version of the bootl
 
 3) You see a version number which is 3 numbers separate by dots: x.x.x and is lower than 2.3.3
 devel/mchf-eclipse/useful_manuals/bootloader_doc.md) 
-4) You see M0NKA 0.0.0.9 or 0.0.0.14
-5) You see "Unknown"  
-    * you need to use the P6 jumper method (i.e. you need to open your TRX): see [here](/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md)
+4) Or you see M0NKA 0.0.0.9 or 0.0.0.14
+5) Or you see "Unknown"  
+    * you need to use the P6 jumper method (i.e. you need to open your TRX): see [here](https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md#firmware-and-bootloader-upgrade-procedures-using-a-usb-cable-and-dfu-upgrade)
 
 ## First Time Bootloader Installation / Bootloader Upgrade from Older UHSDR Bootloaders (older than version 2.2.3) - P6-Jumper Method
 
