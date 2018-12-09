@@ -69,30 +69,9 @@ Download the most recent installer and run it, leaving all settings to the defau
 MinGW provides a Unix emulation, we simply install all the nice Unix tools and can run a Makefile build.
 
 - Install MinGW  
-- Install gcc-arm  
-- Optional but recommended: install git, git-shell etc.  
-
-You will have to make modifications to the Makefile in order to tell make where the tools  are installed:
-
-- edit mcHF Makefile like this:  
-```
-#PREFIX = /usr  
-PREFIX = „path to gccarm“ (like c:/programs/gccarm)  
-```  
-and  
-```
-clean:  
-#    $(RM) $(call FixPath,$(OBJS))  
-#    $(RM) $(call FixPath,$(LPRJ).elf)  
-#    $(RM) $(call FixPath,$(PRJ).bin)  
-#    $(RM) $(call FixPath,$(LPRJ).map)  
-#    $(RM) $(call FixPath,*~)  
-$(RM) $(OBJS)  
-$(RM) $(LPRJ).elf  
-$(RM) $(PRJ).bin  
-$(RM) $(LPRJ).map  
-$(RM) *~  
-```  
+- Install gcc-arm (but preferrably you should use the Windows GCC downloaded from the website above)
+- Install git  
+- Optional but recommended: git-shell etc.  
 
 After that it performs the same way as on Linux.  
 
@@ -144,7 +123,7 @@ Do not forget to install the packs for the STM32F4 processor (or STM32F7 if you 
 If you upgrade your Eclipse installation during upgrade you will get a box which points to a new/different workspace folder. It is mandatory to choose a new workspace like it is proposed! Later you have to import UHSDR project again and all will work fine. If you use workspace which was created by a former Eclipse version you will run into trouble.
 
 
-#### EmBitz IDE
+#### EmBitz IDE (in search of a maintainer, builds may not work)
 
 See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
 
