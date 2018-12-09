@@ -6,7 +6,8 @@ Do Not add the path to the environment of anything - This from GNU MCU Eclipse.
 I have Windows 10 X64 This is the instructions: for X64 download the X64 software. That is x64 for Java and all other modules.
 
 ### DON’T Get Eclipse - It is bundled with the GNU MCU Eclipse package!!!!!!
- 
+
+### What to download and install 
 * Get the latest Java:
 https://www.java.com/en/download/win10.jsp
 Install and test.
@@ -48,7 +49,7 @@ From Here:
 https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
 expand the zip to the ROOT of your drive (or within a folder path) with a rather short length. Expand may break during expansion with Filename too long if you try to expand in a folder with a too long name.
 
-### Setting up the workspace 
+## Setting up everything in Eclipse 
 Double click C:\eclispe\eclispe.exe and leave it alone for a few minutes then:
 Help/Check for Updates and install any updates then go to
 Window/Preferences/MCU/Global Arm Toolchains Paths
@@ -72,7 +73,7 @@ Global QEMU Path
 Executable: qemu-system-gnuarmeclipse.exe
 C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin
  
-Global SEGGER J-Link Path
+Global SEGGER J-Link Path (only if using a J-Link compatible debugger)
 C:/Program Files (x86)/SEGGER/JLink_V620a/
  
 The Workspace setting override Global - Leave blank
