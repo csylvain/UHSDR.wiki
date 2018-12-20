@@ -82,13 +82,13 @@ The amplitude of I and Q can thus be calibrated by simply adjusting gains in I &
 
 ### How does the algorithm calculate the correction factors g and p ?
 
-The algorithm takes a block of I and Q input samples and calculates three estimators:
+The algorithm takes a block of I and Q input samples [N = no of samples] and calculates three estimators:
 
-teta1 = sum of all the signs (+1 or -1) of the I squared (I * I)
+teta1 = sum of [I * sign (+1 or -1) of I] / N 
 
-teta2 = sum of all the signs (+1 or -1) of the product I * Q
+teta2 = sum of [Q * sign (+1 or -1) of I] / N
 
-teta3 = sum of all the signs (+1 or -1) of the Q squared (Q * Q)
+teta3 = sum of [Q * sign (+1 or -1) of Q] / N
 
 The results fo the three estimators are then lowpass-filtered with an exponential averager (1st order lowpass filter) to smooth their response:
 
