@@ -78,10 +78,9 @@ g = gain (amplitude) correction factor
 
 p = phase correction factor [cos (p) for the I path and sin(p) for the Q path]
 
-The amplitude of I and Q can thus be calibrated by simply adjusting gains in I & Q [or simpler just I]. Phase calibration is just as simple: A small amount of the I signal can be mixed into the Q channel and vice versa (audio_in_I, 1). This is equivalent to a slight phase shift of the signals (because the amplitude of a wave of different phase added to another
-wave determines the phase of the resulting wave).
+The amplitude of I and Q can thus be calibrated by simply adjusting gains in I & Q [or simpler just I]. Phase calibration is just as simple: A small amount of the I signal can be mixed into the Q channel and vice versa. This is equivalent to a slight phase shift of the signals (because the amplitude of a wave of different phase added to another wave determines the phase of the resulting wave).
 
-# How does the algorithm calculate the correction factors g and p ?
+### How does the algorithm calculate the correction factors g and p ?
 
 The algorithm takes a block of I and Q input samples and calculates three estimators:
 
@@ -101,9 +100,41 @@ c1 = teta1 / teta2
 
 c2 = sqrt ( (teta3 * teta3 - teta1 * teta1) / (teta2 * teta2) )
 
+### Twinpeaks
 
+"Twinpeaks" occur in the spectrum display, if the mirror frequency and the RX frequency are accidentally of equal amplitude. This is caused occasionally by a hardware failure in many brands of audio codecs. The ADC in the codec samples the I & Q channels in this order: I, Q, I, Q, I, Q, I, Q . . . . If there is a shift of only one sample at the startup of the hardware codec [this hardware bug ONLY occurs at the startup, NEVER during operation], the order of the samples is: I, I, Q, I, Q, I, Q, I, Q . . . This leads to an erroneous phase difference between I and Q, which is no longer 90 degrees, thus the mirror rejection cannot work any more.
 
-The C code for this correction can be found in audio_driver.c in the UHSDR firmware github. 
+How can we detect this arbitrarily occuring hardware bug?
 
-The algorithm takes 
+Just use the output of the I & Q correction algorithm explained above and calculate the phase shift error between I and Q (the deviation of the phase difference between I and Q from the desired 90 degrees):
+
+phase error = arcsin (teta1 / teta3)
+
+DONE!
+
+Now we have to smooth this in order to give a reliable indication of the occurence / non-occurence of the twinpeak syndrome. If we have detected it, we just restart the codec and hope that the phase error is gone!
+
+However, if you have no antenna connected, if you disabled "auto-IQ correction" in the menu, if your TRX has problems with its power supply, if you have mods that influence the quick startup, the detection routine does not work reliably and gives an indication of "failed" --> meaning the detection of twinpeaks . . .
+
+In our experience, this is in 99% of the cases NOT a real twinpeak issue, but an indication of something else.
+
+So, if you see "failed" in the menu, do the following:
+
+* read the Mosely & Slump (2006) paper
+
+* try to understand what I & Q are, how they work to suppress the mirror frequencies
+
+* try to understand how the manual IQ correction works
+
+* try to understand how the automatic IQ correction work
+
+* make sure you have the automatic IQ correction activated
+
+* try to understand what a "twinpeak" is
+ 
+* be really sure that you have no twinpeak --> refer to the first part of this page for this purpose
+
+--> Well done!
+  
+If you are interested in how we implemented this, the C code for this automatic IQ correction can be found in audio_driver.c in the UHSDR firmware github. 
 
