@@ -70,7 +70,7 @@ The automatic I & Q correction uses the algorithm by Moseley & Slump (2006):
 
 http://doc.utwente.nl/66726/1/moseley.pdf
 
-If you really want to understand the algorithm, make sure you read that article and take your time to at least understand the general principle (probably you do not need to understand all the formula, but you have to understand ALL the figures and the general principle).
+_**If you really want to understand the algorithm, make sure you read that article and take your time to at least understand the general principle**_ (probably you do not need to understand all the formula, but you have to understand ALL the figures and the general principle).
 
 The aim is to compensate the phase and amplitude differences in the I & Q path by applying a 
 
