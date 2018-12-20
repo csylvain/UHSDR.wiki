@@ -64,7 +64,7 @@ Remember:
 1.) the amplitudes of I and Q have to be equal
 2.) the phase shift between I and Q has to be exactly 90 degrees
 
-Your hardware cannot do that in an exact way, so this is where the software helps to achieve this.
+No hardware in this world can do that in an exact way, so this is where the software helps to achieve this.
 
 The automatic I & Q correction uses the algorithm by Moseley & Slump (2006):
 
@@ -78,7 +78,9 @@ g = gain (amplitude) correction factor
 
 p = phase correction factor [cos (p) for the I path and sin(p) for the Q path]
 
-The amplitude of I and Q can thus be calibrated by simply adjusting gains in I & Q [or simpler just I]. Phase calibration is just as simple: A small amount of the I signal can be mixed into the Q channel and vice versa. This is equivalent to a slight phase shift of the signals (because the amplitude of a wave of different phase added to another wave determines the phase of the resulting wave).
+The _**amplitude **_of I and Q can be calibrated by simply adjusting gains in I & Q [or simpler just I]. 
+
+_**Phase calibration**_ is just as simple: A small amount of the I signal can be mixed into the Q channel and vice versa. This is equivalent to a slight phase shift of the signals (because the amplitude of a wave of different phase added to another wave determines the phase of the resulting wave).
 
 ### How does the algorithm calculate the correction factors g and p ?
 
@@ -102,19 +104,21 @@ c2 = sqrt ( (teta3 * teta3 - teta1 * teta1) / (teta2 * teta2) )
 
 ### Twinpeaks
 
-"Twinpeaks" occur in the spectrum display, if the mirror frequency and the RX frequency are accidentally of equal amplitude. This is caused occasionally by a hardware failure in many brands of audio codecs. The ADC in the codec samples the I & Q channels in this order: I, Q, I, Q, I, Q, I, Q . . . . If there is a shift of only one sample at the startup of the hardware codec [this hardware bug ONLY occurs at the startup, NEVER during operation], the order of the samples is: I, I, Q, I, Q, I, Q, I, Q . . . This leads to an erroneous phase difference between I and Q, which is no longer 90 degrees, thus the mirror rejection cannot work any more.
+"Twinpeaks" occur in the spectrum display and indicate that the mirror frequency and the RX frequency are accidentally of equal amplitude. This is caused by a hardware failure in many brands of audio codecs and it occurs arbitrarily without the possibility of predicting when. The ADC in the codec normalley samples the I & Q channels in this order: I, Q, I, Q, I, Q, I, Q . . . . If there is an accidental shift of only one sample at the startup of the hardware codec [this hardware bug ONLY occurs at the startup, NEVER during operation], the order of the samples is: I, I, Q, I, Q, I, Q, I, Q . . . This leads to an erroneous phase difference between I and Q, which is no longer 90 degrees, thus the mirror rejection cannot work any more.
 
 How can we detect this arbitrarily occuring hardware bug?
 
-Just use the output of the I & Q correction algorithm explained above and calculate the phase shift error between I and Q (the deviation of the phase difference between I and Q from the desired 90 degrees):
+* look at the spectrum display!!! This is the fastest and most reliable way OR
+
+* Just use the output of the I & Q correction algorithm explained above and calculate the phase shift error between I and Q (the deviation of the phase difference between I and Q from the desired 90 degrees):
 
 phase error = arcsin (teta1 / teta3)
 
-DONE!
+If this phase error is larger than one or two degrees, you have a severe hardware problem OR the codec needs to be restarted!
 
 Now we have to smooth this in order to give a reliable indication of the occurence / non-occurence of the twinpeak syndrome. If we have detected it, we just restart the codec and hope that the phase error is gone!
 
-However, if you have no antenna connected, if you disabled "auto-IQ correction" in the menu, if your TRX has problems with its power supply, if you have mods that influence the quick startup, the detection routine does not work reliably and gives an indication of "failed" --> meaning the detection of twinpeaks . . .
+However, if you have no antenna connected, or if you disabled "auto-IQ correction" in the menu, or if your TRX has problems with its power supply, or if you have mods that influence the quick startup, then the detection routine does not work reliably and gives an indication of "failed" --> meaning the detection of twinpeaks . . .
 
 In our experience, this is in 99% of the cases NOT a real twinpeak issue, but an indication of something else.
 
