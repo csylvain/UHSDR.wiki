@@ -1,4 +1,6 @@
 ### Text and figures © DD4WH, under GNU GPLv3
+
+## 1. Understanding where the mirror frequencies are
 Sometimes understanding where the rejected mirror frequencies are located can be slightly confusing. I want to try to shed light on how and where to find the mirror frequencies which are normally strongly rejected (up to 65dB) by the automatic or manual IQ amplitude and phase correction.
 
 First, in order to see the mirror frequencies, you have to switch off Auto IQ correction in the menu and you have to strongly adjust the manual IQ amplitude and phase correction to wrong values (very high or very low values). For being able to do this, go to the 80m band. After setting these values to wrong values, you can choose any band to do further experiments.
@@ -55,3 +57,53 @@ Have fun with experimenting!
 
 
 [Figure where the three signals can be seen: Signal = F(rx), CF = F(lo), Image = F(mirror)](http://www.wb5rvz.com/sdr/RXTX_V6_3/image_rejection_hints.htm)
+
+## 2. Understanding I & Q phase and amplitude correction [also treats the "twinpeaks" syndrome]
+Remember: 
+
+1.) the amplitudes of I and Q have to be equal
+2.) the phase shift between I and Q has to be exactly 90 degrees
+
+Your hardware cannot do that in an exact way, so this is where the software helps to achieve this.
+
+The automatic I & Q correction uses the algorithm by Moseley & Slump (2006):
+
+http://doc.utwente.nl/66726/1/moseley.pdf
+
+If you really want to understand the algorithm, make sure you read that article and take your time to at least understand the general principle (probably you do not need to understand all the formula, but you have to understand ALL the figures and the general principle).
+
+The aim is to compensate the phase and amplitude differences in the I & Q path by applying a 
+
+g = gain (amplitude) correction factor
+
+p = phase correction factor [cos (p) for the I path and sin(p) for the Q path]
+
+
+
+
+# How does the algorithm calculate the correction factors g and p ?
+
+The algorithm takes a block of I and Q input samples and calculates three estimators:
+
+teta1 = sum of all the signs (+1 or -1) of the I squared (I * I)
+
+teta2 = sum of all the signs (+1 or -1) of the product I * Q
+
+teta3 = sum of all the signs (+1 or -1) of the Q squared (Q * Q)
+
+The results fo the three estimators are then lowpass-filtered with an exponential averager (1st order lowpass filter) to smooth their response:
+
+eg. teta3 = 0.003 * teta3_new + 0.997 * teta3_old
+
+After this lowpass, the three tetas are used to caculate the compensator coefficients c1 and c2:
+
+c1 = teta1 / teta2
+
+c2 = sqrt ( (teta3 * teta3 - teta1 * teta1) / (teta2 * teta2) )
+
+
+
+The C code for this correction can be found in audio_driver.c in the UHSDR firmware github. 
+
+The algorithm takes 
+
