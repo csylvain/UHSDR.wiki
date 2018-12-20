@@ -106,17 +106,17 @@ c2 = sqrt ( (teta3 * teta3 - teta1 * teta1) / (teta2 * teta2) )
 
 "Twinpeaks" occur in the spectrum display and indicate that the mirror frequency and the RX frequency are accidentally of equal amplitude. This is caused by a wrong hardware conception in many brands of audio codecs and it occurs arbitrarily without the possibility of predicting when [and without the possibility to buy another codec IC, because ALL ICs of the same codec brand have this failure]. 
 
-I & Q are sampled by two ADCs, they sample in this time order:
+I & Q are sampled separately and synchroneously by two ADCs, they sample in this time order:
 
-I[1],   I[2],   I[3] . . . 
+ADC1:  I[1],   I[2],   I[3] . . . 
 
-Q[1], Q[2], Q[3] . . .
+ADC2:  Q[1], Q[2], Q[3] . . .
 
 If there is an accidental shift of only one sample at the startup of the hardware codec [this hardware bug ONLY occurs at the startup, NEVER during operation], the order of the samples is:
 
-none,   I[1],   I[2],   I[3] . . . 
+ADC1:  none,   I[1],   I[2],   I[3] . . . 
 
-Q[1], Q[2], Q[3], Q[4] . . . 
+ADC2:  Q[1], Q[2], Q[3], Q[4] . . . 
 
 This leads to an erroneous phase difference between I and Q, which is no longer 90 degrees, thus the mirror rejection cannot work any more.
 
