@@ -109,11 +109,13 @@ c2 = sqrt ( (teta3 * teta3 - teta1 * teta1) / (teta2 * teta2) )
 I & Q are sampled by two ADCs, they sample in this time order:
 
 I[1], I[2], I[3] . . . 
+
 Q[1], Q[2], Q[3] . . .
 
 If there is an accidental shift of only one sample at the startup of the hardware codec [this hardware bug ONLY occurs at the startup, NEVER during operation], the order of the samples is:
 
--   , I[1], I[2], I[3] . . . 
+none, I[1], I[2], I[3] . . . 
+
 Q[1], Q[2], Q[3], Q[4] . . . 
 
 This leads to an erroneous phase difference between I and Q, which is no longer 90 degrees, thus the mirror rejection cannot work any more.
