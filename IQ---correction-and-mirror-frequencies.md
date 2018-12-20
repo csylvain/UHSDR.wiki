@@ -84,9 +84,9 @@ The amplitude of I and Q can thus be calibrated by simply adjusting gains in I &
 
 The algorithm takes a block of I and Q input samples [N = no of samples] and calculates three estimators:
 
-teta1 = sum of [I * sign (+1 or -1) of I] / N 
+teta1 = sum of [Q * sign (+1 or -1) of I] / N 
 
-teta2 = sum of [Q * sign (+1 or -1) of I] / N
+teta2 = sum of [I * sign (+1 or -1) of I] / N
 
 teta3 = sum of [Q * sign (+1 or -1) of Q] / N
 
