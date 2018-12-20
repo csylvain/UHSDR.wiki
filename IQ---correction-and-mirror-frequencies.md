@@ -51,7 +51,7 @@ F(mi) = 3774k - 2 * (-12) = 3798kHz
 that you are able to catch the mirror and have it in your passband and demodulate it or measure its frequency.
 
 
-REMEMBER: all of this can only be seen, when your IQ-correction is not working correctly or has been purposely set to weird values. In normal operation either keep Auto-IQ-correction ON or adjust IQ amplitude and IQ phase correction values so that the mirror signal is minimized (should be possible to achieve 60-65dB of attenuation depending on the hardware you use)
+REMEMBER: all of this can only be seen, when your IQ-correction is not working correctly or has been purposely set to weird values or your audio codec in your TRX temporarily shows the "twinpeak" issue (see below). In normal operation either keep Auto-IQ-correction ON or adjust IQ amplitude and IQ phase correction values so that the mirror signal is minimized (should be possible to achieve 60-65dB of attenuation depending on the hardware you use)
 
 Have fun with experimenting!
 
