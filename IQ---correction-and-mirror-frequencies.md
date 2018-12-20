@@ -78,7 +78,7 @@ g = gain (amplitude) correction factor
 
 p = phase correction factor [cos (p) for the I path and sin(p) for the Q path]
 
-The _**amplitude **_ of I and Q can be calibrated by simply adjusting gains in I & Q [or simpler just I]. 
+The _**amplitude**_ of I and Q can be calibrated by simply adjusting gains in I & Q [or simpler just I]. 
 
 _**Phase calibration**_ is just as simple: A small amount of the I signal can be mixed into the Q channel and vice versa. This is equivalent to a slight phase shift of the signals (because the amplitude of a wave of different phase added to another wave determines the phase of the resulting wave).
 
