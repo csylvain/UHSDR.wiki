@@ -20,7 +20,7 @@ These actions will backup and restore the data in the currently active primary c
 ### Requirements
  * To use this, you have to install UHSDR 2.9.19 or newer. No earlier firmware will work.
 The method uses the extended CAT commands (see https://github.com/df8oe/UHSDR/wiki/USB-CAT-and-AUDIO-Mode#extended-cat-command-set-from-2918), so a USB connection is required.
- * As a Windows (!) user, you may use the executable in [uhsdr_tool.zip](https://github.com/df8oe/UHSDR/files/1863252/uhsdr_tool.zip). Be aware, this is a command line tool designed to run from a command prompt window (e.g. "cmd.exe"). Just double clicking the executable will get you nowhere.  Parameters are identical to the examples given below, just replace `python uhsdr_tool.py` with `uhsdr_tool.exe`
+ * As a Windows (!) user, you may use the executable in [uhsdr_tool.zip](https://github.com/df8oe/UHSDR/files/2705893/uhsdr_tool.zip). Be aware, this is a command line tool designed to run from a command prompt window (e.g. "cmd.exe"). Just double clicking the executable will get you nowhere.  Parameters are identical to the examples given below, just replace `python uhsdr_tool.py` with `uhsdr_tool.exe`
  
  * Otherwise 
     * you will need Python (both latest 2.x and 3.x should work) to be installed. You also need pySerial to be installed. We will soon published a executable file at least for Windows, which will eliminate the need for a Python install.
