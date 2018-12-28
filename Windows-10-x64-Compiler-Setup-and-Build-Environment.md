@@ -110,6 +110,7 @@ After several days I noticed my github fork was behind the main git, you can upd
 ## Import Project into Eclipse
 After cloning the git with GitKraken to C:\ I followed the prompts from the startup page in Eclipse to Import project from Git, selecting local git. After setting Active #3 DebugLibMCHF and building I set Active #5 and built the project resulting in:
 
+```
 16:22:15 **** Incremental Build of configuration DebugMCHF for project mchf-eclipse ****
 make -j4 all 
 Building target: fw-mchf.elf
@@ -131,6 +132,7 @@ Finished building: fw-mchf.bin
  
 
 16:22:41 Build Finished (took 26s.186ms)
+```
 
 Excellent Work on the project build! I believe this is the first time I've install a compiler, downloaded a project and built the project without errors in 30 years.
 
