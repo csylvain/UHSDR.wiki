@@ -60,7 +60,7 @@ My tool chain from above was (replace with your installation paths, mind the "bi
 | Global SEGGER J-Link Path | C:/Program Files (x86)/SEGGER/JLink_V620a/ | only if using a J-Link compatible debugger, not required for ST-Link|
 
  
-The Workspace setting override Global - Leave blank
+The Workspace setting override Global - Leave blank unless you know what you are doing. And never change these settings in the UHSDR project itself, leave also blank to use global or workspace settings.
 
 ### Test Your Eclipse Setup 
 Create a Hello World Project to test: 
@@ -101,7 +101,11 @@ Finished building: Hello.siz
 ```
 
 ## Git Software
-First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. Open your local repository folder, I keep mine at C:\gits so I would cd gits. You can use git: git clone https://github.com/YOURGITHUBREPOUSERNAME/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken or Github Desktop to clone your git. (After several days I noticed my github fork was behind the main git, you can update it with: git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream but that only updates the local HD copy. After hunting for a means to update the forked git in github I found:Github Desktop Branch drop down Merge into current branch... they list upstream/active-devel by selecting that as the current branch I can Fetch all changes from DF8OE/UHSDR to my Github Local HD updating it to current, takes about 2 seconds, then the Github Desktop shows I have objects to Push, click on that and the changes are Pushed into your Github Git.)
+* First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. 
+* After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. 
+* Open your local repository folder, I keep mine at C:\gits so I would cd gits. You can use git: git clone https://github.com/YOURGITHUBREPOUSERNAME/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken or Github Desktop to clone your git. 
+
+After several days I noticed my github fork was behind the main git, you can update it with: git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream but that only updates the local HD copy. After hunting for a means to update the forked git in github I found:Github Desktop Branch drop down Merge into current branch... they list upstream/active-devel by selecting that as the current branch I can Fetch all changes from DF8OE/UHSDR to my Github Local HD updating it to current, takes about 2 seconds, then the Github Desktop shows I have objects to Push, click on that and the changes are Pushed into your Github Git.
 
 ## Import Project into Eclipse
 After cloning the git with GitKraken to C:\ I followed the prompts from the startup page in Eclipse to Import project from Git, selecting local git. After setting Active #3 DebugLibMCHF and building I set Active #5 and built the project resulting in:
