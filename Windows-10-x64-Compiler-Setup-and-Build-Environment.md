@@ -13,8 +13,8 @@ I have Windows 10 X64 This is the instructions: for X64 download the X64 softwar
   * Install and test.
  
 * Get The latest ARM tool chain
-  * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)
-  * Install it in the default location. 
+  * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads). You may either use the installer `gcc-arm-none-eabi-X-20XX-qX-major-win32-sha2.exe` for Windows 7 or newer or the zip `gcc-arm-none-eabi-X-20XX-qX-major-win32.zip`.
+  * Install it in the default location or unzip the zip and remember the path. 
  
 * Get the Windows Build Tools
    * Download from here: (https://github.com/gnu-mcu-eclipse/windows-build-tools/releases) . Scroll down to the downloads and pick the newest win64 EXE version to download.
@@ -52,7 +52,7 @@ My tool chain from above was (replace with your installation paths, mind the "bi
 
 | Settings Name| Value(s) | Comment | 
 |--------------|----------|---------|
-|GNU Tools for ARM Embedded Processors|C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin||
+|GNU Tools for ARM Embedded Processors|C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin|I used the ZIP|
 |Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\bin|I moved my 2.9-20170629-1013/bin to below Build Tools, but this is not necessary|
 |Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU MCU Eclipse\OpenOCD\0.10.0-3-20170826-1813-dev\bin|Required for real-time debugging with ST-Link 
 | pyOCD | - | not used|
@@ -62,17 +62,18 @@ My tool chain from above was (replace with your installation paths, mind the "bi
  
 The Workspace setting override Global - Leave blank
 
+### Test Your Eclipse Setup 
 Create a Hello World Project to test: 
-File/New/ C Project
-Enter Project name Hello
-Select Hello World ARM C Project
-Next and fill in the blanks
-Next
-GNU ARM Cross Toolchain
-Finish
-Project/Build All
-and you shouldn't get any errors.
+* Go to `File/New/C Project`
+* Enter Project name `Hello`
+* Select Hello World ARM C Project
+* `Next` and fill in the blanks
+* `Next`
+* Select `GNU ARM Cross Toolchain`
+* `Finish`
+* Select menu item `Project/Build All`. You shouldn't get any errors and the ouput in the build console (lower right) should look like this:
 
+```
 17:24:38 **** Build of configuration Release for project Hello ****
 make all 
 Building file: ../src/main.c
@@ -97,6 +98,7 @@ Finished building: Hello.siz
  
 
 17:24:39 Build Finished (took 1s.125ms)
+```
 
 ## Git Software
 First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. Open your local repository folder, I keep mine at C:\gits so I would cd gits. You can use git: git clone https://github.com/YOURGITHUBREPOUSERNAME/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken or Github Desktop to clone your git. (After several days I noticed my github fork was behind the main git, you can update it with: git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream but that only updates the local HD copy. After hunting for a means to update the forked git in github I found:Github Desktop Branch drop down Merge into current branch... they list upstream/active-devel by selecting that as the current branch I can Fetch all changes from DF8OE/UHSDR to my Github Local HD updating it to current, takes about 2 seconds, then the Github Desktop shows I have objects to Push, click on that and the changes are Pushed into your Github Git.)
