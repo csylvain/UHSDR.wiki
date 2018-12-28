@@ -8,56 +8,52 @@ I have Windows 10 X64 This is the instructions: for X64 download the X64 softwar
 ### DON’T Get Eclipse - It is bundled with the GNU MCU Eclipse package!!!!!!
 
 ### What to download and install 
-* Get the latest Java:
-https://www.java.com/en/download/win10.jsp
-Install and test.
+* Java JRE
+  * Get the latest Java from (https://www.java.com/en/download/win10.jsp). 
+  * Install and test.
  
 * Get The latest ARM tool chain
-https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
-ZIP version to install into AppData According to GNU MCU Eclipse
-Install into AppData\Local (I found out you can let it install in the default location without issues)
+  * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)
+  * Install it in the default location. 
  
 * Get the Windows Build Tools
-https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
-Scroll down to the Downloads and pick the win32 or win64 EXE version to download
-Run the install then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin. I copied everything in the directory to C:\Program Files\GNU MCU Eclipse\Build Tools to get rid of the double bin/bin path, but this is not necessary.
+   * Download from here: (https://github.com/gnu-mcu-eclipse/windows-build-tools/releases) . Scroll down to the downloads and pick the newest win64 EXE version to download.
+   * Install it.
+   * Optional: Then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin (your path may differ), I copied everything in the directory to C:\Program Files\GNU MCU Eclipse\Build Tools to get rid of the double bin/bin path, but this is not necessary.
 
 * Get real-time debugging and direct flashing tools
   * OpenOCD (required for ST-Link)
-  Download the latest version
-  gnu-mcu-eclipse-openocd-0.10.0-4-20171004-0812-dev-win64-setup.exe
-  From here:
-  https://github.com/gnu-mcu-eclipse/openocd/releases
-  Install it.
+     * Download the latest version `gnu-mcu-eclipse-openocd-X.XX.X-X-XXXXXXXX-XXXX-dev-win64-setup.exe`
+       from here:  (https://github.com/gnu-mcu-eclipse/openocd/releases)
+     * Install it.
 
   * J-Link (optional, requires J-Link debugger) 
-  If you own (or plan to getting a) J-link debugger (or want to reflash a ST-Link): Get the J-link stuff
-  http://www.segger.com/jlink-software.html 
-   Current version JLink_Windows_V620a.exe  9/17/2017
-   (You can use the J-Link software with the ST debugger after replacing the debuggers firmware.) 
-
+  If you own (or plan to getting a) J-link debugger (or want to use a reflashed ST-Link): 
+     * Get the J-link stuff (http://www.segger.com/jlink-software.html), current version is `JLink_Windows_V620a.exe` as of 9/17/2017.
+     * Install it.
+ 
 * QEMU (Optional, not used)
-Download the latest version gnuarmeclipse-qemu-win64-x.x.x-20xxxxxxxxxx-dev-setup.exe
-From Here: https://github.com/gnu-mcu-eclipse/qemu/releases
-Install it.
+  * Download the latest version `gnuarmeclipse-qemu-win64-x.x.x-20xxxxxxxxxx-dev-setup.exe`
+    from here: https://github.com/gnu-mcu-eclipse/qemu/releases.
+  * Install it. 
 
 * GNU MCU Eclipse and Eclipse:
-Download the latest version
-20XXXXXX-XXXXXX-gnumcueclipse-X.X.X-XXXXXXX.win32.x86_64.zip
-From Here:
-https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
-expand the zip to the ROOT of your drive (or within a folder path) with a rather short length. Expand may break during expansion with Filename too long if you try to expand in a folder with a too long name.
+  * Download the latest version `20XXXXXX-XXXXXX-gnumcueclipse-X.X.X-XXXXXXX.win32.x86_64.zip`
+    from here (https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/) .
+  * expand the zip to the ROOT of your drive (or within a folder path) with a rather short length. Expand may break 
+    during expansion with Filename too long if you try to expand in a folder with a too long name.
 
 ## Setting up everything in Eclipse 
-Double click C:\eclispe\eclispe.exe and leave it alone for a few minutes then:
-Help/Check for Updates and install any updates then go to `Window/Preferences/MCU/Global Arm Toolchains Paths`
+* Double click C:\eclispe\eclipse.exe and leave it alone for a few minutes.
+* then go to: Help/Check for Updates and install any updates. 
+* Finally go to `Window/Preferences/MCU/Global Arm Toolchains Paths` and set up the path to the previously installed tools.
  
-My required tool chain from above was (replace with your installation paths, mind the "bin" at the end of most paths):
+My tool chain from above was (replace with your installation paths, mind the "bin" at the end of most paths):
 
 | Settings Name| Value(s) | Comment | 
 |--------------|----------|---------|
 |GNU Tools for ARM Embedded Processors|C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin||
-|Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\bin|I moved my bin/bin to below Build Tools, but this is not necessary|
+|Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\bin|I moved my 2.9-20170629-1013/bin to below Build Tools, but this is not necessary|
 |Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU MCU Eclipse\OpenOCD\0.10.0-3-20170826-1813-dev\bin|Required for real-time debugging with ST-Link 
 | pyOCD | - | not used|
 | Global QEMU Path | qemu-system-gnuarmeclipse.exe, C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin| not used|
