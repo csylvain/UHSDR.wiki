@@ -103,10 +103,21 @@ Finished building: Hello.siz
 ## Git Software
 * First you'll need a Github account, after you login visit https://github.com/df8oe/UHSDR and in the top right click Fork. 
 * After you have your 'Fork' switch to your github account and select the new Git, click Clone and copy the URL. 
-* Open your local repository folder, I keep mine at C:\gits so I would cd gits. You can use git: git clone https://github.com/YOURGITHUBREPOUSERNAME/UHSDR.git which will clone your fork of the git to c:\gits\UHSDR or use GitKracken or Github Desktop to clone your git. 
+* Open your local repository folder, I keep mine at C:\gits so I would cd gits. You can use git: `git clone https://github.com/YOURGITHUBREPOUSERNAME/UHSDR.git` which will clone your fork of the git to c:\gits\UHSDR or use GitKracken or Github Desktop to clone your git. 
 
-After several days I noticed my github fork was behind the main git, you can update it with: git remote add upstream https://github.com/df8oe/UHSDR.git then git fetch upstream but that only updates the local HD copy. After hunting for a means to update the forked git in github I found:Github Desktop Branch drop down Merge into current branch... they list upstream/active-devel by selecting that as the current branch I can Fetch all changes from DF8OE/UHSDR to my Github Local HD updating it to current, takes about 2 seconds, then the Github Desktop shows I have objects to Push, click on that and the changes are Pushed into your Github Git.
+After several days I noticed my github fork was behind the main git, you can update it with: 
+* open command prompt or Git bash there / cd into any of your UHSDR firmware directories 
+* Only once: `git remote add upstream https://github.com/df8oe/UHSDR.git`
+* The actual update: `git pull --rebase upstream`
+But that only updates the local HD copy. After hunting for a means to update the forked git in github I found how to do this with Github Desktop.
 
+### Updating my GitHub repo with the current version from my local disk
+ * Branch drop down Merge into current branch... they list upstream/active-devel by selecting that as the current branch. I can Fetch all changes from DF8OE/UHSDR to my Github Local HD updating it to current, takes about 2 seconds,       
+ * then the Github Desktop shows I have objects to Push, click on that and the changes are Pushed into your Github Git.
+You can do the same with the git command line:
+ * open command prompt or Git bash there / cd into any of your UHSDR firmware directories 
+ * Just do `git push -f upstream`
+ 
 ## Import Project into Eclipse
 After cloning the git with GitKraken to C:\ I followed the prompts from the startup page in Eclipse to Import project from Git, selecting local git. After setting Active #3 DebugLibMCHF and building I set Active #5 and built the project resulting in:
 
