@@ -20,8 +20,7 @@ Install into AppData\Local (I found out you can let it install in the default lo
 * Get the Windows Build Tools
 https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 Scroll down to the Downloads and pick the win32 or win64 EXE version to download
-Run the install 
-then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin copy everything is the directory to C:\Program Files\GNU MCU Eclipse\Build Tools to get rid of the double bin/bin path
+Run the install then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin. I copied everything in the directory to C:\Program Files\GNU MCU Eclipse\Build Tools to get rid of the double bin/bin path, but this is not necessary.
 
 * Get real-time debugging and direct flashing tools
   * OpenOCD (required for ST-Link)
@@ -32,7 +31,7 @@ then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin co
   Install it.
 
   * J-Link (optional, requires J-Link debugger) 
-  If you own (or plan to getting a) J-link debugger (or want to reflash and ST-Link): Get the J-link stuff
+  If you own (or plan to getting a) J-link debugger (or want to reflash a ST-Link): Get the J-link stuff
   http://www.segger.com/jlink-software.html 
    Current version JLink_Windows_V620a.exe  9/17/2017
    (You can use the J-Link software with the ST debugger after replacing the debuggers firmware.) 
@@ -51,30 +50,19 @@ expand the zip to the ROOT of your drive (or within a folder path) with a rather
 
 ## Setting up everything in Eclipse 
 Double click C:\eclispe\eclispe.exe and leave it alone for a few minutes then:
-Help/Check for Updates and install any updates then go to
-Window/Preferences/MCU/Global Arm Toolchains Paths
+Help/Check for Updates and install any updates then go to `Window/Preferences/MCU/Global Arm Toolchains Paths`
  
-My Tool chain from above was:
-GNU Tools for ARM Embedded Processors
-My path was:
-C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin
- 
-Global Build Tools Path
-C:\Program Files\GNU MCU Eclipse\Build Tools\bin
-I moved my bin/bin to below Build Tools
- 
-Global OpenOCD Path
-Executable: openocd.exe
-C:/Program Files/GNU MCU Eclipse/OpenOCD/0.10.0-3-20170826-1813-dev/bin
- 
-pyOCD not used
- 
-Global QEMU Path
-Executable: qemu-system-gnuarmeclipse.exe
-C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin
- 
-Global SEGGER J-Link Path (only if using a J-Link compatible debugger)
-C:/Program Files (x86)/SEGGER/JLink_V620a/
+My required tool chain from above was (replace with your installation paths, mind the "bin" at the end of most paths):
+
+| Settings Name| Value(s) | Comment | 
+|--------------|----------|---------|
+|GNU Tools for ARM Embedded Processors|C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin||
+|Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\bin|I moved my bin/bin to below Build Tools, but this is not necessary|
+|Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU MCU Eclipse\OpenOCD\0.10.0-3-20170826-1813-dev\bin|Required for real-time debugging with ST-Link 
+| pyOCD | - | not used|
+| Global QEMU Path | qemu-system-gnuarmeclipse.exe, C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin| not used|
+| Global SEGGER J-Link Path | C:/Program Files (x86)/SEGGER/JLink_V620a/ | only if using a J-Link compatible debugger, not required for ST-Link|
+
  
 The Workspace setting override Global - Leave blank
 
