@@ -1,19 +1,24 @@
 ## GNU MCU Eclipse Install
+
 Sunday, September 17, 2017
+
 Over the last month I've tried different ways to try and setup gcc but have had issues with ST's free stuff. I found GNU MCU Eclipse and tried it but never got it to work, no hello world joy. I found some time to walk through the site at GNU MCU and cherry picked what I thought was needed:
 
-Do Not add the path to the environment of anything - This from GNU MCU Eclipse.
-I have Windows 10 X64 This is the instructions: for X64 download the X64 software. That is x64 for Java and all other modules.
+* Do Not add the path to the environment of anything - This from GNU MCU Eclipse.
+
+I have Windows 10 X64 
+
+This is the instructions: for X64 download the X64 software. That is x64 for Java and almost all other modules.
 
 ### DON’T Get Eclipse - It is bundled with the GNU MCU Eclipse package!!!!!!
 
 ### What to download and install 
 * Java JRE
-  * Get the latest 64bit Java from (https://www.java.com/en/download/win10.jsp). 
+  * Get the latest (64bit) Java from (https://www.java.com/en/download/win10.jsp). 
   * Install and test.
  
-* Get The latest ARM tool chain
-  * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads). You may either use the installer `gcc-arm-none-eabi-X-20XX-qX-major-win32-sha2.exe` for Windows 7 or newer or the zip `gcc-arm-none-eabi-X-20XX-qX-major-win32.zip`. Yes, there is only a 32bit variant of the tool chain, no 64 bit.
+* Get The latest recommended ARM tool chain 
+  * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads). You may either use the installer `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32-sha2.exe` for Windows 7 or newer or the zip `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32.zip`. Yes, there is only a 32bit variant of the tool chain, no 64 bit.
   * Install it in the default location or unzip the zip and remember the path. 
  
 * Get the Windows Build Tools
