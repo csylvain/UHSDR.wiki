@@ -187,7 +187,7 @@ The output power display shows the currently available output power. In most cas
 | Red         | Effective power is 0 because of missing calibration|
 | Gray        | Transmissions is disabled, TRX will not switch into TX mode|
 
-Reduced Power Output
+#### Reduced Power Output
 In a few cases, the TRX automatically reduces the available output power:
   * AM mode transmissions, we limit it to about 30% of the normal max power (i.e. 2W for 5W reference power) 
   * Out-Of-Band frequency. Outside the official ham bands, transmission power is strictly limited. By default to
