@@ -173,6 +173,8 @@ Macro can be played back in Cw, RTTY and PSK modes.
 - radio stays in TX mode while sending the macro, it should return to RX between the symbols
 - only cw symbols recognized are saved and sent. Non-ascii characters are not saved
 - creating and sending actual macros not just static text
+- make distinguishable the text entered to buffer and text which already transmitted on the screen
+- add more functionality into keyboard layout such changing mode, band ...
  
 ## Resources
 
