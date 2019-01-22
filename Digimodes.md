@@ -1,4 +1,4 @@
-The UHSDR software supports three digimodes (FreeDV, RTTY, and CW) at the moment. Work is underway to implement some more modes.
+The UHSDR software supports four digimodes (FreeDV, RTTY, BPSK, and CW) at the moment. 
 
 Common for all digital modes (except for CW decoding, see below):
 * Once only: enable "Digital Modes" in Standard Menu
@@ -11,6 +11,25 @@ Common for all digital modes (except for CW decoding, see below):
   * Leave menu mode
   * The blue box should show the desired digital mode.
   * Now switch to digital mode using the Mode button (G1). The blue box switches to orange and digital mode is active.
+
+To TX in PSK, RTTY and CW the next methods are available.
+#### Using CW Keyer Input
+ * Switch CW Keyer Mode (CW menu) to "Iambic" or "Ultimate". Please note, an external Iambic or Ultimate keyer connected via the CW Keyer Mode "Straight" **does not** work.  
+ * Set CW TX RX delay (CW menu) high enough so that RTTY keeps transmitting between your morse letters
+ * As soon as you start using the keyer, your decoded morse code will be sent out as RTTY, BPSK or CW (or idle is sent). As long as a character was transmitted it appears on the screen. (Future plans to make distinguishable the text entered to buffer and text which already transmitted). 
+
+#### Using USB Keyboard Input
+Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), most but not all USB keyboards work. Keyboard layout is QWERTY, no matter what the keyboard says.
+
+ * Select desired mode
+ * Hit F1 on keyboard to start TX (or press PTT).
+ * In CW pressing F1 not necessary. 
+ * Enter text, the text is immediately sent out, as long it has transmitted, it appears on the screen. (Read future plans below)
+ * Hit F2 on keyboard to stop TX (or press Tune twice, or F5 on UI "TXRX U")
+ * You can also enter text before you press F1 (working not in all modes for now, and text is not visible - future plans to fix it), it is stored and sent when you start TX
+ * Stored macros F1-F3 can be played in all digi modes by pressing F5-F7 on the USB keyboard
+ * The buffer populated by macro F1-F3 or from the keyboard can be cleaned by pressing ESC on the keyboard
+ * Text line on the screen can be cleared by pressing "Backspace" on the keyboard   
  
 
 Implemented modes:
@@ -50,22 +69,6 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 * 50 bauds 
 * signals at 915 and 1365 Hz
 * try 4581.865 kHz, 7644.860 kHz, 10099.660 kHz, 11037.860 kHz or 14466.160 kHz
-### RTTY TX (Experimental)
-
-#### Using CW Keyer Input
- * Switch CW Keyer Mode (CW menu) to "Iambic" or "Ultimate". Please note, an external Iambic or Ultimate keyer connected via the CW Keyer Mode "Straight" **does not** work.  
- * Set CW TX RX delay (CW menu) high enough so that RTTY keeps transmitting between your morse letters
- * As soon as you start using the keyer, your decoded morse code will be sent out as RTTY (or idle RTTY is sent)
-
-#### Using USB Keyboard Input
-Simple RTTY TX via USB Keyboard now possible, most but not all USB keyboards work. Keyboard layout is QWERTY, no matter what the keyboard says.
-
- * Switch CW Keyer Mode to Straight (disables RTTY CW Keyer Input)
- * Now select desired RTTY mode
- * Hit F1 on keyboard to start TX (or press PTT)
- * Enter text, text is immediately sent out
- * Hit F2 on keyboard to stop TX (or press Tune twice)
- * You can also enter text before you press F1, it is stored and sent when you start TX.
 
 ### Theory
 
@@ -161,14 +164,13 @@ Connect USB keyboard switch to digital mode PSK and type text. Use F1 and F2 to 
 
 ## Keyer functionality
 ### How to operate
-Currently, implemented only for CW/iambic mode, but will be used for other digital modes, too. After M1 long press function of buttons F1-F5 is changed. Use another M1 long press to return back to default functions. F1-F3 become buttons to record and play back a macro (just a text at this point). Long press on e.g. F1 enters recording mode - use iambic keyer to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle will stop sending. Label of the button changes to the first word of the macro.
-F4 and F5 are currently reserved for future use.
-Macro can be played back in PSK mode, too.
+After M1 long press function of buttons F1-F5 is changed. Use another M1 long press to return back to default functions. F1-F3 become buttons to record and play back a macro (just a text at this point). Long press on e.g. F1 enters recording mode - use iambic keyer or keyboard to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle or pressing Esc on the USB keyboard will stop sending. Label of the button changes to the first word of the macro. F5 can be used to switch RX/TX.
+F4 are currently reserved for future use.
+F1-F3 macros also can be played back by pressing F5-F7 on the USB keyboard. 
+Macro can be played back in Cw, RTTY and PSK modes.
 
 ### Future improvements
-- using the keyer for other digital modes (PSK, RTTY, etc.)
 - radio stays in TX mode while sending the macro, it should return to RX between the symbols
-- using USB keyboard to enter the macro
 - only cw symbols recognized are saved and sent. Non-ascii characters are not saved
 - creating and sending actual macros not just static text
  
