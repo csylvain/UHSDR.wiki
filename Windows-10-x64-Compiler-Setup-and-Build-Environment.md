@@ -18,7 +18,7 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
   * Install and test.
 * Get The latest recommended ARM tool chain 
   * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads). You may either use the installer `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32-sha2.exe` for Windows 7 or newer or the zip `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32.zip`. Yes, there is only a 32bit variant of the tool chain, no 64 bit.
-    **The gcc-arm-none-eabi-8-2018-q4 win32-xxx.exe are broken and don't work!** Install the previous (or newer releases if they appear). Not this one.  
+    **The gcc-arm-none-eabi-8-2018-q4 win32-xxx packages are broken and don't work!** Install the previous (or newer releases if they appear). Not this one.  
   * Install it in the default location or unzip the zip and remember the path. 
  
 * Get the Windows Build Tools
@@ -56,7 +56,7 @@ My tool chain from above was (replace with your installation paths and the "bin"
 
 | Settings Name| Value(s) | Comment | 
 |--------------|----------|---------|
-|GNU Tools for ARM Embedded Processors|C:\Program Files (x86)\GNU Tools ARM Embedded\7 2018-q2-update\bin|I used the ZIP|
+|GNU Tools for ARM Embedded Processors|C:\Program Files (x86)\GNU Tools ARM Embedded\7 2018-q2-update\bin|I used the installer here|
 |Global Build Tools Path| Folder: C:\Users\kevin\GNU MCU Eclipse\Build Tools\2.11-20180428-1604\bin|I unpacked in my user directory, you need to enter the full path to the bin directory!|
 |Global OpenOCD Path| Executable: openocd.exe, Folder: C:\Program Files\GNU ARM Eclipse\OpenOCD\0.10.0-10-20181020-0522\bin|Required for real-time debugging with ST-Link 
 | pyOCD | - | not used|
