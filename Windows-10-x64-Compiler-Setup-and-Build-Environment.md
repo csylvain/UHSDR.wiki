@@ -1,3 +1,126 @@
+This page in fact contains two guides, a newer one, which gives you a straight forward path to a sucessful build in next to no time on a new machine. The second part is an older guide by Kevin, K2AAE, which is more detailled and flexible and may give you an idea how to setup up things in a more complex scenario. 
+Beginners should use the first guide.
+
+# No Fuss Guide to get UHSDR Firmware Development Environment on Windows 7/8/10 64bit
+
+This guide describes how to setup the enviroment and get the first build of the UHSDR firmware in next to no time.
+It assume you follow the guide exactly. It also assumes that you don't have Git for Windows (or some of the other stuff) already installed with non-default settings. In this case, the guide my or may not work.  
+
+The base for this was the following document: https://github.com/gnu-mcu-eclipse/index 
+
+## Preparation
+* Create a dedicated folder for downloading and install everything. I use `C:\Users\micky\uhsdr-dev` in this guide.
+* Create two more folders inside `downloads` and `installs`
+* Inside `installs` create one folder called `node` 
+* The machine must be connected to the Internet for the whole setup time. Later no permanent internet connection is required.
+
+## Downloads
+These are all files you need to download. Download all of them ahead of time. 
+
+* If you don't have Java installed on your machine, download "Java for Windows" from java.com
+* Download "64-bit Git for Windows Setup"  (https://git-scm.com/download/win) into `downloads`
+* Download latest "64-bit GNU MCU Eclipse"  (https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases) into `downloads`. Use the `20XXXXX-XXXX-gnumcueclipse-4.X.X-XXXX-XX-X-win32.win32.x86_64.zip`
+* Download Node.js release ZIP from https://nodejs.org/en/ Select latest LTS Release. Use the 64 bit zip
+
+#### Links at the time of writing
+
+|Tool|Link|
+|----|----|
+|Java|https://www.java.com/en/download/win10.jsp| 
+|Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.20.1.windows.1/Git-2.20.1-64-bit.exe
+|GNU MCU Eclipse|https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases
+|Node.js|https://nodejs.org/dist/v10.15.0/node-v10.15.0-win-x64.zip
+
+## Installation
+
+### Java Install
+If you don't have Java installed, install it using the downloaded installer from Oracle. This needs administrator rights!
+
+### Version Control: Git For Windows
+This needs administrator rights.
+
+* Just  run the downloaded installer, leave all settings on their defaults.
+* Open Windows file explorer on the folder "C:\Users\micky\uhsdr-dev". 
+* Now do open the context menu on this folder (right click).  There should be an entry called "Git Bash Here". Select this one
+* A new windows should pop up and great you with a command prompt. Type `ls` and enter and it should list `downloads` and `installs`
+* Close window. 
+* If any of this does not work, do not proceed, seek help.
+
+### Package Manager: Node.js and XPM 
+We use node.js to run an simple package manager called XPM
+
+#### Node.js Install
+To keep things simple, we just install node.js  locally. If you have other node.js installs, this may be a problem or not. You may skip install
+and go to XPM Install but you have been warned. This is not supported by this guide.
+ 
+* Goto "downloads" folder.
+* Unzip node.js download ZIP    
+* Copy the contents of the folder with program `node.exe` or `node` into the previously created folder `installs/node/`. Now node.exe should be found in `installs\node` 
+* Open Git Bash or command prompt on `installs\node` 
+* If any of this does not work, do not proceed, seek help.
+
+#### XPM Install
+* type `./npm install xpm` 
+* This should download and install `xpm`
+* You now should see xpm and xpm.cmd inside this folder
+* Keep the Bash window open.
+* If any of this does not work, do not proceed, seek help.
+
+
+### GNU MCU packages Install
+
+In the bash window from the previous step, run the following commands. Do it one by one. These download and install
+required packages just in the right spot!
+
+* Use the Windows Bash terminal. It must be in `installs\node` (the prompt shows this)
+
+```
+./xpm install --global @gnu-mcu-eclipse/arm-none-eabi-gcc
+./xpm install --global @gnu-mcu-eclipse/windows-build-tools
+./xpm install --global @gnu-mcu-eclipse/openocd
+./xpm install --global @gnu-mcu-eclipse/qemu
+```
+* If any of this does not work, do not proceed, seek help.
+
+### GNU MCU Eclipse Install 
+* Unzip the GNU MCU Eclipse ZIP
+* Move (or copy) the folder `eclipse` to `installs\eclipse` 
+* Start eclipse by running the program `eclipse.exe` or `eclipse` inside `installs\eclipse` 
+* Enter `C:\Users\micky\uhsdr-dev\workspace` when asked for a workspace location
+* You should see a tool opening, with a welcome screen.
+* If any of this does not work, do not proceed, seek help.
+
+## Running your first build
+We now run a test build using the "official" github repo directly. This is not really suitable for a contributor, 
+but is the best way to test  the setup.
+
+Contributors should replace the path below with the path to their own forked clone of the UHSDR repository in Github. 
+See the Contributing.md for more info on this
+
+### Import the Github repository
+* In Eclipse select "Import", "Git", and use "URI" `https://github.com/df8oe/UHSDR.git`
+* In the dialogs do not specify a password or user, even if Eclipse fills these fields.
+* Import at least the branch `active-devel` but you may also import all branches if you like.
+* If any of this does not work, do not proceed, seek help.
+
+### Run the build
+We don't need to add any settings to our Eclipse, GNU MCU will find all tools by itself since we installed them where GNU MCU Eclipse expects them.
+* Select `Project`-> `Build Configurations` -> `Set Active` -> `DebugLibMCHF`
+* Eclipse will start building the library, you'll see some output in the console window in the lower part.
+* This should  finish without error.
+* If any of this does not work, do not proceed, seek help.
+* Select `Project`-> `Build Configurations` -> `Set Active` -> `DebugMCHF`
+* Eclipse will start building the firmware, you'll see some output in the console window in the lower part.
+* This should  finish without error.
+* The resulting firmware binary is inside "DebugMCHF". Click on this folder in Eclipse, open context menu (right click) and 
+  click on the button behind the file name, this will open the Windows explorer on this folder.
+* If any of this does not work, do not proceed, seek help.
+
+That's all, folks!
+
+
+
+
 ## GNU MCU Eclipse Install
 
 Sunday, September 17, 2017
