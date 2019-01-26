@@ -16,7 +16,6 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
 * Java JRE
   * Get the latest (64bit) Java from (https://www.java.com/en/download/win10.jsp). 
   * Install and test.
- 
 * Get The latest recommended ARM tool chain 
   * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads). You may either use the installer `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32-sha2.exe` for Windows 7 or newer or the zip `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32.zip`. Yes, there is only a 32bit variant of the tool chain, no 64 bit.
   * Install it in the default location or unzip the zip and remember the path. 
@@ -49,7 +48,7 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
     during expansion with Filename too long if you try to expand in a folder with a too long name.
 
 ## Setting up everything in Eclipse 
-* Double click C:\eclispe\eclipse.exe and leave it alone for a few minutes.
+* Double click C:\eclispe\eclipse.exe (or where you unpacked the GNU MCU Eclipse package) and leave it alone for a few minutes.
 * then go to: Help/Check for Updates and install any updates. 
 * Finally go to `Window/Preferences/MCU/Global Arm Toolchains Paths` and set up the path to the previously installed tools.
  
