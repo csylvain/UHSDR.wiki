@@ -1,0 +1,1 @@
+Move to [here](https://github.com/df8oe/UHSDR/wiki/Windows-x64-Compiler-Setup-and-Build-Environment)
