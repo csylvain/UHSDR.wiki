@@ -17,7 +17,7 @@ The base for this was the following document: https://github.com/gnu-mcu-eclipse
 ## Downloads
 These are all files you need to download. Download all of them ahead of time. 
 
-* If you don't have Java installed on your machine, download "Java for Windows" from java.com
+* If you don't have Java installed on your machine, download "Java for Windows" from (https://www.java.com/)
 * Download "64-bit Git for Windows Setup"  (https://git-scm.com/download/win) into `downloads`
 * Download latest "64-bit GNU MCU Eclipse"  (https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases) into `downloads`. Use the `20XXXXX-XXXX-gnumcueclipse-4.X.X-XXXX-XX-X-win32.win32.x86_64.zip`
 * Download Node.js release ZIP from https://nodejs.org/en/ Select latest LTS Release. Use the 64 bit zip
@@ -26,7 +26,7 @@ These are all files you need to download. Download all of them ahead of time.
 
 |Tool|Link|
 |----|----|
-|Java|https://www.java.com/en/download/win10.jsp| 
+|Java|https://www.java.com/| 
 |Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.20.1.windows.1/Git-2.20.1-64-bit.exe
 |GNU MCU Eclipse|https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases
 |Node.js|https://nodejs.org/dist/v10.15.0/node-v10.15.0-win-x64.zip
