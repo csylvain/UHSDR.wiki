@@ -23,24 +23,23 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
  
 * Get the Windows Build Tools
    * Download from here: (https://github.com/gnu-mcu-eclipse/windows-build-tools/releases) . Scroll down to the downloads and pick the newest win64 EXE version to download.
-   * Install it.
-   * Optional: Then go to C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin (your path may differ), I copied everything in the directory to C:\Program Files\GNU MCU Eclipse\Build Tools to get rid of the double bin/bin path, but this is not necessary.
+   * Install it and remember the path where you installed it.
 
 * Get real-time debugging and direct flashing tools
   * OpenOCD (required for ST-Link)
      * Download the latest version `gnu-mcu-eclipse-openocd-X.XX.X-X-XXXXXXXX-XXXX-dev-win64-setup.exe`
        from here:  (https://github.com/gnu-mcu-eclipse/openocd/releases)
-     * Install it.
+     * Install it and remember the path where you installed it.
 
   * J-Link (optional, requires J-Link debugger) 
   If you own (or plan to getting a) J-link debugger (or want to use a reflashed ST-Link): 
      * Get the J-link stuff (http://www.segger.com/jlink-software.html), current version is `JLink_Windows_V620a.exe` as of 9/17/2017.
-     * Install it.
+     * Install it and remember the path where you installed it.
  
 * QEMU (Optional, not used)
   * Download the latest version `gnuarmeclipse-qemu-win64-x.x.x-20xxxxxxxxxx-dev-setup.exe`
     from here: https://github.com/gnu-mcu-eclipse/qemu/releases.
-  * Install it. 
+  * Install it and remember the path where you installed it.
 
 * GNU MCU Eclipse and Eclipse:
   * Download the latest version `20XXXXXX-XXXXXX-gnumcueclipse-X.X.X-XXXXXXX.win32.x86_64.zip`
@@ -53,16 +52,16 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
 * then go to: Help/Check for Updates and install any updates. 
 * Finally go to `Window/Preferences/MCU/Global Arm Toolchains Paths` and set up the path to the previously installed tools.
  
-My tool chain from above was (replace with your installation paths, mind the "bin" at the end of most paths):
+My tool chain from above was (replace with your installation paths and the "bin" at the end of most paths):
 
 | Settings Name| Value(s) | Comment | 
 |--------------|----------|---------|
 |GNU Tools for ARM Embedded Processors|C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin|I used the ZIP|
-|Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\bin|I moved my 2.9-20170629-1013/bin to below Build Tools, but this is not necessary|
+|Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin||
 |Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU MCU Eclipse\OpenOCD\0.10.0-3-20170826-1813-dev\bin|Required for real-time debugging with ST-Link 
 | pyOCD | - | not used|
 | Global QEMU Path | qemu-system-gnuarmeclipse.exe, C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin| not used|
-| Global SEGGER J-Link Path | C:/Program Files (x86)/SEGGER/JLink_V620a/ | only if using a J-Link compatible debugger, not required for ST-Link|
+| Global SEGGER J-Link Path | C:\Program Files (x86)\SEGGER/JLink_V620a\ | only if using a J-Link compatible debugger, not required for ST-Link|
 
  
 The Workspace setting override Global - Leave blank unless you know what you are doing. And never change these settings in the UHSDR project itself, leave also blank to use global or workspace settings.
