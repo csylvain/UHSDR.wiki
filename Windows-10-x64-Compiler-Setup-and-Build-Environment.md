@@ -57,11 +57,11 @@ My tool chain from above was (replace with your installation paths and the "bin"
 | Settings Name| Value(s) | Comment | 
 |--------------|----------|---------|
 |GNU Tools for ARM Embedded Processors|C:\Program Files (x86)\GNU Tools ARM Embedded\7 2018-q2-update\bin|I used the ZIP|
-|Global Build Tools Path|C:\Users\kevin\GNU MCU Eclipse\Build Tools\2.11-20180428-1604\bin|I unpacked in my user directory, you need to enter the full path to the bin directory!|
-|Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU ARM Eclipse\OpenOCD\0.10.0-10-20181020-0522\bin|Required for real-time debugging with ST-Link 
+|Global Build Tools Path| Folder: C:\Users\kevin\GNU MCU Eclipse\Build Tools\2.11-20180428-1604\bin|I unpacked in my user directory, you need to enter the full path to the bin directory!|
+|Global OpenOCD Path| Executable: openocd.exe, Folder: C:\Program Files\GNU ARM Eclipse\OpenOCD\0.10.0-10-20181020-0522\bin|Required for real-time debugging with ST-Link 
 | pyOCD | - | not used|
-| Global QEMU Path | qemu-system-gnuarmeclipse.exe, C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin| not used|
-| Global SEGGER J-Link Path | C:\Program Files (x86)\SEGGER/JLink_V620a\ | only if using a J-Link compatible debugger, not required for ST-Link|
+| Global QEMU Path | Exectutable: qemu-system-gnuarmeclipse.exe, Folder: C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin| optional, not used|
+| Global SEGGER J-Link Path | C:\Program Files (x86)\SEGGER/JLink_V620a\ | optional, only if using a J-Link compatible debugger, not required for ST-Link|
 
  
 The Workspace setting override Global - Leave blank unless you know what you are doing. And never change these settings in the UHSDR project itself, leave also blank to use global or workspace settings.
