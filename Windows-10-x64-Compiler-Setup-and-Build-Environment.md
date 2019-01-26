@@ -22,8 +22,8 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
   * Install it in the default location or unzip the zip and remember the path. 
  
 * Get the Windows Build Tools
-   * Download from here: (https://github.com/gnu-mcu-eclipse/windows-build-tools/releases) . Scroll down to the downloads and pick the newest win64 EXE version to download.
-   * Install it and remember the path where you installed it.
+   * Download from here: (https://github.com/gnu-mcu-eclipse/windows-build-tools/releases) . Scroll down to the downloads and pick the newest win64 zip version to download.
+   * Unpack it at a convenient location and remember the path where you unpacked it. 
 
 * Get real-time debugging and direct flashing tools
   * OpenOCD (required for ST-Link)
@@ -56,9 +56,9 @@ My tool chain from above was (replace with your installation paths and the "bin"
 
 | Settings Name| Value(s) | Comment | 
 |--------------|----------|---------|
-|GNU Tools for ARM Embedded Processors|C:\Users\Kevin\AppData\Local\GNU Tools ARM Embedded\arm-none-eabi\bin|I used the ZIP|
-|Global Build Tools Path|C:\Program Files\GNU MCU Eclipse\Build Tools\2.9-20170629-1013\bin||
-|Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU MCU Eclipse\OpenOCD\0.10.0-3-20170826-1813-dev\bin|Required for real-time debugging with ST-Link 
+|GNU Tools for ARM Embedded Processors|C:\Program Files (x86)\GNU Tools ARM Embedded\7 2018-q2-update\bin|I used the ZIP|
+|Global Build Tools Path|C:\Users\kevin\GNU MCU Eclipse\Build Tools\2.11-20180428-1604\bin|I unpacked in my user directory, you need to enter the full path to the bin directory!|
+|Global OpenOCD Path| Executable: openocd.exe, C:\Program Files\GNU ARM Eclipse\OpenOCD\0.10.0-10-20181020-0522\bin|Required for real-time debugging with ST-Link 
 | pyOCD | - | not used|
 | Global QEMU Path | qemu-system-gnuarmeclipse.exe, C:\Program Files\GNU ARM Eclipse\QEMU\2.8.0-201612271623-dev\bin| not used|
 | Global SEGGER J-Link Path | C:\Program Files (x86)\SEGGER/JLink_V620a\ | only if using a J-Link compatible debugger, not required for ST-Link|
