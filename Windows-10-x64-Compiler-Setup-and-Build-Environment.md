@@ -1,7 +1,7 @@
 This page in fact contains two guides, a newer one, which gives you a straight forward path to a sucessful build in next to no time on a new machine. The second part is an older guide by Kevin, K2AAE, which is more detailled and flexible and may give you an idea how to setup up things in a more complex scenario. 
 Beginners should use the first guide.
 
-# No Fuss Guide to get UHSDR Firmware Development Environment on Windows 7/8/10 64bit
+# Guide 1: No Fuss Guide to get UHSDR Firmware Development Environment on Windows 7/8/10 64bit
 
 This guide describes how to setup the enviroment and get the first build of the UHSDR firmware in next to no time.
 It assume you follow the guide exactly. It also assumes that you don't have Git for Windows (or some of the other stuff) already installed with non-default settings. In this case, the guide my or may not work.  
@@ -121,7 +121,7 @@ That's all, folks!
 
 
 
-## GNU MCU Eclipse Install
+# Guide 2: GNU MCU Eclipse Install
 
 Sunday, September 17, 2017
 
