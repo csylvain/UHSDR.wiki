@@ -93,7 +93,7 @@
 <a class="internal present" href="https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR-SW-Development">UHSDR SW Development</a>
 <ul>
 <li><a class="internal present" href="Setting-up-Firmware-Development-Software">Setting up FW Dev.</a></li>
-<li><a class="internal present" href="Windows-10-x64-Compiler-Setup-and-Build-Environment">Windows 7/8/10 x64 Compile & Build</a></li>
+<li><a class="internal present" href="Windows-x64-Compiler-Setup-and-Build-Environment">Windows 7/8/10 x64 Compile & Build</a></li>
 </ul>
 </li>
 
