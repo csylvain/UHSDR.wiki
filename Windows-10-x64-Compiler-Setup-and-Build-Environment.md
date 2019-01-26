@@ -6,7 +6,7 @@ Over the last month I've tried different ways to try and setup gcc but have had 
 
 * Do Not add the path to the environment of anything - This from GNU MCU Eclipse.
 
-I have Windows 10 X64 
+I have Windows 10 X64, however the instructions apply equally to Windows 7 and Windows 8 64 bit! Windows 32bit Users cannot follow all of it and have a more complicated setup as GNU MCU Eclipse does not release 32bit Eclipse packages anymore.
 
 This is the instructions: for X64 download the X64 software. That is x64 for Java and almost all other modules.
 
