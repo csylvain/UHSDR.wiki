@@ -18,6 +18,7 @@ This is the instructions: for X64 download the X64 software. That is x64 for Jav
   * Install and test.
 * Get The latest recommended ARM tool chain 
   * Download it from (https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads). You may either use the installer `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32-sha2.exe` for Windows 7 or newer or the zip `gcc-arm-none-eabi-X-20XX-qX-xxxxx-win32.zip`. Yes, there is only a 32bit variant of the tool chain, no 64 bit.
+    **The gcc-arm-none-eabi-8-2018-q4 win32-xxx.exe are broken and don't work!** Install the previous (or newer releases if they appear). Not this one.  
   * Install it in the default location or unzip the zip and remember the path. 
  
 * Get the Windows Build Tools
