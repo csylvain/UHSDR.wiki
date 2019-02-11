@@ -2,7 +2,7 @@ The firmware in this repository is used in several hardware projects. Of course,
 
 If you have not yet listed hardware using the firmware, feel free to add it to this page following the template or let us know whether we should do it. 
 
-Please note, that most designers DO OWN THE COPYRIGHT TO THE PCB DESIGN AND/OR SCHEMATIC. Please respect the rules. Selling clones without an agreement with the copyright holder means breaking copyrights. Do not buy or support cloners!     
+Please visit the hardware designers' websites (if available) or get otherwise in touch with them to get informed about conditions of use for their hardware designs and design documents!
 
 ## TRX SDR Eagle
 Designed by: Artur, SP3OSJ<br/>
