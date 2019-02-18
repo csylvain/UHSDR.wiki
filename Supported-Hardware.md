@@ -30,7 +30,7 @@ More information: http://www.m0nka.co.uk/<br/>
 Schematics: Published, see link above<br/>
 PCB: Copyrighted by M0NKA, can be bought from M0NKA only<br/>
 Kits: Can be bought from M0NKA only<br/>
-Complete devices: No. M0NKA does not sell these. Some hams build a mcHF for you and will use the PCB / Kits from M0NKA. But pay attention: there are/have been clones with inferior quality sold on eBay or Amazon: Do not buy these, these are not licensed regarding the authors website and what he wrote about licensing there. 
+Complete devices: No. M0NKA does not sell these. Some hams build a mcHF for you and will use the PCB / Kits from M0NKA. But pay attention: there are/have been clones with inferior quality being sold on eBay or Amazon: Do not buy these. 
 
 Not much needs to be said about the mcHF here!
 
