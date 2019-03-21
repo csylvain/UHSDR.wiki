@@ -3,6 +3,7 @@ Once you finished the assembly and loading the firmware, you should run through 
 
 1. [Input Test](#input-test)
 1. [Touchscreen Setup](#touchscreen-setup)
+1. [Basic Setup](#basic-setup)
 1. [SWR Meter Reverse/Forward Orientation](#swrpower-meter-reverseforward-orientation)
 1. [TX PA Calibration](#pa-power-calibration)
 1. [TX/RX IQ Balance Calibration](#iq-calibration)
@@ -28,6 +29,12 @@ Skip this if you don't have the touchscreen connections fitted.
 1. Keep touch screen pressed until screen with calibration information appears
 1. Follow the instructions on the following screens (which involves calibration by touching several points on the touch screen with your touch pen or fingers)
 1. After the calibration procedure, enjoy the touchscreen functions!
+
+## Basic Setup
+
+*  Go to standard menu, set RX/TX Xlate to -12khz. 
+*  If you have no MCP9801 temperature sensor fitted (mcHF 0.6.x for instance), set TCXO to OFF
+ 
 
 
 ## SWR/Power Meter Reverse/Forward Orientation
