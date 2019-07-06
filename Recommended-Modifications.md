@@ -222,8 +222,8 @@ This will be used in future to get some more GPIO pins for further enhancements.
 There are big advancements in the speed of SPI mode in the last months.
 This change is (not yet) necessary.
 
-###### UI 0.6 HY28B SPI
-This modification is about using the HY28B (!) displays in SPI mode on a rev 0.6 UI board. 
+###### UI 0.6.0 HY28B SPI
+This modification is about using the HY28B (!) displays in SPI mode on a rev 0.6.0 UI board (starting with 0.6.1, only SPI is supported and no modifications are needed). 
 
 The PCB layout is prepared to support the SPI mode for the HY28B display. Just solder 3 0R resistors to R30a, R31a, R32a.
 
