@@ -19,7 +19,7 @@ To TX in PSK, RTTY and CW the next methods are available.
  * As soon as you start using the keyer, your decoded morse code will be sent out as RTTY, BPSK or CW (or idle is sent). As long as a character was transmitted it appears on the screen. (Future plans to make distinguishable the text entered to buffer and text which already transmitted). 
 
 #### Using USB Keyboard Input
-Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), [most but not all USB keyboards work](https://github.com/df8oe/UHSDR/wiki/Compatible-USB-keyboards). Keyboard layout is QWERTY, no matter what the keyboard says.
+Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), [most but not all USB keyboards work](https://github.com/df8oe/UHSDR/wiki/Compatible-USB-keyboards). Keyboard layout is QWERTY, no matter what the keyboard says. The recommended way to connect a keyboard is when TRX is OFF. Sometimes working keyboards are not identified when plugged in "hot"!
 
  * Select desired mode
  * Hit F1 on keyboard to start TX (or press PTT).
