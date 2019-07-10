@@ -27,7 +27,14 @@ Normal use of the mcHF Rev 0.5 will not suffer from the missing Debug interface.
 ### Basic Software for Compilation
 The project uses gcc for compilation. Other compilers have not been tested and are not supported by the build environment. Feel free to add support for other compilers.
 
-We do not recommend to use compilers older than 5.4 because this is the one we are using right now for official builds since it supports both STM32F4 and STM32F7 processors. Currently gcc versions 4.9 to 6.3 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
+We do not recommend to use compilers older than 5.4 because this is the one we are using right now for official builds since it supports both STM32F4 and STM32F7 processors. Currently gcc versions 4.9 to 8.1 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
+
+Minimum version for tools (applies to all operating systems):
+
+| Tool | Minium Version Required | Comment|
+|------|----------------|------------------|
+|GNU make  | GNU Make 4.0       | we use function file, available with 4.0 or newer|
+|GCC| 4.9 | We recommend to use newest stable GCC|
 
 #### Linux
 On many newer distributions you can use the compiler environment provided as packages with the distribution.
