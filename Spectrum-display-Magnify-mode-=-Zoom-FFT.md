@@ -65,9 +65,9 @@ http://www.arc.id.au/ZoomFFT.html
 
 Lyons, R.G. (2011): Understanding Digital Signal Processing. - Pearson, 3rd edition.
 
-https://www.embedded.com/design/other/4213370/Using-Zoom-FFT-for-spectral-analysis
+**Lyons, R.G.**: Using Zoom FFT for spectral analysis. [HERE](https://www.embedded.com/design/other/4213370/Using-Zoom-FFT-for-spectral-analysis)
 
-. [HERE](https://www.researchgate.net/publication/261234923_Zoom_FFT_for_precise_spectrum_calculation_in_FMCW_radar_using_FPGA/link/54ece1bc0cf27fbfd771b886/download)
+**Al-Qudsi** et al. (2013): Zoom FFT for precise spectrum calculation in FMCW radar using FPGA. [HERE](https://www.researchgate.net/publication/261234923_Zoom_FFT_for_precise_spectrum_calculation_in_FMCW_radar_using_FPGA/link/54ece1bc0cf27fbfd771b886/download)
 
   
 
