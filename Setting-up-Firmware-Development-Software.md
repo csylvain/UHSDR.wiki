@@ -245,7 +245,7 @@ In addiion to the settings above, the make process uses a few more settings spec
 
 | What | Makefile Variable/Target| Valid choices| Default|  Comment |
 |------|----------|---------|---------|-----|
-| Build Target| `make all` | 'all' or 'firmware' | none | mutually exlusive|
+| Build Target| `make all` | 'all', 'firmware' or 'bootloader' | none | mutually exlusive, 'all'  builds firmware and also the documentation|
 |Separate Build| `ROOTLOC` | path to the mchf-eclipse directory | "." (current dir)| this can be used to build in a different directory located outside the original source tree 
 |Compiler location| `OPT_GCC_ARM` | path to top level directory of package  | none| must point to top level directory of arm gcc compiler package, __not__ the /bin directory!|
    
