@@ -237,13 +237,11 @@ To put this together, an example for a make call to build a OVI40 UI firmware us
 
 `make BUILDFOR="H7" TRX_ID="i40h7" TRX_NAME="OVI40H7" CONFIGFLAGS="-DUI_BRD_OVI40 -DRF_BRD_MCHF -DRF_BRD_OVI40" all` 
 
-In the IDEs such as Eclipse the different build configuration set these values for you. See below for details.
-
-If you want to build in the source directory directly (not recommended):
+In the IDEs such as Eclipse the different build configuration set these values for you. See below for details. Not all the settings are done in the IDE case in the same way as in the Makefile technically, so you will not find for instance the BUILDFOR variable being used in Eclipse. Nevertheless the table above gives you the general idea of what is possible (and is exactly what we use in Makefiles).
     
 
 ### On the  Command Line with make
-In addiion to the settings above, the make process uses a few more settings:
+In addiion to the settings above, the make process uses a few more settings specific to the Makefile build process and have no direct counterpart in the IDE cases:
 
 | What | Makefile Variable/Target| Valid choices| Default|  Comment |
 |------|----------|---------|---------|-----|
