@@ -22,6 +22,11 @@ any later time. MCHF Rev 0.6 readds the headers AND adds the GND pin. Nice!
 
 Normal use of the mcHF Rev 0.5 will not suffer from the missing Debug interface.
 
+### Building for different hardware configurations
+
+As this UHSDR firmware now supports 3 different processor types (STM32F4, STM32F7 and STM32H7) running on different hardware configurations (OVI40 UI board, MCHF UI board) with potentially different RF hardware, and can build both a bootloader and the firmware from the source, you will have to follow certain instructions to get the right build done. 
+
+See instructions in the [Running a Build section](#running-a-build) below.
 
 ## Requirements and Setup
 ### Basic Software for Compilation
@@ -212,7 +217,45 @@ For advanced users/use cases: There are other ways to get the project into the E
 See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
 
 ## Running a build
-### On the  Command Line 
+
+### Selecting what to build
+From the same source we can build the firmware or the bootloader. With C compiler defines we control what hardware and software features are supported in a build. There are also C compiler defines to configure the processor.
+In addition to that some paths have to set according to the processor and firmware vs. bootloader build type.
+
+The Makefile and/or the IDE configurations hide most of this from you.
+
+Your main choices are (used in all build systems):
+
+| What | Makefile Variable/Define| Valid choices| Default|  Comment |
+|------|----------|---------|---------|-----|
+| Processor Type| `BUILDFOR` |'F4'| 'F4', 'F7', 'H7', 'F4-512KB' | 'F4-512KB' for building for F4 with 512kB flash with reduced functionality|
+| UI Board + RF_BOARD | `CONFIGFLAGS` | "-DUI_BRD_MCHF" or "-DUI_BRD_OVI40" plus  "-DRF_BRD_MCHF" and/or "-DRF_BRD_OVI40" |"-DUI_BRD_MCHF -DUI_BRD_OVI40" |  ui boards are mutually exclusive, rf boards any combination possible|
+| TRX Display Name | `TRX_NAME` | "MCHF", "OVI40', "OVI40H7" | "MCHF"| any string if not too long works| 
+| TRX ID | `TRX_ID` | "mchf", "i40h7', "ovi40" | "mchf"| string with at most 5 characters, used for naming the binaries fw-... / bl-... |
+
+To put this together, an example for a make call to build a OVI40 UI firmware using the H7 processor with support for the MCHF RF board:
+
+`make BUILDFOR="H7" TRX_ID="i40h7" TRX_NAME="OVI40H7" CONFIGFLAGS="-DUI_BRD_OVI40 -DRF_BRD_MCHF -DRF_BRD_OVI40" all` 
+
+In the IDEs such as Eclipse the different build configuration set these values for you. See below for details.
+
+If you want to build in the source directory directly (not recommended):
+    
+
+### On the  Command Line with make
+In addiion to the settings above, the make process uses a few more settings:
+
+| What | Makefile Variable/Target| Valid choices| Default|  Comment |
+|------|----------|---------|---------|-----|
+| Build Target| `make all` | 'all' or 'firmware' | none | mutually exlusive|
+|Separate Build| `ROOTLOC` | path to the mchf-eclipse directory | "." (current dir)| this can be used to build in a different directory located outside the original source tree 
+|Compiler location| `OPT_GCC_ARM` | path to top level directory of package  | none| must point to top level directory of arm gcc compiler package, __not__ the /bin directory!|
+   
+To put this together, an example for a make call to build a OVI40 UI firmware using the H7 processor with support for the MCHF RF board assuming the sourc located in `/opt/src/UHSDR/mchf-eclipse` and the build in `/opt/build/ovi40_h7_build`, the compiler is in `/opt/gcc`:
+
+`make -f "/opt/src/UHSDR/mchf-eclipse/Makefile" ROOTLOC="/opt/src/UHSDR/mchf-eclipse" OPT_GCC_ARM="/opt/gcc" BUILDFOR="H7" TRX_ID="i40h7" TRX_NAME="OVI40H7" CONFIGFLAGS="-DUI_BRD_OVI40 -DRF_BRD_MCHF -DRF_BRD_OVI40" all` 
+
+
 #### On Linux Systems
 ```
 cd mchf-eclipse
@@ -221,8 +264,8 @@ make all
 will produce, if successful, the file firmware `mchf.bin` in this directory. `make clean` will remove all generated files.
 
 ```
-cd mchf-eclipse/bootloader/src
-make
+cd mchf-eclipse
+make bootloader
 ``` 
 will compile the bootloader code.
 
@@ -261,7 +304,7 @@ The build process on Mac OS is similar to Linux or Windows, you just need to set
 
   The bootloader can be build by selecting "DebugBoootloaderMCHF" and can be found in "DebugBootloaderMCHF".
 
-#### EmBitz
+#### EmBitz (No Longer Supported!)
 
 See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
 
