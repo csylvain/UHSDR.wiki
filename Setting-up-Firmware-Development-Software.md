@@ -32,7 +32,7 @@ See instructions in the [Running a Build section](#running-a-build) below.
 ### Basic Software for Compilation
 The project uses gcc for compilation. Other compilers have not been tested and are not supported by the build environment. Feel free to add support for other compilers.
 
-We do not recommend to use compilers older than 5.4 because this is the one we are using right now for official builds since it supports both STM32F4 and STM32F7 processors. Currently gcc versions 4.9 to 8.1 are being used with success. Older releases had issues during linking, so no official support for those, use of older releases is not recommended. 
+We do not recommend to use compilers older than 8.1 because this is the one we are using right now for official builds so builds may fail with older compilers. To our knowledge, currently gcc versions 4.9 to 8.1 are being used with success. Older gcc releases had issues during linking, suse of older releases is not and will not be supported. 
 
 Minimum version for tools (applies to all operating systems):
 
