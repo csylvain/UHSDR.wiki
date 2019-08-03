@@ -39,6 +39,20 @@ It is highly recommended, though. If not soldering in an I2C EEPROM you should a
 
 The reason why is that the EEPROM has a much higher write rate before failure (as in 1000 times more compared to the STM). The virtual EEPROM in the STM has never been designed to write that much (at every power off). Replacing an 8 pin EEPROM is easier than am STM.
 
+### RF Board
+
+#### Q: I keep getting "Local Oscillator NOT detected" when I start the TRX
+#### A:
+* Your Si570 is not soldered correctly (happens often). Resolder and use a multimeter and the schematics to verify all pins connected correctly.
+* Your Si570 is not the correct one. There are many different Si570 parts available. The chip marking is very important. It must be a CMOS output, 3.3V Si570 with the I2C address 0x55. If in doubt, you can enter your device number and check: [Silabs Partnumber Lookup](https://www.silabs.com/products/timing/lookup-customize). 
+The Si570 part number consists of "570" followed by the 3 letters and the 6 digit number in the second row, then the first letter in the 3rd row and finally the letter at the end of the 2nd row. 
+To cut it short: The first letter and the third letter in the part number/ second marking row must be both "C"/, indicating a CMOS variant going up to 160 Mhz. The 6 digit number identifies the startup frequency AND the I2C address the Si570 uses. A working number is "000141", but all which identify a device with 0x55 as I2C address should work.
+
+
+
+
+ 
+
 ## Revison 0.6
 
 First read the change document provided by Chris, M0NKA: [Changes from 0.5 to 0.6](http://www.m0nka.co.uk/wp-content/uploads/2016/03/changes_0.6.pdf)
