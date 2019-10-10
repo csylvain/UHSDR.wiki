@@ -61,3 +61,10 @@ Kits: UI kits: available see [Order page](https://www.amateurfunk-sulingen.de/ov
 Complete devices: Will be available<br/>
 
 OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find information on the Project Page of OV I40 (see link above) at given time. For now, have a look at the [forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=18).
+
+## MCHF Autotuner add-on board [https://mchf.at](https://mchf.at)
+- This internal automatic antenna tuner is designed specifically for mcHF SDR radio.
+- low profile and fits well in Chinese case for mcHF SDR radio.
+- Due to use of latching relays, the autotuner consumes energy only at the time of tuning. Power consumption of is about 35 mA for 5V. After completing the tuning process, the autotuner turns off
+![mchf photo](https://i.imgur.com/soVinAV.png)
+
