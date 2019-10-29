@@ -8,6 +8,8 @@ Sansun SN-113
 
 wireless RT-UMK-100-RF
 
+wireless Logitech K400r
+
 ## Not working keyboards:
 Super Mini keyboard 2366
 
