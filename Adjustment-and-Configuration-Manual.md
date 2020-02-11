@@ -159,6 +159,9 @@ You simply repeat all steps for the 80m band. Only this time in the 10m band and
 
 Do NOT use CW for setting this because of the settings for frequency of second receiver would differ. Why make it complicate if it can be done simply?
  
+##### Additional TX IQ settings for 20m/15m/10mup calibration [from version 2.11.79]
+If you do not adjust these settings values for all bands between 80m...10m are calculated in linear approximation. But behaviour is not linear... By adjustting these settings you will define more waypoints for a better IQ calculation over the complete range. Procedure is same as mentioned above. You have to adjust for SSB (translated mode) and CW (without translation) seperately.
+
 
 ### RX IQ Adjustments [Valid from 1.5.2]
 There are two ways to adjust for IQ phase and amplitude imbalances in RX:
