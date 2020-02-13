@@ -1,10 +1,19 @@
-There is another project which provides operating manual on gitbook started by Marc, EA3HZZ. You can [access this project here](https://www.gitbook.com/book/ea3hzz/mchf-manual/details). Contributors / colaborators are welcome as in github, too :)
+There is another project which provides operating manual on gitbook started by Marc, EA3HZZ. You can [access this project here](https://www.gitbook.com/book/ea3hzz/mchf-manual/details). Contributors / collaborators are welcome here at github, too :)
 
 ***
 
-If not mentioned otherwise, the information below applies to the newest daily build. So sometimes there may be some differences if you use older firmware releases.
+If not mentioned otherwise, the information below applies to the newest daily build. There may be some differences if you use older firmware releases.
 
+### mcHF Installation
 
+![alt text](/images/warning-4px.png "Attention") CAUTION
+
+ * Be careful when plugging in cables. Avoid applying sideways pressure that might damage jacks.
+ * Avoid operating in wet conditions. It depends on your enclosure but unlike you have waterproofed it, water will damage your mcHF.
+ * Avoid operating at very high temperatures. And ensure you have heat-sinked your "final FETs" and the voltage regulators to avoid damaging it.
+ * The mcHF can be damaged by electrostatic discharge (ESD). The only port with ESD protection is the BNC antenna connector so be careful when connecting paddles, line in/out, USB connectors and discharge it (touching with an unpainted metal surface) when possible before connecting it to your mcHF, to avoid possibles ESD damages to internal electronic.
+ * Always have a known-good 50Ω load connected before transmitting. To avoid damaging your final FETs.
+		    
 ### mcHF UI Element Naming Convention
 
 ![mchf front](https://www.amateurfunk-sulingen.de/data/uploads/mchf.png)
@@ -54,7 +63,7 @@ Based on the current active-devel firmware
 
 |Name of Key(s)| When        | Short Press | Long Press | Comment|
 |--------------|-------------|-------------|------------|--------|
-|Power              |      | Dimm LCD    | Power On / Save Config and Powerdown| |
+|Power              |      | Dim LCD    | Power On / Save Config and Powerdown| Six levels of LCD brightness in circular fashion|
 |Power + BAND+  |      | -           |Powerdown without saving config ||
 |Power + BAND-  |LCD Auto Blank != OFF    | -           |Toggles "Blank LCD" permanently ||
 |Power + BAND-  | Bootloader DF8OE, mcHF is off  | -           | Update firmware from USB pendrive | See [this page](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)|

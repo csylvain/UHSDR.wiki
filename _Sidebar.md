@@ -37,6 +37,7 @@
 <ul>
 <li><a class="internal present" href="Operating-Manual">Operating Manual</a></li>
 <li><a class="internal present" href="Quick-Operating-Guide">Quick Operating Guide</a></li>
+<li><a class="internal present" href="Operating-Manual---Connections">Operating Manual Connections</a></li>
 <li><a class="internal present" href="Operating-Manual---Menu">Operating Manual Menu</a></li>
 <li><a class="internal present" href="Adjustment-and-Configuration-Manual">Adjustment & Config</a></li>
 <li><a class="internal present" href="Automatic-Carrier-Frequency-Tuning-----CW-TUNE-HELPER-&-SNAP-MODE">Auto CW TUNE & SNAP</a></li>
