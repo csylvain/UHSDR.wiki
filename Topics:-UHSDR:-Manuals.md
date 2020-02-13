@@ -4,7 +4,7 @@
 **Current UHSDR manuals:**
 * [Operating-Manual](/df8oe/UHSDR/wiki/Operating-Manual)
 * [Quick Operating Guide](/df8oe/UHSDR/wiki/Quick-Operating-Guide)
-* [mcHF Connections](/df8oe/UHSDR/wiki/Operating-Manual---Connections)
+* [mcHF Connections](/df8oe/UHSDR/wiki/mcHF---Connections)
 * [Operating Manual Menu](/df8oe/UHSDR/wiki/Operating-Manual---Menu)
 * [Adjustment & Config](/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual)
 * [Automatic Carrier Frequency Tuning - CW TUNE HELPER & SNAP MODE](/df8oe/UHSDR/wiki/Automatic-Carrier-Frequency-Tuning-----CW-TUNE-HELPER-&-SNAP-MODE)

@@ -33,7 +33,7 @@
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
 
 <p style="text-align:center">
-![Right panel](images/right-panel.svg)
+![Right panel](https://github.com/csylvain/UHSDR/wiki/images/right-panel.svg)
 </p>
 
 ### Left Panel
