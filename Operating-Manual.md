@@ -7,8 +7,9 @@ if you use older firmware releases.
 
 ### mcHF Installation
 
-<figure><img src="/csylvain/UHSDR/wiki/images/warning-4px.png"></figure>
-[[warning-4px.png]] **CAUTION**
+<figure><img src="/csylvain/UHSDR/wiki/warning-4px.png"></figure>
+[["warning-4px.png"]] **CAUTION**
+[["images/warning-4px.png"]] **CAUTION**
 
  * Be careful when plugging in cables. Avoid applying sideways pressure that might damage jacks.
  * Avoid operating in wet conditions. It depends on your enclosure but unlike you have waterproofed it, water will
