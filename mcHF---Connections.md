@@ -33,7 +33,7 @@
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
 
 <p style="text-align:center">
-![Right panel](https://github.com/csylvain/UHSDR/wiki/images/right-panel.svg)
+![Right panel](../../blob/master/images/right-panel.svg)
 </p>
 
 ### Left Panel
@@ -51,7 +51,7 @@
    Used for 50Ω antenna network or known-good dummy load. RF in/out - "BNC" type.
 
 <p style="text-align: center">
-![alt text](/images/left-panel.svg "Left panel")
+![Left panel](../blob/master/images/left-panel.svg)
 </p>
 
 ## mcHF Connector Details
