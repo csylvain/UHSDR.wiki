@@ -1,4 +1,4 @@
-#### mcHF Connection Panels
+## mcHF Connection Panels
 
 ### Right Panel
 
@@ -16,7 +16,7 @@
    Used for Headphones or External speaker. Level is controlled with Audio Gain setting.
    Auto-disconnects Internal speaker when a connector is inserted.  
 
-   ![alt text](/images/warning-4px.png "Attention") Be careful when wearing Headphones.
+   ![Attention](images/warning-4px.png) Be careful when wearing Headphones.
    Audio Gain setting has to be properly adjusted to avoid damage to your ears!
 
 * Power Connector (DC IN)
@@ -33,7 +33,7 @@
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
 
 <p style="text-align:center">
-![alt text](/images/right-panel.svg "Right panel")
+![Right panel](images/right-panel.svg)
 </p>
 
 ### Left Panel
@@ -54,7 +54,7 @@
 ![alt text](/images/left-panel.svg "Left panel")
 </p>
 
-#### mcHF Connector Details
+## mcHF Connector Details
 
 ### Power Connector
 
@@ -76,7 +76,7 @@ The center is positive (+) and the outer shell is negative (-).
   * Min. voltage for reduced transmit power:  9.5 V
   * Min. voltage for receive-only: 6.5 V
 
-## Power Connector Pinouts
+#### Power Connector Pinouts
 
 <p style="text-align: center">
 ![alt text](/images/DC-F.svg "Coaxial connector: Right panel")

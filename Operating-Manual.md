@@ -2,17 +2,23 @@ There is another project which provides operating manual on gitbook started by M
 
 ***
 
-If not mentioned otherwise, the information below applies to the newest daily build. There may be some differences if you use older firmware releases.
+If not mentioned otherwise, the information below applies to the newest daily build. There may be some differences
+if you use older firmware releases.
 
 ### mcHF Installation
 
-![alt text](/images/warning-4px.png "Attention") CAUTION
+![Attention](images/warning-4px.png) **CAUTION**
 
  * Be careful when plugging in cables. Avoid applying sideways pressure that might damage jacks.
- * Avoid operating in wet conditions. It depends on your enclosure but unlike you have waterproofed it, water will damage your mcHF.
- * Avoid operating at very high temperatures. And ensure you have heat-sinked your "final FETs" and the voltage regulators to avoid damaging it.
- * The mcHF can be damaged by electrostatic discharge (ESD). The only port with ESD protection is the BNC antenna connector so be careful when connecting paddles, line in/out, USB connectors and discharge it (touching with an unpainted metal surface) when possible before connecting it to your mcHF, to avoid possibles ESD damages to internal electronic.
- * Always have a known-good 50Ω load connected before transmitting. To avoid damaging your final FETs.
+ * Avoid operating in wet conditions. It depends on your enclosure but unlike you have waterproofed it, water will
+ damage your mcHF.
+ * Avoid operating at very high temperatures. And ensure you have heat-sinked your "final FETs" and the voltage
+ regulators to avoid damaging it.
+ * The mcHF can be damaged by electrostatic discharge (ESD). The only port with ESD protection is the BNC antenna
+ connector so be careful when connecting paddles, line in/out, USB connectors and discharge them (touching with
+ an unpainted metal surface) when possible before connecting it to your mcHF, to avoid possibles ESD damages
+ to internal electronics.
+ * Always have a known-good 50Ω load connected before transmitting to avoid damaging your final FETs.
 		    
 ### mcHF UI Element Naming Convention
 
