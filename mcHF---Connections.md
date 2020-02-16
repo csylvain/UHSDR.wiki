@@ -32,9 +32,7 @@
 
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
 
-<p style="text-align:center">
 ![Right panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/right-panel.png)
-</p>
 
 ### Left Panel
 
@@ -50,9 +48,7 @@
 
    Used for 50Ω antenna network or known-good dummy load. RF in/out - "BNC" type.
 
-<p style="text-align: center">
 ![Left panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/left-panel.png)
-</p>
 
 ## mcHF Connector Details
 
@@ -78,10 +74,6 @@ The center is positive (+) and the outer shell is negative (-).
 
 #### Power Connector Pinouts
 
-<p style="text-align: center">
 ![Coaxial connector: Right panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/DC-F.png)
-</p>
 
-<p style="text-align: center">
 ![Coaxial connector: from Power supply](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/DC-M.png)
-</p>
