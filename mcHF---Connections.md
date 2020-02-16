@@ -33,16 +33,16 @@
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
 
 <p style="text-align:center">
-![Right panel](../../blob/master/images/right-panel.svg)
+![Right panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/right-panel.svg)
 </p>
 
 ### Left Panel
 
-* USB-A
+* USB-A (HOST)
 
    Used for loading Firmware updates into the mcHF. "USB-A" type.
 
-* miniUSB
+* mini-USB (DFU)
 
    Used for Rig control (CAT: TS-817) and Digital audio in/out (48 kHz). "Mini-B" type.
 
@@ -51,7 +51,7 @@
    Used for 50Ω antenna network or known-good dummy load. RF in/out - "BNC" type.
 
 <p style="text-align: center">
-![Left panel](../blob/master/images/left-panel.svg)
+![Left panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/left-panel.svg)
 </p>
 
 ## mcHF Connector Details
@@ -61,9 +61,9 @@
 For fixed station use, a low-noise 12-14 VDC power supply is recommended. Any suitable 12V nominal battery is
 recommended for portable station use.
 
-![alt text](/images/warning-4x.png "Attention") **Maximum power output varies with input voltage.**
+![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) **Maximum power output varies with input voltage.**
 
-![alt text](/images/info-4x.png "Information") *Recommended voltage for full output power is 11-13.8 VDC.*
+![Information](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/info-4x.png) *Recommended voltage for full output power is 11-13.8 VDC.*
 
 **DC IN** (J1-RF) is a female coaxial power connector to supply DC power to the transceiver.
 The center is positive (+) and the outer shell is negative (-).
@@ -79,9 +79,9 @@ The center is positive (+) and the outer shell is negative (-).
 #### Power Connector Pinouts
 
 <p style="text-align: center">
-![alt text](/images/DC-F.svg "Coaxial connector: Right panel")
+![Coaxial connector: Right panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/DC-F.svg)
 </p>
 
 <p style="text-align: center">
-![alt text](/images/DC-M.svg "Coaxial connector: from Power supply")
+![Coaxial connector: from Power supply](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/DC-M.svg)
 </p>
