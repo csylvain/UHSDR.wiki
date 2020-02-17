@@ -2,33 +2,33 @@
 
 ### Right Panel
 
-* Line In/Out
+* Line In/Out (Line IN/Line OUT)
 
    Used for External device audio input and output.
    Not affected by Audio Gain setting.
 
-* Microphone/PTT
+* Microphone/PTT (MIC)
 
    Used for Microphone audio input and Push-To-Talk switching.
 
-* Speaker/Phones
+* Speaker/Phones (PHONES)
 
    Used for Headphones or External speaker. Level is controlled with Audio Gain setting.
    Auto-disconnects Internal speaker when a connector is inserted.  
 
-   ![Attention](images/warning-4px.png) Be careful when wearing Headphones.
-   Audio Gain setting has to be properly adjusted to avoid damage to your ears!
+   ![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) Be careful
+   when wearing Headphones. Audio Gain setting has to be properly adjusted to avoid damage to your ears!
 
 * Power Connector (DC IN)
 
    Used for providing 9-15 VDC (center positive) to the mcHF.
    Internally has a 3A SMD fuse to protect from overcurrent.
 
-* Paddle/Key
+* Paddle/Key (KEY)
 
    Used for suitable telegraphy key or paddles. Configured by menu entry.
 
-* Accessory
+* Accessory (ACC)
 
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
 
@@ -52,7 +52,7 @@
 
 ## mcHF Connector Details
 
-### Power Connector
+### Power Connector (DC IN)
 
 For fixed station use, a low-noise 12-14 VDC power supply is recommended. Any suitable 12V nominal battery is
 recommended for portable station use.
@@ -72,8 +72,70 @@ The center is positive (+) and the outer shell is negative (-).
   * Min. voltage for reduced transmit power:  9.5 V
   * Min. voltage for receive-only: 6.5 V
 
-#### Power Connector Pinouts
+#### DC Connector pinouts
 
 ![Coaxial connector: Right panel](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/DC-F.png)
 
 ![Coaxial connector: from Power supply](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/DC-M.png)
+
+### Paddles/Key (KEY)
+
+The 3.5 mm TRS **KEY** jack connects to telegraphy (morse) equipment. Connect a set of paddles or a straight key
+to the transceiver, depending on the "CW Keyer Mode" menu configuration setting.
+
+#### KEY pinout
+
+![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/paddle-F.png)
+
+#### Straight key wiring
+
+Simply consists of a N.O. (Normally Open) switch between *Ground* and *Dah* pins. Only two wires are needed.
+
+![TRS plug](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/paddle-S.png)
+
+#### Paddles wiring
+
+Consists of two N.O. switches sharing a common *Ground* pin. Three wires are needed.
+The "CW Paddle Reverse" menu option settings reverses the sense of the *Dit* and *Dah* pins.
+
+![TRS plug](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/paddle-P.png)
+
+### Accessory (ACC)
+
+The 3.5 mm TRS (Tip-Rig-Sleeve) **ACC** jack is used to control the transceiver and make the Push-to-Talk (PTT)
+signal available for external devices. Grounding the *Tip* pin keys the transceiver (puts the mcHF in transmit mode).
+The transceiver grounds the *Ring* pin when keyed - typically used for keying an external amplifier. The *Tip* pin
+can be considered PTT In, and the *Ring* pin PTT Out.
+
+#### Accessory (ACC) pinout
+
+![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/acc-F.png)
+
+#### External Amplifier wiring
+
+This example will show how to connect the keying control line to a KXPA100 external linear amplifier.
+
+![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) ** To avoid damage
+to the transceiver and/or external device, double-check the control line "sink current" is a typical 100 mA or less,
+and grounding the control line activates transmit mode. **
+You must ensure the control voltages and currents and the control signal sense are compatible. 
+
+![TRS plug](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/acc-EXT.png)
+
+### Line In/Out (Line IN/Line OUT)
+
+**Line IN** is a *Stereo* audio input jack, selected by the "Mic/Line Select" menu option or ***M3*** (long press).
+The level is adjusted by the "Line Input Gain" menu option or ***ENC3*** in TX Mode.
+
+**Line OUT** is a *Mono* audio output jack, with *L* and *R* internally connected. The level is adjusted by the
+"Lineout Gain" menu option and is unaffected by the transceiver's "AF Gain" (AFG) setting.
+
+#### Line IN/OUT pinout
+
+![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/line-F.png)
+
+#### Line IN/OUT wiring
+
+Any standard 3.5 mm TRS plug stereo audio cable is suitable.
+
+![Stereo cable](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/line-C.png)
