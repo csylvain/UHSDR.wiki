@@ -16,8 +16,8 @@
    Used for Headphones or External speaker. Level is controlled with Audio Gain setting.
    Auto-disconnects Internal speaker when a connector is inserted.  
 
-   ![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) Be careful
-   when wearing Headphones. Audio Gain setting has to be properly adjusted to avoid damage to your ears!
+   ![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) **Be careful
+   when wearing Headphones.** Audio Gain setting has to be properly adjusted to avoid damage to your ears!
 
 * Power Connector (DC IN)
 
@@ -102,12 +102,12 @@ The "CW Paddle Reverse" menu option settings reverses the sense of the *Dit* and
 
 ### Accessory (ACC)
 
-The 3.5 mm TRS (Tip-Rig-Sleeve) **ACC** jack is used to control the transceiver and make the Push-to-Talk (PTT)
+The 3.5 mm TRS (Tip-Ring-Sleeve) **ACC** jack is used to control the transceiver and make the Push-to-Talk (PTT)
 signal available for external devices. Grounding the *Tip* pin keys the transceiver (puts the mcHF in transmit mode).
 The transceiver grounds the *Ring* pin when keyed - typically used for keying an external amplifier. The *Tip* pin
-can be considered PTT In, and the *Ring* pin PTT Out.
+can be considered "PTT In", and the *Ring* pin "PTT Out".
 
-#### Accessory (ACC) pinout
+#### ACC pinout
 
 ![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/acc-F.png)
 
@@ -115,9 +115,9 @@ can be considered PTT In, and the *Ring* pin PTT Out.
 
 This example will show how to connect the keying control line to a KXPA100 external linear amplifier.
 
-![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) ** To avoid damage
+![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) **To avoid damage
 to the transceiver and/or external device, double-check the control line "sink current" is a typical 100 mA or less,
-and grounding the control line activates transmit mode. **
+and grounding the control line activates transmit mode.**  
 You must ensure the control voltages and currents and the control signal sense are compatible. 
 
 ![TRS plug](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/acc-EXT.png)
@@ -130,7 +130,7 @@ The level is adjusted by the "Line Input Gain" menu option or ***ENC3*** in TX M
 **Line OUT** is a *Mono* audio output jack, with *L* and *R* internally connected. The level is adjusted by the
 "Lineout Gain" menu option and is unaffected by the transceiver's "AF Gain" (AFG) setting.
 
-#### Line IN/OUT pinout
+#### Line IN/OUT pinouts
 
 ![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/line-F.png)
 
@@ -139,3 +139,41 @@ The level is adjusted by the "Line Input Gain" menu option or ***ENC3*** in TX M
 Any standard 3.5 mm TRS plug stereo audio cable is suitable.
 
 ![Stereo cable](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/line-C.png)
+
+### Microphone/PTT (MIC)
+
+The **MIC** TRS jack is used for both Mic Input and a PTT switch. This input is selected by the "Mic/Line Select"
+menu option or ***M3*** (long press). The level is adjusted by the "Mic Input Gain" menu option
+or ***ENC3*** in TX mode. A dynamic or electric mic type is selected by the "Mic Type" menu configuration setting.
+
+![Information](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/info-4x.png) *The transceiver
+switch-over when activating PTT produces a "thump" (or "clunk"), particularly with electret mics. In most cases,
+the "TX Initial Muting Time" default of 10 ms in the configuration menu is sufficient.*
+
+#### MIC pinout
+
+![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/mic-F.png)
+
+#### Microphone/PTT wiring
+
+![TRS plug](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/mic-D.png)
+
+### Speaker/Phones (PHONES)
+
+The **PHONES** jack is used to connect headphones or external speakers. Gain is adjusted by the "AF Gain" (AFG)
+control ***ENC1***. The transceiver internal speaker disconnects when a plug is inserted.
+
+![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) **Be careful when
+wearing headphones. Volume control (AFG) should be adjusted downward to avoid damage to your ears!**  
+
+#### PHONES pinout
+
+![TRS jack](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/phones-F.png)
+
+#### Speaker/Headphones wiring
+
+![TRS plug](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/phones-E.png)
+
+### USB Ports (HOST and DFU)
+
+### Antenna connector (ANT)
