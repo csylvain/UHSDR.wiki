@@ -1,4 +1,4 @@
-Stereo demodulation is only possible on stereo capable hardware (eg. OIV40). Not possible on mcHF, because the hardware audio path is MONO. In the mcHF -when using the newest UHSDR firmware- you will therefore not notice anything new. Only with OVI40 or other hardware you are able to choose stereo demodulation modes.
+Stereo demodulation is only possible on stereo capable hardware (eg. OVI40). Not possible on mcHF, because the **Line OUT** audio path is ***MONO***. In the mcHF -when using the newest UHSDR firmware- you will therefore not notice anything new. Only with OVI40 or other hardware you are able to choose stereo demodulation modes.
 
 We have implemented three Stereo demodulation modes:
 
@@ -15,7 +15,7 @@ What do you need Stereo demodulation for?
 
 Binaural receivers were once famous when phasing rigs became popular (Hayward et al. 2012). In March 1999, a binaural IQ phasing receiver was published in QST ("to fully appreciate this receiver, you´ve got to hear it", Campbell 1999). The IQ signals were preserved all the way to the headphones. Sorting the signals and interference was then left to the ear-brain processor. "Binaural receivers are a delightful way to listen" (Hayward et al. 2012).
 
-"A number of experimenters have noticed that Binaural IQ IQ receivers sound best with very little audio filtering. A versatile receiver might have a switch that provides wide open Binaural IQ for tuning around the band and then a number of narrow band options for communicating with individual stations." (Hayward et al. 2012). 
+"A number of experimenters have noticed that Binaural IQ receivers sound best with very little audio filtering. A versatile receiver might have a switch that provides wide open Binaural IQ for tuning around the band and then a number of narrow band options for communicating with individual stations." (Hayward et al. 2012). 
 
 Well, the UHSDR software together with a stereo capable hardware like the OVI40 now delivers exactly this option (together with two more stereo demodulation modes)! 
 
