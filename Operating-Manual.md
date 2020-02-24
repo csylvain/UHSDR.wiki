@@ -7,7 +7,7 @@ if you use older firmware releases.
 
 ### mcHF Installation
 
-![Attention](https://github.com/csylvain/UHSDR/blob/active-devel/wiki-images/warning-4x.png) **CAUTION**
+[[images/warning-4x.png|alt=Attention]] **CAUTION**
 
  * Be careful when plugging in cables. Avoid applying sideways pressure that might damage jacks.
  * Avoid operating in wet conditions. It depends on your enclosure but unlike you have waterproofed it, water will
@@ -22,13 +22,13 @@ if you use older firmware releases.
 		    
 ### mcHF UI Element Naming Convention
 
-![mchf front](https://www.amateurfunk-sulingen.de/data/uploads/mchf.png)
+[[images/front-panel-controls.png|alt=mcHF Front Panel Controls]]
 
 Please note, that in mcHF related context are also sometimes other names being used for buttons. Names with starting with capital "S" are the names in the schematic and found on the PCB. We do not use these here and do not recommend to use them anywhere.
 
 ### mcHF Basic Screen Layout
 
-![new LCD layout](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_Layout_Changes.png)
+[[images/LCD-screen-display-example.png|alt=LCD Screen Display layout]]
 
 #### Filter Box
 Shows the name of the currently selected RX (!) audio filter. Top line is the upper frequency, lower line the characteristic parameter:
