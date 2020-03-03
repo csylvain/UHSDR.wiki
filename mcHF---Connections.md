@@ -31,7 +31,7 @@
 * Accessory (ACC)
 
    Used for triggering Push-To-Talk in External linear amplifiers or other devices.
-
+   
 [[images/right-panel.png|alt=Right panel]]
 
 ### Left Panel
@@ -195,4 +195,4 @@ The BNC **ANT** jack is used for RF input and output.
 
 [[images/BNC_male_top.png|alt=Coax connector]] [[images/BNC_female_side.png|alt=mcHF ANT connector]]
 
-[[images/BNC_female_axis.png|alt=mcHF ANT]] **outer shell is ground**
+[[images/BNC_female_axis.png|alt=mcHF ANT]] **(outer shell is ground)**
