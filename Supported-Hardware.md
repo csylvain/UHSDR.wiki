@@ -24,7 +24,7 @@ and size<br/>
 Designed by: Chris, M0NKA<br/>
 Design goal: A mega cheap High Frequency (mcHF) standalone QRP SDR Transceiver<br/>
 General data: MCU: STM32F4xx, RX sens.: -126dBm/300Hz, TX out.power: 5W<br/>
-Mechanical design: up to 0.6 2 PCBs in stack, 0.7 3 PCB stacked<br/>
+Mechanical design: up to 0.6 2 PCBs stacked, 0.7 3 PCBs stacked<br/>
 Supported version: 0.4 - 0.7; 0.8 uses a two processor design not supported by UHSDR firmware 
 More information: http://www.m0nka.co.uk/<br/>
 Schematics: Published, see link above<br/>
@@ -62,9 +62,9 @@ Complete devices: Will be available<br/>
 
 OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find information on the Project Page of OV I40 (see link above) at given time. For now, have a look at the [forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=18).
 
-## MCHF Autotuner add-on board [https://mchf.at](https://mchf.at)
+## mcHF Autotuner add-on board [by Alexey UT0UM](https://mchf.at)
 - This internal automatic antenna tuner is designed specifically for mcHF SDR radio.
 - low profile and fits well in Chinese case for mcHF SDR radio.
-- Due to use of latching relays, the autotuner consumes energy only at the time of tuning. Power consumption of is about 35 mA for 5V. After completing the tuning process, the autotuner turns off
-![mchf photo](https://i.imgur.com/soVinAV.png)
+- Due to use of latching relays, the autotuner consumes energy only at the time of tuning. Power consumption of is about 35 mA for 5V. After completing the tuning process, the autotuner turns off.
+[[images/UT0UM-mcHF-autotuner.png|alt=UT0UM Autotuner]]
 
